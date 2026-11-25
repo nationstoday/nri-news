@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="pageTitle">Article Details | NRI.news</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #07152B;
+      --saffron: #FF671F;
+      --saffron-dark: #e0530e;
+      --navy-dark: #050E1F;
+      --navy-light: #0d2242;
+      --green: #046A38;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --border-color: #e2e8f0;
+      --font-display: 'Cinzel', 'Merriweather', serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Merriweather', Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.7;
+    }
+
+    /* TOP EMERGENCY & PORTAL TICKER */
+    .top-emergency-bar {
+      background: linear-gradient(90deg, #991b1b 0%, #dc2626 50%, #991b1b 100%);
+      color: #fff;
+      font-size: 0.85rem;
+      padding: 6px 16px;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .top-emergency-bar a {
+      color: #fff;
+      text-decoration: underline;
+      margin-left: 8px;
+    }
+
+    /* MAIN SITE HEADER */
+    .site-header {
+      background: #ffffff;
+      border-bottom: 2px solid var(--border-color);
+      position: sticky;
+      top: 33px;
+      z-index: 999;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+    .header-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.2s ease;
+    }
+    .brand-link:hover {
+      transform: translateY(-1px);
+    }
+    .brand-emblem-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease;
+    }
+    .brand-link:hover .brand-emblem-badge {
+      transform: scale(1.08) rotate(3deg);
+    }
+    .brand-title-box h1 {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      font-weight: 900;
+      color: var(--primary);
+      line-height: 1;
+      letter-spacing: -0.5px;
+    }
+    .brand-title-box h1 span {
+      color: var(--saffron);
+      text-shadow: 0 0 16px rgba(255, 103, 31, 0.4);
+    }
+    .brand-title-box p {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .header-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: all 0.2s ease;
+    }
+    .btn-home {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+    }
+    .btn-home:hover {
+      background: #dbeafe;
+    }
+    .btn-admin {
+      background: #f1f5f9;
+      color: var(--primary);
+      border: 1px solid #cbd5e1;
+    }
+    .btn-admin:hover {
+      background: #e2e8f0;
+    }
+
+    /* BREADCRUMB */
+    .breadcrumb-bar {
+      max-width: 900px;
+      margin: 18px auto 0 auto;
+      padding: 0 16px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .breadcrumb-bar a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .breadcrumb-bar a:hover {
+      text-decoration: underline;
+    }
+
+    /* MAIN CONTAINER */
+    .container {
+      max-width: 900px;
+      margin: 20px auto 60px auto;
+      padding: 0 16px;
+    }
+
+    /* ARTICLE MAIN CARD */
+    .article-main-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      padding: 36px 40px;
+      position: relative;
+    }
+
+    /* TOP CENTERED MASTHEAD */
+    .article-top-masthead {
+      text-align: center;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 18px;
+      margin-bottom: 26px;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+      border-radius: 12px 12px 0 0;
+      padding-top: 14px;
+    }
+    .masthead-logo-title {
+      font-family: var(--font-display);
+      font-size: 2.3rem;
+      font-weight: 900;
+      color: var(--primary);
+      letter-spacing: 0.8px;
+      margin-bottom: 4px;
+      line-height: 1.1;
+    }
+    .masthead-logo-title span {
+      color: var(--saffron);
+    }
+    .masthead-tagline {
+      font-size: 0.95rem;
+      color: #475569;
+      font-weight: 700;
+      margin-bottom: 10px;
+      letter-spacing: 0.3px;
+    }
+    .masthead-meta-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      background: #f1f5f9;
+      padding: 6px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      color: #334155;
+      font-weight: 600;
+      border: 1px solid #e2e8f0;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .masthead-meta-bar span.pill {
+      background: #fff;
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-weight: 700;
+      color: var(--saffron);
+      border: 1px solid #fed7aa;
+    }
+
+    /* HEADLINE */
+    .article-headline {
+      font-family: var(--font-display);
+      font-size: 2.1rem;
+      font-weight: 800;
+      line-height: 1.32;
+      color: var(--primary);
+      margin-bottom: 18px;
+    }
+
+    /* BYLINE & META */
+    .article-byline-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border-color);
+      flex-wrap: wrap;
+    }
+    .byline-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+    .byline-left strong {
+      color: var(--text-main);
+    }
+    .badge-breaking {
+      background: #dc2626;
+      color: #fff;
+      font-size: 0.78rem;
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* ARTICLE SUMMARY LEAD BOX */
+    .article-summary-box {
+      background: #fff8f0;
+      border-left: 5px solid var(--saffron);
+      padding: 18px 24px;
+      border-radius: 0 10px 10px 0;
+      margin-bottom: 28px;
+      font-size: 1.15rem;
+      line-height: 1.7;
+      color: #1f2937;
+      font-weight: 600;
+    }
+
+    /* ARTICLE BODY */
+    .article-body-content {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      line-height: 1.85;
+      color: #1e293b;
+      margin-bottom: 36px;
+    }
+    .article-body-content p {
+      margin-bottom: 18px;
+      text-align: justify;
+    }
+    .article-body-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* ACTIONS BOX (SOCIAL SHARE & DOWNLOAD) */
+    .article-actions-box {
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 36px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    }
+    .actions-box-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .social-share-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-decoration: none;
+      color: #fff;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .share-btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+    .share-whatsapp { background: #25D366; }
+    .share-twitter  { background: #000000; }
+    .share-facebook { background: #1877F2; }
+    .share-linkedin { background: #0A66C2; }
+    .share-telegram { background: #229ED9; }
+    .share-email    { background: #ea4335; }
+    .share-copy     { background: #475569; }
+
+    .download-export-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-color);
+    }
+    .action-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-decoration: none;
+      border: none;
+    }
+    .btn-print {
+      background: #f1f5f9;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+    }
+    .btn-print:hover {
+      background: #e2e8f0;
+    }
+    .btn-pdf {
+      background: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fecaca;
+    }
+    .btn-pdf:hover {
+      background: #fca5a5;
+      color: #7f1d1d;
+    }
+    .btn-image {
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+    }
+    .btn-image:hover {
+      background: #bae6fd;
+      color: #0c4a6e;
+    }
+
+    /* RELATED STORIES */
+    .related-stories-section {
+      margin-top: 48px;
+    }
+    .related-header {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 20px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--saffron);
+      display: inline-block;
+    }
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .related-card {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 18px;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .related-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      border-color: #cbd5e1;
+    }
+    .related-card-cat {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--saffron);
+      margin-bottom: 6px;
+    }
+    .related-card-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+    .related-card-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* FOOTER */
+    .site-footer {
+      background: var(--navy-dark);
+      color: #e2e8f0;
+      padding: 36px 20px 24px;
+      margin-top: 60px;
+      border-top: 3px solid var(--saffron);
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    .site-footer p {
+      margin-bottom: 8px;
+      color: #94a3b8;
+    }
+    .site-footer a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    /* TOAST PILL */
+    .toast-pill {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #07152B;
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: none;
+      z-index: 9999;
+      border-left: 4px solid var(--saffron);
+    }
+
+    /* PRINT SPECIFIC STYLES - PRESERVES TOP CENTERED MASTHEAD */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+      .top-emergency-bar, .site-header, .breadcrumb-bar, .article-actions-box,
+      .related-stories-section, .site-footer, .header-nav-btn, .toast-pill {
+        display: none !important;
+      }
+      .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .article-main-card {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .article-top-masthead {
+        display: block !important;
+        text-align: center !important;
+        border-bottom: 2px solid #000 !important;
+        padding-bottom: 14px !important;
+        margin-bottom: 20px !important;
+      }
+      .masthead-logo-title {
+        font-size: 26pt !important;
+        color: #000 !important;
+      }
+      .masthead-tagline {
+        font-size: 11pt !important;
+        color: #333 !important;
+      }
+      .masthead-meta-bar {
+        font-size: 10pt !important;
+        color: #333 !important;
+      }
+      .article-headline {
+        font-size: 20pt !important;
+        color: #000 !important;
+        line-height: 1.3 !important;
+      }
+      .article-summary-box {
+        background: #f4f4f4 !important;
+        border-left: 4px solid #333 !important;
+        color: #000 !important;
+        font-size: 12pt !important;
+      }
+      .article-body-content {
+        font-size: 11pt !important;
+        line-height: 1.6 !important;
+        color: #111 !important;
+      }
+      .article-body-content p {
+        margin-bottom: 14pt !important;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .article-main-card {
+        padding: 24px 18px;
+      }
+      .masthead-logo-title {
+        font-size: 1.8rem;
+      }
+      .article-headline {
+        font-size: 1.6rem;
+      }
+      .download-export-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .action-pill-btn {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP EMERGENCY BAR -->
+  <div class="top-emergency-bar">
+    <div>🚨 MEA 24×7 Emergency Helpline: <strong>1800 11 3090</strong> (Toll Free India) | <strong>+91 11 4050 3090</strong> (International)</div>
+    <div><a href="index.html#emergency">Emergency Consular Guide ➔</a></div>
+  </div>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-link" title="NRI.news | The Official Global Indian Diaspora Platform">
+        <div class="brand-emblem-badge">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="emblemGradArt" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0E2442"/>
+                <stop offset="1" stop-color="#07152B"/>
+              </linearGradient>
+            </defs>
+            <circle cx="22" cy="22" r="21" fill="url(#emblemGradArt)" stroke="#FF671F" stroke-width="2"/>
+            <ellipse cx="22" cy="22" rx="9" ry="20" stroke="#94A3B8" stroke-width="0.8" stroke-dasharray="2 1" opacity="0.6"/>
+            <ellipse cx="22" cy="22" rx="19" ry="9" stroke="#94A3B8" stroke-width="0.8" stroke-dasharray="2 1" opacity="0.6"/>
+            <line x1="2" y1="22" x2="42" y2="22" stroke="#94A3B8" stroke-width="0.8" opacity="0.7"/>
+            <line x1="22" y1="2" x2="22" y2="42" stroke="#94A3B8" stroke-width="0.8" opacity="0.7"/>
+            <path d="M7 16 Q 22 8, 37 16" stroke="#FF671F" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M6 22 Q 22 15, 38 22" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <path d="M7 28 Q 22 20, 37 28" stroke="#046A38" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="22" cy="22" r="4.5" fill="#FFFFFF" stroke="#07152B" stroke-width="1.2"/>
+            <circle cx="22" cy="22" r="1.5" fill="#07152B"/>
+          </svg>
+        </div>
+        <div class="brand-title-box">
+          <h1>NRI<span>.news</span></h1>
+          <p>THE GLOBAL INDIAN DIASPORA NETWORK</p>
+        </div>
+      </a>
+      <div style="display: flex; gap: 10px; align-items: center;">
+        <a href="index.html" class="header-nav-btn btn-home">🏠 Home</a>
+        <a href="index.html#embassies" class="header-nav-btn btn-admin">🏛️ Indian Missions</a>
+        <a href="admin.html" class="header-nav-btn btn-admin">⚙️ CMS Admin</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb-bar">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <a href="index.html#news">News Desk</a>
+    <span>›</span>
+    <span id="breadcrumbCategory">Category</span>
+    <span>›</span>
+    <span id="breadcrumbTitle" style="color: var(--text-main); font-weight: 600;">Title</span>
+  </div>
+
+  <!-- MAIN ARTICLE CONTAINER -->
+  <main class="container">
+    <article class="article-main-card" id="articlePrintArea">
+
+      <!-- TOP CENTERED MASTHEAD -->
+      <div class="article-top-masthead">
+        <h1 class="masthead-logo-title">NRI<span>.news</span></h1>
+        <div class="masthead-tagline">
+          The Most Powerful & Trusted Bridge for 32 Million Global Indians Worldwide
+        </div>
+        <div class="masthead-meta-bar">
+          <span>📅 <strong id="mastheadDate">November 16, 2026</strong></span>
+          <span>📍 <strong id="mastheadLocation">New Delhi, India</strong></span>
+          <span class="pill" id="mastheadCategory">Diplomacy & Governance</span>
+          <span>✍️ <strong id="mastheadAuthor">NRI.news Bureau</strong></span>
+        </div>
+      </div>
+
+      <!-- HEADLINE -->
+      <h1 class="article-headline" id="articleHeadline">
+        Loading story details...
+      </h1>
+
+      <!-- BYLINE -->
+      <div class="article-byline-bar">
+        <div class="byline-left">
+          <span class="badge-breaking" id="articleBreakingBadge" style="display: none;">⚡ BREAKING NEWS</span>
+          <span>Byline: <strong id="articleAuthor">NRI.news Bureau</strong></span>
+          <span>•</span>
+          <span>Published: <strong id="articleDate">November 16, 2026</strong></span>
+          <span>•</span>
+          <span>Location: <strong id="articleLocation">New Delhi</strong></span>
+        </div>
+        <div style="font-size: 0.85rem; color: var(--text-muted);">
+          🌐 Official Certified Digital Edition
+        </div>
+      </div>
+
+      <!-- LEAD SUMMARY BOX -->
+      <div class="article-summary-box" id="articleSummary">
+        Loading summary...
+      </div>
+
+      <!-- FULL BODY CONTENT -->
+      <div class="article-body-content" id="articleBody">
+        <p>Loading full story content...</p>
+      </div>
+
+      <!-- ACTIONS BOX (SHARE, PRINT, PDF, IMAGE) -->
+      <div class="article-actions-box">
+        <div class="actions-box-title">
+          📢 Share & Save Full Story
+        </div>
+
+        <!-- Social Media Share Icons -->
+        <div class="social-share-row">
+          <button class="share-btn share-whatsapp" onclick="shareWhatsApp()">💬 WhatsApp</button>
+          <button class="share-btn share-twitter" onclick="shareTwitter()">𝕏 Twitter</button>
+          <button class="share-btn share-facebook" onclick="shareFacebook()">📘 Facebook</button>
+          <button class="share-btn share-linkedin" onclick="shareLinkedIn()">💼 LinkedIn</button>
+          <button class="share-btn share-telegram" onclick="shareTelegram()">✈️ Telegram</button>
+          <button class="share-btn share-email" onclick="shareEmail()">✉️ Email</button>
+          <button class="share-btn share-copy" onclick="copyArticleLink()">🔗 Copy Link</button>
+        </div>
+
+        <!-- Export Buttons -->
+        <div class="download-export-row">
+          <button class="action-pill-btn btn-print" onclick="printFullArticle()">
+            🖨️ Print Full Story
+          </button>
+          <button class="action-pill-btn btn-pdf" onclick="saveAsPdf()">
+            📄 Save Full Story as PDF
+          </button>
+          <button class="action-pill-btn btn-image" onclick="saveAsImage()">
+            🖼️ Download Full Story as PNG Image
+          </button>
+        </div>
+      </div>
+
+    </article>
+
+    <!-- RELATED STORIES -->
+    <section class="related-stories-section">
+      <h2 class="related-header">Related Global Stories</h2>
+      <div class="related-grid" id="relatedStoriesGrid">
+        <!-- Injected via JavaScript -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div style="max-width: 900px; margin: 0 auto;">
+      <p style="font-weight: 700; color: #fff; font-size: 1.1rem; margin-bottom: 6px;">NRI.news</p>
+      <p>The Most Powerful & Trusted Bridge for 32 Million Global Indians Worldwide</p>
+      <p style="font-size: 0.82rem; margin-top: 14px;">
+        © 2026 NRI.news. All Rights Reserved. | <a href="index.html#disclaimer">Legal Disclaimer</a> | <a href="admin.html">Admin CMS Console</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast-pill" id="toastPill">Notification message</div>
+  <canvas id="exportCanvas" style="display:none;"></canvas>
+
+  <script>
+    const EMBEDDED_NEWS = [{"id": "news-001", "title": "Ministry of External Affairs Announces Blueprint for Upcoming Pravasi Bharatiya Divas, Unveils Special Fellowship for Diaspora Youth", "category": "Diplomacy & Governance", "country": "India / Global", "city": "New Delhi", "author": "NRI.news Bureau, New Delhi", "date": "November 16, 2026", "is_breaking": true, "views": 5020, "read_time": "3 mins", "summary": "The Ministry of External Affairs has officially released the thematic framework for the upcoming Pravasi Bharatiya Divas (PBD). A landmark 'Diaspora Youth Innovation Fellowship' will connect overseas Indian researchers with premier Indian institutes.", "content": "NEW DELHI — The Ministry of External Affairs (MEA), Government of India, has officially released the formal blueprint for the upcoming edition of Pravasi Bharatiya Divas (PBD), celebrating the monumental contributions of over 32 million overseas Indians across the globe. The flagship biennial convention will center on integrating diaspora expertise into the 'Viksit Bharat 2047' national roadmap.\n\nAccording to senior MEA officials, this year's centerpiece initiative will be the launch of the 'Young Diaspora Leadership & Innovation Fellowship.' Under this ambitious program, 500 outstanding young scientists, entrepreneurs, and graduate researchers of Indian origin from the United States, United Kingdom, European Union, Gulf Cooperation Council, Australia, and Southeast Asia will receive fully funded residential fellowships to work on cutting-edge frontier technologies and policy initiatives alongside premier Indian institutes including IITs, IISc, and NITI Aayog.\n\nIn an official statement, the External Affairs Minister emphasized that Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs) are not merely India's cultural ambassadors, but dynamic partners in India's technological, scientific, and geopolitical rise. The Pravasi Bharatiya Samman Award (PBSA) categories this year have also been expanded to recognize exemplary achievements in artificial intelligence, green hydrogen, and humanitarian diaspora welfare."}, {"id": "news-002", "title": "UAE Eases 10-Year Golden Visa Eligibility for Indian Healthcare Professionals and Educators in Dubai & Abu Dhabi", "category": "Immigration & Visas", "country": "United Arab Emirates (UAE)", "city": "Dubai", "author": "Special Correspondent, Gulf Bureau", "date": "November 16, 2026", "is_breaking": true, "views": 6320, "read_time": "3 mins", "summary": "In a major relief to thousands of Indian doctors, specialized nurses, and educators across Dubai, Abu Dhabi, and Sharjah, UAE authorities have streamlined 10-year Golden Visa requirements.", "content": "DUBAI — In a landmark decision widely hailed by the 3.8 million-strong Indian community in the United Arab Emirates, immigration authorities in Dubai and Abu Dhabi have announced significant relaxations in the qualifying criteria for 10-year Golden Visas for Indian healthcare personnel, senior researchers, and STEM educators.\n\nUnder the newly notified guidelines, certified Indian medical specialists and university professors with three or more years of accredited practice in the UAE will now be eligible for streamlined long-term residency without requiring employer sponsorship. The minimum monthly salary requirement has also been calibrated to ensure broader coverage for specialized nursing supervisors and clinical researchers.\n\nDiplomatic officials from the Consulate General of India in Dubai welcomed the development, noting that Indian healthcare professionals have formed the resilient backbone of the Emirates' medical infrastructure for decades. Over 45,000 Indian professionals and their immediate family members are expected to benefit from this policy in the initial phase."}, {"id": "news-003", "title": "Indian-American AI and Semiconductor Pioneers Honored at US Capitol Hill for Advancing US-India Critical Technologies Initiative", "category": "Science & Technology", "country": "United States of America (USA)", "city": "Washington, D.C.", "author": "North America Bureau, Washington", "date": "November 15, 2026", "is_breaking": true, "views": 5540, "read_time": "3 mins", "summary": "Bipartisan US lawmakers on Capitol Hill celebrated the breakthrough achievements of top Indian-American tech executives and research scientists driving the US-India Initiative on Critical and Emerging Technologies (iCET).", "content": "WASHINGTON, D.C. — In a historic congressional reception held on Capitol Hill, leaders from both chambers of the United States Congress gathered to formally felicitate distinguished Indian-American scientists, semiconductor architects, and venture capital leaders for their pivotal role in strengthening the US-India Initiative on Critical and Emerging Technologies (iCET).\n\nThe congressional tribute recognized over twenty Indian-origin technologists whose research in quantum computing, advanced chip manufacturing, and ethical AI development has driven cross-border bilateral cooperation between Silicon Valley and India's burgeoning tech hubs in Bengaluru and Hyderabad.\n\nSpeaking at the reception, members of the Congressional Caucus on India and Indian-Americans highlighted that the Indian diaspora represents the quintessential success story of the American dream, contributing disproportionately to technological patents, medical innovations, and entrepreneurial employment across the United States."}, {"id": "news-004", "title": "Historic Diwali and Indian Heritage Festival at London's Trafalgar Square Draws Over 50,000 Visitors Across the UK", "category": "Culture & Community", "country": "United Kingdom (UK)", "city": "London", "author": "London Bureau, United Kingdom", "date": "November 15, 2026", "is_breaking": true, "views": 8090, "read_time": "3 mins", "summary": "Over 50,000 British-Indians and global visitors gathered at London's iconic Trafalgar Square to celebrate Diwali with traditional dance, yoga demonstrations, classical music, and authentic street cuisine.", "content": "LONDON — The heart of London was transformed into an ocean of lights, music, and vibrant colors as over 50,000 people converged on Trafalgar Square to mark the annual Diwali in London festival, organized in partnership with major British-Indian diaspora organizations and the Mayor of London's office.\n\nThe day-long celebrations showcased the rich cultural tapestry of India, featuring classical performances by Kathak and Bharatanatyam troupes, dynamic Punjabi bhangra fusion, Garba circles, and choral performances by diaspora youth ensembles. Stalls representing diverse regional associations from Gujarat, Punjab, Tamil Nadu, Bengal, and Kerala served traditional delicacies to festive crowds.\n\nSenior UK government ministers and the High Commissioner of India in London addressed the massive gathering, praising the British-Indian diaspora as a vibrant 'living bridge' that has enriched British economic life, public healthcare services, academic institutions, and civic leadership."}, {"id": "news-005", "title": "Germany Rolls Out 'Chancenkarte' Opportunity Card Scheme; Streamlines Visa Clearances for Skilled Indian Engineers and Technologists", "category": "Education & Youth", "country": "Germany", "city": "Berlin", "author": "European Bureau, Berlin", "date": "November 14, 2026", "is_breaking": true, "views": 4610, "read_time": "3 mins", "summary": "Germany's Federal Ministry of the Interior has expanded processing channels under its 'Chancenkarte' points-based immigration system, facilitating expedited work permits for qualified Indian STEM graduates.", "content": "BERLIN — Germany has introduced dedicated fast-track consular appointment slots and digital documentation verification systems under its landmark 'Chancenkarte' (Opportunity Card) immigration framework, specifically designed to attract high-caliber Indian software architects, automotive engineers, and renewable energy specialists.\n\nFollowing the successful implementation of the German-Indian Migration and Mobility Partnership Agreement, German consulates across New Delhi, Mumbai, Bengaluru, and Chennai have reported an unprecedented surge in applications from Indian STEM graduates. The Opportunity Card allows qualified applicants to reside in Germany for up to one year while seeking professional employment or undertaking trial internships.\n\nGerman industry federations have warmly welcomed the measure, emphasizing that German engineering firms face acute shortages of digital specialists and that Indian professionals bring exceptional mathematical rigor, technical agility, and intercultural adaptability to European corporate environments."}, {"id": "news-006", "title": "Distinguished Indian-Origin Educator Conferred Singapore's National Education Leadership Award for STEM Innovations", "category": "Diaspora Pride & Honours", "country": "Singapore", "city": "Singapore", "author": "Southeast Asia Bureau, Singapore", "date": "November 14, 2026", "is_breaking": true, "views": 4090, "read_time": "3 mins", "summary": "Prominent Singaporean academic Dr. Malathi Krishnan of the National Institute of Education has been awarded Singapore's prestigious National Education Leadership Honor for pioneering AI curricula in primary schools.", "content": "SINGAPORE — In a proud moment for the global Indian diaspora, Dr. Malathi Krishnan, a celebrated educational researcher and professor of curriculum studies at Singapore's National Institute of Education (NIE), was conferred the prestigious National Education Leadership Award by Singapore's Ministry of Education.\n\nThe award recognizes Dr. Krishnan's pioneering work in developing adaptive artificial intelligence learning tools for primary and secondary students, fostering critical thinking, coding fluency, and cross-cultural problem solving. Her innovative pedagogical models have been integrated across dozens of Southeast Asian educational institutions.\n\nDuring her acceptance speech, Dr. Krishnan paid tribute to her immigrant parents who arrived in Singapore in the 1960s, noting that the diaspora's deep reverence for education and community mentorship continues to inspire generations of young scholars across the Asia-Pacific region."}, {"id": "news-007", "title": "Ministry of External Affairs Upgrades 'MADAD 3.0' Multilingual Portal and 24x7 WhatsApp Helpline for Indian Workers in the Gulf", "category": "Welfare & Assistance", "country": "Saudi Arabia / Gulf Region", "city": "Riyadh", "author": "Consular Affairs Correspondent, New Delhi", "date": "November 13, 2026", "is_breaking": true, "views": 8650, "read_time": "3 mins", "summary": "To provide instantaneous grievance redressal and emergency repatriation support, the MEA has unveiled 'MADAD 3.0', featuring real-time AI status tracking and 24x7 helpline integration across all GCC nations.", "content": "RIYADH / NEW DELHI — In a decisive step toward safeguarding the welfare of over nine million Indian expatriates working across Saudi Arabia, UAE, Qatar, Kuwait, Oman, and Bahrain, the Ministry of External Affairs has officially launched 'MADAD 3.0', the next-generation digital grievance registration and emergency consular assistance platform.\n\nThe upgraded system integrates a dedicated 24x7 AI-driven multilingual WhatsApp helpline capable of conversing in Hindi, English, Malayalam, Tamil, Telugu, and Bengali. The platform connects directly with the labor welfare wings of Indian embassies and consulates across the Gulf, allowing distressed workers or their kin back home to report contractual disputes, medical emergencies, or passport issues with real-time ticket tracking.\n\nExternal Affairs officials reiterated that protecting the dignity, health, and legal rights of blue-collar Indian workers overseas remains among the highest foreign policy priorities of the Government of India, supported by the expanded reserves of the Indian Community Welfare Fund (ICWF)."}, {"id": "news-008", "title": "Australia-India ECTA Pact Unlocks Extended Post-Study Work Visas and Mutual Academic Degree Recognition for Indian Graduates", "category": "Immigration & Visas", "country": "Australia", "city": "Canberra", "author": "Oceania Bureau, Melbourne", "date": "November 13, 2026", "is_breaking": true, "views": 6120, "read_time": "3 mins", "summary": "Under the upgraded provisions of the Australia-India Economic Cooperation and Trade Agreement, Indian STEM and healthcare graduates from Australian universities can now access up to four years of post-study work authorization.", "content": "CANBERRA — Thousands of Indian international students currently studying across Australian universities have received a major career boost following the formal implementation of the expanded Education Qualifications Recognition mechanism under the Australia-India Economic Cooperation and Trade Agreement (ECTA).\n\nThe bilateral pact guarantees reciprocal recognition of university degrees and professional certifications in engineering, information technology, nursing, and business management. Crucially, eligible Indian students completing master's or doctoral degrees in critical STEM fields are now eligible for extended post-study work visas of up to four years, facilitating practical industrial training in Australian tech hubs.\n\nAustralian education and trade officials remarked that Indian students represent the vibrant vanguard of bilateral innovation, contributing significantly to university research labs and addressing regional labor shortages in key industrial sectors across New South Wales, Victoria, and Queensland."}, {"id": "news-009", "title": "Indian-Origin Tech Leaders in USA Launch Venture Capital Initiative to Fund Advanced Tech Startups", "category": "Culture & Community", "country": "USA", "city": "San Francisco", "author": "NRI.news Bureau, San Francisco", "date": "November 8, 2026", "is_breaking": false, "views": 5879, "read_time": "4 mins", "summary": "Indian entrepreneurs in San Francisco have established a dedicated investment coalition to accelerate cross-border technological partnerships with India.", "content": "San Francisco — Highlighting the enduring technological dynamism of the Indian diaspora, leading Silicon Valley and global investors of Indian descent have formed a high-impact venture consortium focused on supporting next-generation semiconductor, cloud computing, and AI hardware enterprises.\n\nThe multi-million dollar fund seeks to bridge research facilities in USA with pioneering design centers in Bengaluru and Hyderabad, offering early-stage seed capital and executive mentorship to promethean deep-tech founders.\n\nSpeaking at the formal launch event, consortium leaders underscored that overseas Indians represent an irreplaceable bridge for foreign direct investment, talent mobility, and sovereign technological self-reliance."}, {"id": "news-010", "title": "Indian Business Chamber in Toronto Hosts Annual Global Diaspora Trade and Investment Conclave", "category": "Culture & Community", "country": "Canada", "city": "Toronto", "author": "NRI.news Bureau, Toronto", "date": "November 7, 2026", "is_breaking": false, "views": 4554, "read_time": "2 mins", "summary": "Prominent Indian industrialists and business owners in Canada convened for a high-profile business summit exploring green energy, fintech, and bilateral logistics.", "content": "Toronto — Over 400 Indian-origin corporate executives, trade delegates, and export entrepreneurs gathered in Toronto for the annual Global Diaspora Trade Summit, focused on boosting bilateral commercial relations with India.\n\nThe conference featured thematic panel discussions on supply chain resilience, cross-border payments, renewable energy adoption, and bilateral trade facilitation under recent economic partnership agreements.\n\nDiplomatic representatives from the Indian mission praised the chamber for its proactive leadership in championing Indian industrial excellence and facilitating bilateral investment flows between India and Canada."}, {"id": "news-011", "title": "Indian Diaspora Association in Riyadh Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Saudi Arabia", "city": "Riyadh", "author": "NRI.news Bureau, Riyadh", "date": "November 6, 2026", "is_breaking": false, "views": 3544, "read_time": "3 mins", "summary": "Overseas Indians in Saudi Arabia have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Riyadh — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Riyadh have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Saudi Arabia."}, {"id": "news-012", "title": "Indian Diaspora Association in Tokyo Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Japan", "city": "Tokyo", "author": "NRI.news Bureau, Tokyo", "date": "November 5, 2026", "is_breaking": false, "views": 4012, "read_time": "4 mins", "summary": "Overseas Indians in Japan have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Tokyo — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Tokyo have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Japan."}, {"id": "news-013", "title": "Indian Diaspora Association in Durban Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "South Africa", "city": "Durban", "author": "NRI.news Bureau, Durban", "date": "November 4, 2026", "is_breaking": false, "views": 4113, "read_time": "2 mins", "summary": "Overseas Indians in South Africa have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Durban — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Durban have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and South Africa."}, {"id": "news-014", "title": "Indian Diaspora Association in Paris Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "France", "city": "Paris", "author": "NRI.news Bureau, Paris", "date": "November 3, 2026", "is_breaking": false, "views": 3599, "read_time": "3 mins", "summary": "Overseas Indians in France have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Paris — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Paris have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and France."}, {"id": "news-015", "title": "Indian Diaspora Association in Kuala Lumpur Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Malaysia", "city": "Kuala Lumpur", "author": "NRI.news Bureau, Kuala Lumpur", "date": "November 16, 2026", "is_breaking": false, "views": 6180, "read_time": "4 mins", "summary": "Overseas Indians in Malaysia have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Kuala Lumpur — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Kuala Lumpur have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Malaysia."}, {"id": "news-016", "title": "Indian Diaspora Association in Doha Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Qatar", "city": "Doha", "author": "NRI.news Bureau, Doha", "date": "November 15, 2026", "is_breaking": false, "views": 1889, "read_time": "2 mins", "summary": "Overseas Indians in Qatar have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Doha — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Doha have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Qatar."}, {"id": "news-017", "title": "Indian Business Chamber in Muscat Hosts Annual Global Diaspora Trade and Investment Conclave", "category": "Culture & Community", "country": "Oman", "city": "Muscat", "author": "NRI.news Bureau, Muscat", "date": "November 14, 2026", "is_breaking": false, "views": 4352, "read_time": "3 mins", "summary": "Prominent Indian industrialists and business owners in Oman convened for a high-profile business summit exploring green energy, fintech, and bilateral logistics.", "content": "Muscat — Over 400 Indian-origin corporate executives, trade delegates, and export entrepreneurs gathered in Muscat for the annual Global Diaspora Trade Summit, focused on boosting bilateral commercial relations with India.\n\nThe conference featured thematic panel discussions on supply chain resilience, cross-border payments, renewable energy adoption, and bilateral trade facilitation under recent economic partnership agreements.\n\nDiplomatic representatives from the Indian mission praised the chamber for its proactive leadership in championing Indian industrial excellence and facilitating bilateral investment flows between India and Oman."}, {"id": "news-018", "title": "Indian Diaspora Association in Amsterdam Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Netherlands", "city": "Amsterdam", "author": "NRI.news Bureau, Amsterdam", "date": "November 13, 2026", "is_breaking": false, "views": 4499, "read_time": "4 mins", "summary": "Overseas Indians in Netherlands have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Amsterdam — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Amsterdam have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Netherlands."}, {"id": "news-019", "title": "Indian Community in Port Louis Celebrates Grand Cultural Festival Highlighting India's Diverse Heritage", "category": "Culture & Community", "country": "Mauritius", "city": "Port Louis", "author": "NRI.news Bureau, Port Louis", "date": "November 12, 2026", "is_breaking": false, "views": 2214, "read_time": "2 mins", "summary": "Thousands of diaspora families in Mauritius celebrated regional festivals with traditional folk performances, art exhibits, and philanthropic food distribution.", "content": "Port Louis — The Indian expatriate community in Port Louis staged a spectacular multi-day cultural festival celebrating India's unity in diversity, drawing enthusiastic participation from diaspora families as well as local residents.\n\nThe festivities featured elaborate classical recitals, regional folk arts, culinary exhibitions, and a voluntary charitable drive supporting local social causes in Port Louis.\n\nCommunity elders and civic dignitaries commended the youth volunteers for preserving their timeless cultural roots while contributing conscientiously to the civic and economic life of their adopted homeland."}, {"id": "news-020", "title": "Indian Diaspora Association in Auckland Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "New Zealand", "city": "Auckland", "author": "NRI.news Bureau, Auckland", "date": "November 11, 2026", "is_breaking": false, "views": 5307, "read_time": "3 mins", "summary": "Overseas Indians in New Zealand have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Auckland — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Auckland have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and New Zealand."}, {"id": "news-021", "title": "Association of Indian Doctors in Kuwait Launches Free Community Healthcare and Telemedicine Camps", "category": "Culture & Community", "country": "Kuwait", "city": "Kuwait City", "author": "NRI.news Bureau, Kuwait City", "date": "November 10, 2026", "is_breaking": false, "views": 3992, "read_time": "4 mins", "summary": "Indian-origin medical practitioners in Kuwait City have rolled out extensive health awareness and free check-up camps for vulnerable community members.", "content": "Kuwait City — Exemplifying the diaspora's deep-rooted commitment to public welfare, the Association of Indian Physicians in Kuwait conducted a comprehensive free medical screening camp and preventive healthcare seminar in Kuwait City.\n\nA voluntary team of Indian cardiologists, endocrinologists, and general physicians provided free consultations, diagnostic screenings, and lifestyle guidance to hundreds of expatriate workers and senior citizens.\n\nThe initiative received widespread accolades from local municipal authorities and the Indian embassy for providing compassionate, frontline care to underserved populations."}, {"id": "news-022", "title": "Indian Community in Suva Celebrates Grand Cultural Festival Highlighting India's Diverse Heritage", "category": "Culture & Community", "country": "Fiji", "city": "Suva", "author": "NRI.news Bureau, Suva", "date": "November 9, 2026", "is_breaking": false, "views": 6451, "read_time": "2 mins", "summary": "Thousands of diaspora families in Fiji celebrated regional festivals with traditional folk performances, art exhibits, and philanthropic food distribution.", "content": "Suva — The Indian expatriate community in Suva staged a spectacular multi-day cultural festival celebrating India's unity in diversity, drawing enthusiastic participation from diaspora families as well as local residents.\n\nThe festivities featured elaborate classical recitals, regional folk arts, culinary exhibitions, and a voluntary charitable drive supporting local social causes in Suva.\n\nCommunity elders and civic dignitaries commended the youth volunteers for preserving their timeless cultural roots while contributing conscientiously to the civic and economic life of their adopted homeland."}, {"id": "news-023", "title": "Indian Diaspora Association in Nairobi Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Kenya", "city": "Nairobi", "author": "NRI.news Bureau, Nairobi", "date": "November 8, 2026", "is_breaking": false, "views": 5154, "read_time": "3 mins", "summary": "Overseas Indians in Kenya have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Nairobi — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Nairobi have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Kenya."}, {"id": "news-024", "title": "Indian Diaspora Association in Milan Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Italy", "city": "Milan", "author": "NRI.news Bureau, Milan", "date": "November 7, 2026", "is_breaking": false, "views": 2645, "read_time": "4 mins", "summary": "Overseas Indians in Italy have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Milan — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Milan have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Italy."}, {"id": "news-025", "title": "Indian Diaspora Association in Geneva Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Switzerland", "city": "Geneva", "author": "NRI.news Bureau, Geneva", "date": "November 6, 2026", "is_breaking": false, "views": 5406, "read_time": "2 mins", "summary": "Overseas Indians in Switzerland have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Geneva — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Geneva have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Switzerland."}, {"id": "news-026", "title": "Indian Diaspora Association in Port of Spain Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Trinidad and Tobago", "city": "Port of Spain", "author": "NRI.news Bureau, Port of Spain", "date": "November 5, 2026", "is_breaking": false, "views": 5408, "read_time": "3 mins", "summary": "Overseas Indians in Trinidad and Tobago have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Port of Spain — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Port of Spain have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Trinidad and Tobago."}, {"id": "news-027", "title": "Indian Community in Moscow Celebrates Grand Cultural Festival Highlighting India's Diverse Heritage", "category": "Culture & Community", "country": "Russia", "city": "Moscow", "author": "NRI.news Bureau, Moscow", "date": "November 4, 2026", "is_breaking": false, "views": 5082, "read_time": "4 mins", "summary": "Thousands of diaspora families in Russia celebrated regional festivals with traditional folk performances, art exhibits, and philanthropic food distribution.", "content": "Moscow — The Indian expatriate community in Moscow staged a spectacular multi-day cultural festival celebrating India's unity in diversity, drawing enthusiastic participation from diaspora families as well as local residents.\n\nThe festivities featured elaborate classical recitals, regional folk arts, culinary exhibitions, and a voluntary charitable drive supporting local social causes in Moscow.\n\nCommunity elders and civic dignitaries commended the youth volunteers for preserving their timeless cultural roots while contributing conscientiously to the civic and economic life of their adopted homeland."}, {"id": "news-028", "title": "Indian Community in Kathmandu Celebrates Grand Cultural Festival Highlighting India's Diverse Heritage", "category": "Culture & Community", "country": "Nepal", "city": "Kathmandu", "author": "NRI.news Bureau, Kathmandu", "date": "November 3, 2026", "is_breaking": false, "views": 3563, "read_time": "2 mins", "summary": "Thousands of diaspora families in Nepal celebrated regional festivals with traditional folk performances, art exhibits, and philanthropic food distribution.", "content": "Kathmandu — The Indian expatriate community in Kathmandu staged a spectacular multi-day cultural festival celebrating India's unity in diversity, drawing enthusiastic participation from diaspora families as well as local residents.\n\nThe festivities featured elaborate classical recitals, regional folk arts, culinary exhibitions, and a voluntary charitable drive supporting local social causes in Kathmandu.\n\nCommunity elders and civic dignitaries commended the youth volunteers for preserving their timeless cultural roots while contributing conscientiously to the civic and economic life of their adopted homeland."}, {"id": "news-029", "title": "Leading Universities in USA Expand Research Fellowships and Exchange Programs for Indian Scholars", "category": "Education & Youth", "country": "USA", "city": "New York", "author": "NRI.news Bureau, New York", "date": "November 16, 2026", "is_breaking": false, "views": 2800, "read_time": "3 mins", "summary": "Higher education institutions in New York have unveiled new scholarship packages and academic collaboration agreements with Indian higher learning institutes.", "content": "New York — In a major expansion of international academic cooperation, premier universities across USA have announced dedicated research fellowships and post-doctoral grants for Indian postgraduate researchers in life sciences, engineering, and digital public infrastructure.\n\nThe bilateral educational accord will allow reciprocal credit transfers, joint degrees, and sponsored industrial placements with leading technology and biomedical conglomerates.\n\nIndian student welfare associations across New York welcomed the announcement, emphasizing that quality higher education continues to serve as an enduring cornerstone of the diaspora's global mobility and leadership."}, {"id": "news-030", "title": "Indian Diaspora Association in Birmingham Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "UK", "city": "Birmingham", "author": "NRI.news Bureau, Birmingham", "date": "November 15, 2026", "is_breaking": false, "views": 2404, "read_time": "4 mins", "summary": "Overseas Indians in UK have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Birmingham — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Birmingham have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and UK."}, {"id": "news-031", "title": "Indian Diaspora Association in Dublin Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Ireland", "city": "Dublin", "author": "NRI.news Bureau, Dublin", "date": "November 14, 2026", "is_breaking": false, "views": 6388, "read_time": "2 mins", "summary": "Overseas Indians in Ireland have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Dublin — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Dublin have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Ireland."}, {"id": "news-032", "title": "Indian Diaspora Association in Moscow Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Russia / Kazakhstan", "city": "Moscow", "author": "NRI.news Bureau, Moscow", "date": "November 13, 2026", "is_breaking": false, "views": 2837, "read_time": "3 mins", "summary": "Overseas Indians in Russia / Kazakhstan have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Moscow — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Moscow have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Russia / Kazakhstan."}, {"id": "news-033", "title": "Indian Diaspora Association in Brisbane Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Australia", "city": "Brisbane", "author": "NRI.news Bureau, Brisbane", "date": "November 12, 2026", "is_breaking": false, "views": 5283, "read_time": "4 mins", "summary": "Overseas Indians in Australia have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Brisbane — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Brisbane have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Australia."}, {"id": "news-034", "title": "Indian Diaspora Association in Dammam Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Saudi Arabia", "city": "Dammam", "author": "NRI.news Bureau, Dammam", "date": "November 11, 2026", "is_breaking": false, "views": 6209, "read_time": "2 mins", "summary": "Overseas Indians in Saudi Arabia have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Dammam — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Dammam have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Saudi Arabia."}, {"id": "news-035", "title": "Indian Diaspora Association in Lagos Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Nigeria", "city": "Lagos", "author": "NRI.news Bureau, Lagos", "date": "November 10, 2026", "is_breaking": false, "views": 3262, "read_time": "3 mins", "summary": "Overseas Indians in Nigeria have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Lagos — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Lagos have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Nigeria."}, {"id": "news-036", "title": "Indian Diaspora Association in Warsaw Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Ukraine / Europe", "city": "Warsaw", "author": "NRI.news Bureau, Warsaw", "date": "November 9, 2026", "is_breaking": false, "views": 6584, "read_time": "4 mins", "summary": "Overseas Indians in Ukraine / Europe have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Warsaw — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Warsaw have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Ukraine / Europe."}, {"id": "news-037", "title": "Indian Diaspora Association in Manama Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Bahrain", "city": "Manama", "author": "NRI.news Bureau, Manama", "date": "November 8, 2026", "is_breaking": false, "views": 4375, "read_time": "2 mins", "summary": "Overseas Indians in Bahrain have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Manama — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Manama have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Bahrain."}, {"id": "news-038", "title": "Indian Business Chamber in Cairo Hosts Annual Global Diaspora Trade and Investment Conclave", "category": "Culture & Community", "country": "Egypt", "city": "Cairo", "author": "NRI.news Bureau, Cairo", "date": "November 7, 2026", "is_breaking": false, "views": 5999, "read_time": "3 mins", "summary": "Prominent Indian industrialists and business owners in Egypt convened for a high-profile business summit exploring green energy, fintech, and bilateral logistics.", "content": "Cairo — Over 400 Indian-origin corporate executives, trade delegates, and export entrepreneurs gathered in Cairo for the annual Global Diaspora Trade Summit, focused on boosting bilateral commercial relations with India.\n\nThe conference featured thematic panel discussions on supply chain resilience, cross-border payments, renewable energy adoption, and bilateral trade facilitation under recent economic partnership agreements.\n\nDiplomatic representatives from the Indian mission praised the chamber for its proactive leadership in championing Indian industrial excellence and facilitating bilateral investment flows between India and Egypt."}, {"id": "news-039", "title": "Indian Diaspora Association in Houston Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "USA", "city": "Houston", "author": "NRI.news Bureau, Houston", "date": "November 6, 2026", "is_breaking": false, "views": 6986, "read_time": "4 mins", "summary": "Overseas Indians in USA have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Houston — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Houston have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and USA."}, {"id": "news-040", "title": "Association of Indian Doctors in UK Launches Free Community Healthcare and Telemedicine Camps", "category": "Culture & Community", "country": "UK", "city": "Manchester", "author": "NRI.news Bureau, Manchester", "date": "November 5, 2026", "is_breaking": false, "views": 2415, "read_time": "2 mins", "summary": "Indian-origin medical practitioners in Manchester have rolled out extensive health awareness and free check-up camps for vulnerable community members.", "content": "Manchester — Exemplifying the diaspora's deep-rooted commitment to public welfare, the Association of Indian Physicians in UK conducted a comprehensive free medical screening camp and preventive healthcare seminar in Manchester.\n\nA voluntary team of Indian cardiologists, endocrinologists, and general physicians provided free consultations, diagnostic screenings, and lifestyle guidance to hundreds of expatriate workers and senior citizens.\n\nThe initiative received widespread accolades from local municipal authorities and the Indian embassy for providing compassionate, frontline care to underserved populations."}, {"id": "news-041", "title": "Indian Diaspora Association in Stockholm Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Sweden", "city": "Stockholm", "author": "NRI.news Bureau, Stockholm", "date": "November 4, 2026", "is_breaking": false, "views": 7402, "read_time": "3 mins", "summary": "Overseas Indians in Sweden have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Stockholm — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Stockholm have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Sweden."}, {"id": "news-042", "title": "Leading Universities in Australia Expand Research Fellowships and Exchange Programs for Indian Scholars", "category": "Culture & Community", "country": "Australia", "city": "Melbourne", "author": "NRI.news Bureau, Melbourne", "date": "November 3, 2026", "is_breaking": false, "views": 6637, "read_time": "4 mins", "summary": "Higher education institutions in Melbourne have unveiled new scholarship packages and academic collaboration agreements with Indian higher learning institutes.", "content": "Melbourne — In a major expansion of international academic cooperation, premier universities across Australia have announced dedicated research fellowships and post-doctoral grants for Indian postgraduate researchers in life sciences, engineering, and digital public infrastructure.\n\nThe bilateral educational accord will allow reciprocal credit transfers, joint degrees, and sponsored industrial placements with leading technology and biomedical conglomerates.\n\nIndian student welfare associations across Melbourne welcomed the announcement, emphasizing that quality higher education continues to serve as an enduring cornerstone of the diaspora's global mobility and leadership."}, {"id": "news-043", "title": "Indian Diaspora Association in Singapore City Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Singapore", "city": "Singapore City", "author": "NRI.news Bureau, Singapore City", "date": "November 16, 2026", "is_breaking": false, "views": 7191, "read_time": "2 mins", "summary": "Overseas Indians in Singapore have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Singapore City — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Singapore City have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Singapore."}, {"id": "news-044", "title": "Association of Indian Doctors in USA Launches Free Community Healthcare and Telemedicine Camps", "category": "Culture & Community", "country": "USA", "city": "Detroit", "author": "NRI.news Bureau, Detroit", "date": "November 15, 2026", "is_breaking": false, "views": 6394, "read_time": "3 mins", "summary": "Indian-origin medical practitioners in Detroit have rolled out extensive health awareness and free check-up camps for vulnerable community members.", "content": "Detroit — Exemplifying the diaspora's deep-rooted commitment to public welfare, the Association of Indian Physicians in USA conducted a comprehensive free medical screening camp and preventive healthcare seminar in Detroit.\n\nA voluntary team of Indian cardiologists, endocrinologists, and general physicians provided free consultations, diagnostic screenings, and lifestyle guidance to hundreds of expatriate workers and senior citizens.\n\nThe initiative received widespread accolades from local municipal authorities and the Indian embassy for providing compassionate, frontline care to underserved populations."}, {"id": "news-045", "title": "Indian Diaspora Association in Vancouver Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Canada", "city": "Vancouver", "author": "NRI.news Bureau, Vancouver", "date": "November 14, 2026", "is_breaking": false, "views": 2581, "read_time": "4 mins", "summary": "Overseas Indians in Canada have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Vancouver — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Vancouver have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Canada."}, {"id": "news-046", "title": "Leading Universities in UK Expand Research Fellowships and Exchange Programs for Indian Scholars", "category": "Culture & Community", "country": "UK", "city": "Cambridge", "author": "NRI.news Bureau, Cambridge", "date": "November 13, 2026", "is_breaking": false, "views": 7505, "read_time": "2 mins", "summary": "Higher education institutions in Cambridge have unveiled new scholarship packages and academic collaboration agreements with Indian higher learning institutes.", "content": "Cambridge — In a major expansion of international academic cooperation, premier universities across UK have announced dedicated research fellowships and post-doctoral grants for Indian postgraduate researchers in life sciences, engineering, and digital public infrastructure.\n\nThe bilateral educational accord will allow reciprocal credit transfers, joint degrees, and sponsored industrial placements with leading technology and biomedical conglomerates.\n\nIndian student welfare associations across Cambridge welcomed the announcement, emphasizing that quality higher education continues to serve as an enduring cornerstone of the diaspora's global mobility and leadership."}, {"id": "news-047", "title": "Indian Diaspora Association in Dubai Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "UAE", "city": "Dubai", "author": "NRI.news Bureau, Dubai", "date": "November 12, 2026", "is_breaking": false, "views": 2381, "read_time": "3 mins", "summary": "Overseas Indians in UAE have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Dubai — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Dubai have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and UAE."}, {"id": "news-048", "title": "Indian Community in Bangkok Celebrates Grand Cultural Festival Highlighting India's Diverse Heritage", "category": "Culture & Community", "country": "Thailand", "city": "Bangkok", "author": "NRI.news Bureau, Bangkok", "date": "November 11, 2026", "is_breaking": false, "views": 5738, "read_time": "4 mins", "summary": "Thousands of diaspora families in Thailand celebrated regional festivals with traditional folk performances, art exhibits, and philanthropic food distribution.", "content": "Bangkok — The Indian expatriate community in Bangkok staged a spectacular multi-day cultural festival celebrating India's unity in diversity, drawing enthusiastic participation from diaspora families as well as local residents.\n\nThe festivities featured elaborate classical recitals, regional folk arts, culinary exhibitions, and a voluntary charitable drive supporting local social causes in Bangkok.\n\nCommunity elders and civic dignitaries commended the youth volunteers for preserving their timeless cultural roots while contributing conscientiously to the civic and economic life of their adopted homeland."}, {"id": "news-049", "title": "Leading Universities in Germany Expand Research Fellowships and Exchange Programs for Indian Scholars", "category": "Culture & Community", "country": "Germany", "city": "Heidelberg", "author": "NRI.news Bureau, Heidelberg", "date": "November 10, 2026", "is_breaking": false, "views": 4375, "read_time": "2 mins", "summary": "Higher education institutions in Heidelberg have unveiled new scholarship packages and academic collaboration agreements with Indian higher learning institutes.", "content": "Heidelberg — In a major expansion of international academic cooperation, premier universities across Germany have announced dedicated research fellowships and post-doctoral grants for Indian postgraduate researchers in life sciences, engineering, and digital public infrastructure.\n\nThe bilateral educational accord will allow reciprocal credit transfers, joint degrees, and sponsored industrial placements with leading technology and biomedical conglomerates.\n\nIndian student welfare associations across Heidelberg welcomed the announcement, emphasizing that quality higher education continues to serve as an enduring cornerstone of the diaspora's global mobility and leadership."}, {"id": "news-050", "title": "Indian Diaspora Association in Madrid Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Spain", "city": "Madrid", "author": "NRI.news Bureau, Madrid", "date": "November 9, 2026", "is_breaking": false, "views": 3476, "read_time": "3 mins", "summary": "Overseas Indians in Spain have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Madrid — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Madrid have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Spain."}, {"id": "news-051", "title": "Indian Community in Bali / Jakarta Celebrates Grand Cultural Festival Highlighting India's Diverse Heritage", "category": "Culture & Community", "country": "Indonesia", "city": "Bali / Jakarta", "author": "NRI.news Bureau, Bali / Jakarta", "date": "November 8, 2026", "is_breaking": false, "views": 6088, "read_time": "4 mins", "summary": "Thousands of diaspora families in Indonesia celebrated regional festivals with traditional folk performances, art exhibits, and philanthropic food distribution.", "content": "Bali / Jakarta — The Indian expatriate community in Bali / Jakarta staged a spectacular multi-day cultural festival celebrating India's unity in diversity, drawing enthusiastic participation from diaspora families as well as local residents.\n\nThe festivities featured elaborate classical recitals, regional folk arts, culinary exhibitions, and a voluntary charitable drive supporting local social causes in Bali / Jakarta.\n\nCommunity elders and civic dignitaries commended the youth volunteers for preserving their timeless cultural roots while contributing conscientiously to the civic and economic life of their adopted homeland."}, {"id": "news-052", "title": "Indian Diaspora Association in Paramaribo Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Suriname", "city": "Paramaribo", "author": "NRI.news Bureau, Paramaribo", "date": "November 7, 2026", "is_breaking": false, "views": 6702, "read_time": "2 mins", "summary": "Overseas Indians in Suriname have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Paramaribo — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Paramaribo have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Suriname."}, {"id": "news-053", "title": "Indian Diaspora Association in Georgetown Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Guyana", "city": "Georgetown", "author": "NRI.news Bureau, Georgetown", "date": "November 6, 2026", "is_breaking": false, "views": 3099, "read_time": "3 mins", "summary": "Overseas Indians in Guyana have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Georgetown — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Georgetown have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Guyana."}, {"id": "news-054", "title": "Indian Diaspora Association in Salalah Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Oman", "city": "Salalah", "author": "NRI.news Bureau, Salalah", "date": "November 5, 2026", "is_breaking": false, "views": 7056, "read_time": "4 mins", "summary": "Overseas Indians in Oman have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Salalah — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Salalah have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Oman."}, {"id": "news-055", "title": "Indian Diaspora Association in Kuwait City Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Kuwait", "city": "Kuwait City", "author": "NRI.news Bureau, Kuwait City", "date": "November 4, 2026", "is_breaking": false, "views": 3111, "read_time": "2 mins", "summary": "Overseas Indians in Kuwait have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Kuwait City — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Kuwait City have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Kuwait."}, {"id": "news-056", "title": "Indian Diaspora Association in Accra Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Ghana", "city": "Accra", "author": "NRI.news Bureau, Accra", "date": "November 3, 2026", "is_breaking": false, "views": 5767, "read_time": "3 mins", "summary": "Overseas Indians in Ghana have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Accra — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Accra have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Ghana."}, {"id": "news-057", "title": "Indian Diaspora Association in Warsaw Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Poland", "city": "Warsaw", "author": "NRI.news Bureau, Warsaw", "date": "November 16, 2026", "is_breaking": false, "views": 2601, "read_time": "4 mins", "summary": "Overseas Indians in Poland have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Warsaw — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Warsaw have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Poland."}, {"id": "news-058", "title": "Indian Diaspora Association in Sao Paulo Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Brazil", "city": "Sao Paulo", "author": "NRI.news Bureau, Sao Paulo", "date": "November 15, 2026", "is_breaking": false, "views": 5920, "read_time": "2 mins", "summary": "Overseas Indians in Brazil have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Sao Paulo — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Sao Paulo have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Brazil."}, {"id": "news-059", "title": "Indian Diaspora Association in Washington D.C. Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "USA", "city": "Washington D.C.", "author": "NRI.news Bureau, Washington D.C.", "date": "November 14, 2026", "is_breaking": false, "views": 7293, "read_time": "3 mins", "summary": "Overseas Indians in USA have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Washington D.C. — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Washington D.C. have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and USA."}, {"id": "news-060", "title": "Indian Diaspora Association in Paris Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "France", "city": "Paris", "author": "NRI.news Bureau, Paris", "date": "November 13, 2026", "is_breaking": false, "views": 3125, "read_time": "4 mins", "summary": "Overseas Indians in France have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Paris — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Paris have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and France."}, {"id": "news-061", "title": "Indian Diaspora Association in Tokyo Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Japan", "city": "Tokyo", "author": "NRI.news Bureau, Tokyo", "date": "November 12, 2026", "is_breaking": false, "views": 4535, "read_time": "2 mins", "summary": "Overseas Indians in Japan have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Tokyo — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Tokyo have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Japan."}, {"id": "news-062", "title": "Indian Diaspora Association in Beirut Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Syria / Lebanon", "city": "Beirut", "author": "NRI.news Bureau, Beirut", "date": "November 11, 2026", "is_breaking": false, "views": 2848, "read_time": "3 mins", "summary": "Overseas Indians in Syria / Lebanon have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Beirut — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Beirut have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Syria / Lebanon."}, {"id": "news-063", "title": "Indian Diaspora Association in Seoul Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "South Korea", "city": "Seoul", "author": "NRI.news Bureau, Seoul", "date": "November 10, 2026", "is_breaking": false, "views": 4516, "read_time": "4 mins", "summary": "Overseas Indians in South Korea have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Seoul — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Seoul have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and South Korea."}, {"id": "news-064", "title": "Indian Diaspora Association in Dakar Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Senegal", "city": "Dakar", "author": "NRI.news Bureau, Dakar", "date": "November 9, 2026", "is_breaking": false, "views": 7447, "read_time": "2 mins", "summary": "Overseas Indians in Senegal have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Dakar — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Dakar have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Senegal."}, {"id": "news-065", "title": "Indian Community in Vienna Celebrates Grand Cultural Festival Highlighting India's Diverse Heritage", "category": "Culture & Community", "country": "Austria", "city": "Vienna", "author": "NRI.news Bureau, Vienna", "date": "November 8, 2026", "is_breaking": false, "views": 7194, "read_time": "3 mins", "summary": "Thousands of diaspora families in Austria celebrated regional festivals with traditional folk performances, art exhibits, and philanthropic food distribution.", "content": "Vienna — The Indian expatriate community in Vienna staged a spectacular multi-day cultural festival celebrating India's unity in diversity, drawing enthusiastic participation from diaspora families as well as local residents.\n\nThe festivities featured elaborate classical recitals, regional folk arts, culinary exhibitions, and a voluntary charitable drive supporting local social causes in Vienna.\n\nCommunity elders and civic dignitaries commended the youth volunteers for preserving their timeless cultural roots while contributing conscientiously to the civic and economic life of their adopted homeland."}, {"id": "news-066", "title": "Indian Diaspora Association in Victoria Inaugurates New Community Support and Innovation Center", "category": "Culture & Community", "country": "Seychelles", "city": "Victoria", "author": "NRI.news Bureau, Victoria", "date": "November 7, 2026", "is_breaking": false, "views": 7616, "read_time": "4 mins", "summary": "Overseas Indians in Seychelles have established a modern community facilitation center providing legal aid, educational mentoring, and consular coordination.", "content": "Victoria — In an inspiring demonstration of grassroots community solidarity, Indian expatriates in Victoria have inaugurated a state-of-the-art Community Assistance and Youth Innovation Center to support overseas Indians.\n\nThe newly opened facility will host free legal clinics, job-readiness workshops for newly arrived immigrants, language coaching, and emergency coordination desks in partnership with the local Indian mission.\n\nRepresentatives from the Embassy of India attended the inaugural ceremony, commending the community's exemplary civic consciousness and enduring bridge-building between India and Seychelles."}, {"id": "news-067", "title": "Indian Business Chamber in Panama City Hosts Annual Global Diaspora Trade and Investment Conclave", "category": "Culture & Community", "country": "Panama", "city": "Panama City", "author": "NRI.news Bureau, Panama City", "date": "November 6, 2026", "is_breaking": false, "views": 7849, "read_time": "2 mins", "summary": "Prominent Indian industrialists and business owners in Panama convened for a high-profile business summit exploring green energy, fintech, and bilateral logistics.", "content": "Panama City — Over 400 Indian-origin corporate executives, trade delegates, and export entrepreneurs gathered in Panama City for the annual Global Diaspora Trade Summit, focused on boosting bilateral commercial relations with India.\n\nThe conference featured thematic panel discussions on supply chain resilience, cross-border payments, renewable energy adoption, and bilateral trade facilitation under recent economic partnership agreements.\n\nDiplomatic representatives from the Indian mission praised the chamber for its proactive leadership in championing Indian industrial excellence and facilitating bilateral investment flows between India and Panama."}, {"id": "news-068", "title": "Indian Business Chamber in Harare Hosts Annual Global Diaspora Trade and Investment Conclave", "category": "Culture & Community", "country": "Zimbabwe", "city": "Harare", "author": "NRI.news Bureau, Harare", "date": "November 5, 2026", "is_breaking": false, "views": 7587, "read_time": "3 mins", "summary": "Prominent Indian industrialists and business owners in Zimbabwe convened for a high-profile business summit exploring green energy, fintech, and bilateral logistics.", "content": "Harare — Over 400 Indian-origin corporate executives, trade delegates, and export entrepreneurs gathered in Harare for the annual Global Diaspora Trade Summit, focused on boosting bilateral commercial relations with India.\n\nThe conference featured thematic panel discussions on supply chain resilience, cross-border payments, renewable energy adoption, and bilateral trade facilitation under recent economic partnership agreements.\n\nDiplomatic representatives from the Indian mission praised the chamber for its proactive leadership in championing Indian industrial excellence and facilitating bilateral investment flows between India and Zimbabwe."}];
+    const STORAGE_KEY = 'nri_news_db';
+
+    function getNewsDatabase() {
+      const stored = localStorage.getItem(STORAGE_KEY);
+      if (stored) {
+        try {
+          const parsed = JSON.parse(stored);
+          if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        } catch(e) {}
+      }
+      return EMBEDDED_NEWS;
+    }
+
+    let currentArticle = null;
+    let allNews = [];
+
+    function getQueryParam(param) {
+      const urlParams = new URLSearchParams(window.location.search);
+      if (urlParams.has(param)) return urlParams.get(param);
+      if (window.location.hash) {
+        return window.location.hash.replace('#', '');
+      }
+      return null;
+    }
+
+    function loadArticle() {
+      allNews = getNewsDatabase();
+      let articleId = getQueryParam('id');
+
+      if (!articleId && allNews.length > 0) {
+        articleId = allNews[0].id;
+      }
+
+      currentArticle = allNews.find(item => item.id === articleId);
+
+      if (!currentArticle && allNews.length > 0) {
+        currentArticle = allNews[0];
+      }
+
+      if (!currentArticle) {
+        document.getElementById('articleHeadline').innerText = 'Article Not Found';
+        document.getElementById('articleBody').innerHTML = '<p>We are sorry, the requested story could not be found. Please return to the <a href="index.html">Home Page</a>.</p>';
+        return;
+      }
+
+      document.title = `${currentArticle.title} | NRI.news`;
+
+      document.getElementById('mastheadDate').innerText = currentArticle.date || 'November 16, 2026';
+      document.getElementById('mastheadLocation').innerText = `${currentArticle.city || ''}, ${currentArticle.country || ''}`.replace(/^,\s*|\s*,$/g, '');
+      document.getElementById('mastheadCategory').innerText = currentArticle.category || 'News Desk';
+      document.getElementById('mastheadAuthor').innerText = currentArticle.author || 'NRI.news Bureau';
+
+      document.getElementById('breadcrumbCategory').innerText = currentArticle.category || 'News Desk';
+      document.getElementById('breadcrumbTitle').innerText = (currentArticle.title || '').substring(0, 45) + '...';
+
+      document.getElementById('articleHeadline').innerText = currentArticle.title || '';
+      document.getElementById('articleAuthor').innerText = currentArticle.author || 'NRI.news Bureau';
+      document.getElementById('articleDate').innerText = currentArticle.date || 'November 16, 2026';
+      document.getElementById('articleLocation').innerText = `${currentArticle.city || ''}, ${currentArticle.country || ''}`.replace(/^,\s*|\s*,$/g, '');
+
+      if (currentArticle.is_breaking || currentArticle.breaking) {
+        document.getElementById('articleBreakingBadge').style.display = 'inline-flex';
+      } else {
+        document.getElementById('articleBreakingBadge').style.display = 'none';
+      }
+
+      document.getElementById('articleSummary').innerText = currentArticle.summary || '';
+
+      const content = currentArticle.content || currentArticle.summary || '';
+      const paras = content.split('\n\n').filter(p => p.trim().length > 0);
+      let bodyHtml = '';
+      paras.forEach(p => {
+        bodyHtml += `<p>${p.replace(/\n/g, '<br>')}</p>`;
+      });
+      document.getElementById('articleBody').innerHTML = bodyHtml;
+
+      renderRelatedStories();
+    }
+
+    function renderRelatedStories() {
+      const relatedGrid = document.getElementById('relatedStoriesGrid');
+      const related = allNews.filter(n => n.id !== currentArticle.id).slice(0, 3);
+
+      let html = '';
+      related.forEach(item => {
+        html += `
+          <a href="article.html?id=${item.id}" class="related-card">
+            <div>
+              <div class="related-card-cat">${item.category || 'News'} • ${item.country || 'Global'}</div>
+              <div class="related-card-title">${item.title}</div>
+            </div>
+            <div class="related-card-meta">
+              <span>📅 ${item.date}</span>
+            </div>
+          </a>
+        `;
+      });
+      relatedGrid.innerHTML = html;
+    }
+
+    function getShareUrl() {
+      return window.location.href;
+    }
+
+    function shareWhatsApp() {
+      const text = encodeURIComponent(`📰 *${currentArticle.title}*\n\n${currentArticle.summary}\n\nRead full story on NRI.news:\n${getShareUrl()}`);
+      window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
+    }
+
+    function shareTwitter() {
+      const text = encodeURIComponent(`${currentArticle.title} via @NRINewsOfficial\n${getShareUrl()}`);
+      window.open(`https://twitter.com/intent/tweet?text=${text}`, '_blank');
+    }
+
+    function shareFacebook() {
+      const url = encodeURIComponent(getShareUrl());
+      window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank');
+    }
+
+    function shareLinkedIn() {
+      const url = encodeURIComponent(getShareUrl());
+      window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${url}`, '_blank');
+    }
+
+    function shareTelegram() {
+      const url = encodeURIComponent(getShareUrl());
+      const text = encodeURIComponent(currentArticle.title);
+      window.open(`https://t.me/share/url?url=${url}&text=${text}`, '_blank');
+    }
+
+    function shareEmail() {
+      const subject = encodeURIComponent(`[NRI.news] ${currentArticle.title}`);
+      const body = encodeURIComponent(`Hello,\n\nI wanted to share this significant story from NRI.news with you:\n\n${currentArticle.title}\n\n${currentArticle.summary}\n\nRead complete dispatch: ${getShareUrl()}\n\n— NRI.news Editorial`);
+      window.location.href = `mailto:?subject=${subject}&body=${body}`;
+    }
+
+    function copyArticleLink() {
+      navigator.clipboard.writeText(getShareUrl()).then(() => {
+        showToast('Article URL copied to clipboard!');
+      }).catch(() => {
+        showToast('URL: ' + getShareUrl());
+      });
+    }
+
+    function printFullArticle() {
+      window.print();
+    }
+
+    function saveAsPdf() {
+      showToast('Opening print dialog. Please choose "Save as PDF"!');
+      setTimeout(() => { window.print(); }, 400);
+    }
+
+    // HTML5 CANVAS FULL ARTICLE IMAGE GENERATOR (WITH TOP CENTERED MASTHEAD)
+    function saveAsImage() {
+      showToast('Generating high-resolution story image...');
+
+      const canvas = document.getElementById('exportCanvas');
+      const ctx = canvas.getContext('2d');
+
+      const width = 1200;
+      const padding = 60;
+      const contentWidth = width - (padding * 2);
+
+      function getWrappedLines(text, maxWidth, font) {
+        ctx.font = font;
+        const words = text.split(' ');
+        const lines = [];
+        let currentLine = '';
+
+        for (let i = 0; i < words.length; i++) {
+          const testLine = currentLine ? currentLine + ' ' + words[i] : words[i];
+          const testWidth = ctx.measureText(testLine).width;
+          if (testWidth > maxWidth && i > 0) {
+            lines.push(currentLine);
+            currentLine = words[i];
+          } else {
+            currentLine = testLine;
+          }
+        }
+        if (currentLine) lines.push(currentLine);
+        return lines;
+      }
+
+      const headlineFont = 'bold 36px "Cinzel", "Merriweather", serif';
+      const headlineLines = getWrappedLines(currentArticle.title || '', contentWidth, headlineFont);
+      const headlineHeight = headlineLines.length * 52;
+
+      const summaryFont = 'bold 22px "Inter", sans-serif';
+      const summaryLines = getWrappedLines(currentArticle.summary || '', contentWidth - 40, summaryFont);
+      const summaryBoxHeight = (summaryLines.length * 36) + 40;
+
+      const bodyFont = '20px "Merriweather", Georgia, serif';
+      const paragraphs = (currentArticle.content || '').split('\n\n').filter(Boolean);
+      const allParagraphLines = paragraphs.map(p => getWrappedLines(p, contentWidth, bodyFont));
+
+      let bodyHeight = 0;
+      allParagraphLines.forEach(lines => {
+        bodyHeight += (lines.length * 34) + 24;
+      });
+
+      const mastheadHeight = 220;
+      const bylineHeight = 60;
+      const footerHeight = 110;
+      const totalHeight = mastheadHeight + headlineHeight + bylineHeight + summaryBoxHeight + bodyHeight + footerHeight + 100;
+
+      canvas.width = width;
+      canvas.height = totalHeight;
+
+      // Background
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, width, totalHeight);
+
+      // Frame border
+      ctx.strokeStyle = '#07152B';
+      ctx.lineWidth = 8;
+      ctx.strokeRect(10, 10, width - 20, totalHeight - 20);
+
+      // Top Saffron Stripe
+      ctx.fillStyle = '#FF671F';
+      ctx.fillRect(10, 10, width - 20, 12);
+
+      let curY = 70;
+
+      // CENTERED TOP MASTHEAD
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#07152B';
+      ctx.font = '900 46px "Cinzel", serif';
+      ctx.fillText('NRI.news', width / 2, curY);
+
+      curY += 38;
+      ctx.fillStyle = '#475569';
+      ctx.font = '600 20px "Inter", sans-serif';
+      ctx.fillText('The Most Powerful & Trusted Bridge for 32 Million Global Indians Worldwide', width / 2, curY);
+
+      curY += 32;
+      ctx.fillStyle = '#FF671F';
+      ctx.font = 'bold 18px "Inter", sans-serif';
+      const metaText = `Date: ${currentArticle.date}  |  Location: ${currentArticle.city || ''}, ${currentArticle.country || ''}  |  Category: ${currentArticle.category}`;
+      ctx.fillText(metaText, width / 2, curY);
+
+      curY += 24;
+      ctx.strokeStyle = '#FF671F';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(padding, curY);
+      ctx.lineTo(width - padding, curY);
+      ctx.stroke();
+
+      curY += 40;
+
+      // HEADLINE
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#07152B';
+      ctx.font = headlineFont;
+      headlineLines.forEach(line => {
+        ctx.fillText(line, padding, curY);
+        curY += 52;
+      });
+
+      curY += 10;
+
+      // BYLINE
+      ctx.fillStyle = '#64748b';
+      ctx.font = 'bold 17px "Inter", sans-serif';
+      ctx.fillText(`By: ${currentArticle.author || 'NRI.news Bureau'}  •  Dispatch: ${currentArticle.city || ''}, ${currentArticle.country || ''}`, padding, curY);
+      curY += 25;
+
+      ctx.strokeStyle = '#e2e8f0';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(padding, curY);
+      ctx.lineTo(width - padding, curY);
+      ctx.stroke();
+      curY += 25;
+
+      // SUMMARY LEAD BOX
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillRect(padding, curY, contentWidth, summaryBoxHeight - 15);
+      ctx.fillStyle = '#FF671F';
+      ctx.fillRect(padding, curY, 6, summaryBoxHeight - 15);
+
+      ctx.fillStyle = '#07152B';
+      ctx.font = summaryFont;
+      let sumY = curY + 34;
+      summaryLines.forEach(line => {
+        ctx.fillText(line, padding + 24, sumY);
+        sumY += 36;
+      });
+      curY += summaryBoxHeight + 20;
+
+      // FULL BODY PARAGRAPHS
+      ctx.fillStyle = '#1e293b';
+      ctx.font = bodyFont;
+      allParagraphLines.forEach(lines => {
+        lines.forEach(line => {
+          ctx.fillText(line, padding, curY);
+          curY += 34;
+        });
+        curY += 20;
+      });
+
+      curY += 20;
+
+      // FOOTER WATERMARK
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(padding, curY);
+      ctx.lineTo(width - padding, curY);
+      ctx.stroke();
+
+      curY += 35;
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#07152B';
+      ctx.font = 'bold 20px "Inter", sans-serif';
+      ctx.fillText('© 2026 NRI.news • Dedicated in Service of 32 Million Overseas Indians Worldwide', width / 2, curY);
+
+      curY += 28;
+      ctx.fillStyle = '#64748b';
+      ctx.font = '16px "Inter", sans-serif';
+      ctx.fillText('🌐 https://nri.news  |  Official Global Diaspora News & Resource Network', width / 2, curY);
+
+      const dataUrl = canvas.toDataURL('image/png');
+      const a = document.createElement('a');
+      a.href = dataUrl;
+      a.download = `NRI_News_Article_${currentArticle.id}.png`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+
+      showToast('Full story successfully exported as high-res PNG image!');
+    }
+
+    function showToast(msg) {
+      const elem = document.getElementById('toastPill');
+      elem.innerText = '🔔 ' + msg;
+      elem.style.display = 'block';
+      setTimeout(() => { elem.style.display = 'none'; }, 3000);
+    }
+
+    document.addEventListener('DOMContentLoaded', loadArticle);
+  </script>
+</body>
+</html>

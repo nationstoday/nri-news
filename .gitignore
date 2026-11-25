@@ -1,0 +1,27 @@
+# Environment & Secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+
+# Cloudflare & Wrangler
+.wrangler/
+dist/
+
+# Dependencies & Python caches
+node_modules/
+__pycache__/
+*.py[cod]
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local backups & test directories
+*.bak
+*.orig
+backups/
+temp_output/
