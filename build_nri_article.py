@@ -28,10 +28,10 @@ html_content = f'''<!DOCTYPE html>
   <title id="pageTitle">Article Details | NRI.news</title>
   <link rel="icon" type="image/png" href="assets/logo.png">
 
-  <!-- Google Fonts -->
+  <!-- Google Fonts: Pair Plus Jakarta Sans for clean headlines, UI & captions with Merriweather for authoritative body text -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <style>
     :root {{
@@ -46,8 +46,15 @@ html_content = f'''<!DOCTYPE html>
       --bg-page: #f8fafc;
       --bg-card: #ffffff;
       --border-color: #e2e8f0;
-      --font-display: 'Cinzel', 'Merriweather', serif;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Clean Sans-Serif for Headlines, UI & Captions */
+      --font-headlines: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-ui: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Authoritative Serif for Body Text */
+      --font-body: 'Merriweather', Georgia, 'Times New Roman', serif;
       --font-serif: 'Merriweather', Georgia, serif;
     }}
 
@@ -58,10 +65,27 @@ html_content = f'''<!DOCTYPE html>
     }}
 
     body {{
-      font-family: var(--font-sans);
+      font-family: var(--font-body);
       background: var(--bg-page);
       color: var(--text-main);
-      line-height: 1.7;
+      line-height: 1.75;
+    }}
+
+    /* HEADLINES, CLEAN UI, BUTTONS, BADGES, AND CAPTIONS: SANS-SERIF */
+    h1, h2, h3, h4, h5, h6,
+    .brand-title-box, .masthead-logo-title, .article-headline,
+    .brand-link, .brand-text, .site-header,
+    .nav-link, button, .btn, .header-cta-btn, .pill-btn, .action-pill-btn,
+    .tag, .badge, .category-badge, .tab-btn, .filter-pill,
+    label, input, select, textarea,
+    .breadcrumb-row, .article-meta-row, .meta-label, .date-tag, .author-credit, .caption,
+    .stat-val, .stat-lbl, .related-header, .export-card-title {{
+      font-family: var(--font-headlines);
+    }}
+
+    /* AUTHORITATIVE JOURNALISTIC BODY TEXT: SERIF */
+    p, .article-body-content, .article-summary-lead, .lead-paragraph, blockquote {{
+      font-family: var(--font-body);
     }}
 
     /* TOP EMERGENCY & PORTAL TICKER */
