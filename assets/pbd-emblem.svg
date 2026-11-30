@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="pbdGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="100%" stop-color="#D4AF37" />
+    </linearGradient>
+    <linearGradient id="pbdNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e2a52" />
+      <stop offset="100%" stop-color="#07152B" />
+    </linearGradient>
+  </defs>
+  <!-- Background Badge -->
+  <circle cx="100" cy="100" r="94" fill="url(#pbdNavy)" stroke="#D4AF37" stroke-width="4"/>
+  <circle cx="100" cy="100" r="86" fill="none" stroke="#FF671F" stroke-width="1.5" stroke-dasharray="4 3"/>
+  
+  <!-- Ashoka Chakra Spokes -->
+  <circle cx="100" cy="100" r="52" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.5"/>
+  
+  <!-- Tricolor Radiant Lotus Petals / Rays -->
+  <!-- Saffron Petals Top -->
+  <path d="M100 28 C115 50, 115 70, 100 85 C85 70, 85 50, 100 28 Z" fill="#FF671F"/>
+  <path d="M70 42 C90 60, 95 80, 85 92 C72 82, 60 62, 70 42 Z" fill="#FF8A3D"/>
+  <path d="M130 42 C140 62, 128 82, 115 92 C105 80, 110 60, 130 42 Z" fill="#FF8A3D"/>
+  
+  <!-- Central White Globe -->
+  <circle cx="100" cy="100" r="26" fill="#FFFFFF" stroke="#07152B" stroke-width="2"/>
+  <circle cx="100" cy="100" r="6" fill="#07152B"/>
+  <!-- Latitude & Longitude -->
+  <ellipse cx="100" cy="100" rx="12" ry="25" fill="none" stroke="#07152B" stroke-width="1" opacity="0.6"/>
+  <ellipse cx="100" cy="100" rx="25" ry="10" fill="none" stroke="#07152B" stroke-width="1" opacity="0.6"/>
+
+  <!-- Green Petals Bottom -->
+  <path d="M100 172 C115 150, 115 130, 100 115 C85 130, 85 150, 100 172 Z" fill="#046A38"/>
+  <path d="M70 158 C60 138, 72 118, 85 108 C95 120, 90 140, 70 158 Z" fill="#058244"/>
+  <path d="M130 158 C110 140, 105 120, 115 108 C128 118, 140 138, 130 158 Z" fill="#058244"/>
+
+  <!-- Typography Arc -->
+  <text x="100" y="188" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="url(#pbdGold)" text-anchor="middle" letter-spacing="2">PRAVASI BHARATIYA DIVAS</text>
+</svg>

@@ -1,0 +1,4033 @@
+[
+  {
+    "id": "mvd-1",
+    "country": "Maldives",
+    "region": "South Asia",
+    "flag": "🇲🇻",
+    "city": "Male",
+    "name": "India Club Maldives (Exclusively for Indian nationals)",
+    "category": "Community & Cultural",
+    "address": "Reg. Office: 1st floor, G.Kudhimaage, Faashankakilege, Male",
+    "phones": [
+      "00960-7774481",
+      "00960-7908339"
+    ],
+    "emails": [
+      "indiaclubmaldives@gmail.com"
+    ],
+    "website": "http://www.indiaclubmaldives.org",
+    "office_bearers": [
+      {
+        "name": "Shri. Sheel P. Gautam",
+        "role": "General Secretary (First Secretary, HCI Male)"
+      },
+      {
+        "name": "Mr. Manoj Nair",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "mvd-2",
+    "country": "Maldives",
+    "region": "South Asia",
+    "flag": "🇲🇻",
+    "city": "Male",
+    "name": "Expatriates Friendship Club (IEFC)",
+    "category": "Community & Cultural",
+    "address": "Reg. office: H.Janavari Villa, Buruzu Mau, Male",
+    "phones": [
+      "00960-7950250",
+      "00960-7708413"
+    ],
+    "emails": [
+      "iefcmaldives@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Mannar Mannan",
+        "role": "Vice President"
+      },
+      {
+        "name": "Mr. D. Senthilkumar",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "mvd-3",
+    "country": "Maldives",
+    "region": "South Asia",
+    "flag": "🇲🇻",
+    "city": "Male",
+    "name": "Friendship Association of India-Maldives (FAIM)",
+    "category": "Community & Cultural",
+    "address": "H.Merryrose 3rd Floor A, Filigas Magu, Maldives-20006",
+    "phones": [
+      "00960-7792830",
+      "00960-7771366"
+    ],
+    "emails": [
+      "faimassociation@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mohamed Saeed",
+        "role": "President"
+      },
+      {
+        "name": "Ms. Sofy Saeed",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "isl-1",
+    "country": "Iceland",
+    "region": "Europe",
+    "flag": "🇮🇸",
+    "city": "Reykjavik",
+    "name": "Indo Icelandic Chamber of Commerce",
+    "category": "Community & Cultural",
+    "address": "Hus-verslunarinnar-kringlunni 7, 103 Reykjavik",
+    "phones": [
+      "00354-5888910"
+    ],
+    "emails": [
+      "atvinnurekendur@atvinnurekendur.is"
+    ],
+    "website": "http://www.atvinnurekendur.is",
+    "office_bearers": [
+      {
+        "name": "Mr. Olafur Stephensen",
+        "role": "Chief Executive Officer (CEO)"
+      },
+      {
+        "name": "Mr. Bala Kamallakharan",
+        "role": "Chairman"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "isl-2",
+    "country": "Iceland",
+    "region": "Europe",
+    "flag": "🇮🇸",
+    "city": "Reykjavik",
+    "name": "Iceland-India Friendship Society",
+    "category": "Community & Cultural",
+    "address": "Vatnsstigur 15, appt 701, 101 Reykjavik",
+    "phones": [
+      "00354-8483391"
+    ],
+    "emails": [
+      "chandrika@austurindia.is"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mrs. Chandrika Gunnarsson",
+        "role": "President"
+      },
+      {
+        "name": "Mrs. Shyamali Ghosh",
+        "role": "Board Member"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "isl-3",
+    "country": "Iceland",
+    "region": "Europe",
+    "flag": "🇮🇸",
+    "city": "Reykjavik",
+    "name": "Friends of India",
+    "category": "Community & Cultural",
+    "address": "Baronstigur 3, 101 Reykjavik",
+    "phones": [
+      "00354-6936810"
+    ],
+    "emails": [
+      "sol@islandia.is"
+    ],
+    "website": "http://www.vinirindlands.is",
+    "office_bearers": [
+      {
+        "name": "Mrs. Solveig Jonasdottir",
+        "role": "Chairperson"
+      },
+      {
+        "name": "Mr. Kjartan Jonsson",
+        "role": "Board Member"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "mdg-1",
+    "country": "Madagascar",
+    "region": "Africa",
+    "flag": "🇲🇬",
+    "city": "Antananarivo",
+    "name": "Karana Malagasy Association",
+    "category": "Community & Cultural",
+    "address": "39, Avenue du 26 juin, Analakely, Antananarivo",
+    "phones": [
+      "00261-2255614",
+      "00261-320764028"
+    ],
+    "emails": [
+      "gimport@moov.mg"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Ansar Ballou",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "mdg-2",
+    "country": "Madagascar",
+    "region": "Africa",
+    "flag": "🇲🇬",
+    "city": "Antananarivo",
+    "name": "Khoja Shia Ithna-Asheryjaamat Community",
+    "category": "Community & Cultural",
+    "address": "Mosquee Ankorondrano, BP 4098, Antananarivo 101",
+    "phones": [
+      "0261-2233383",
+      "0261-320764028"
+    ],
+    "emails": [
+      "gimport@moov.mg"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Arozou Hassam Alibay",
+        "role": "Representative"
+      },
+      {
+        "name": "Ms. Faizana",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "mdg-3",
+    "country": "Madagascar",
+    "region": "Africa",
+    "flag": "🇲🇬",
+    "city": "Antananarivo",
+    "name": "Hindoo Samaj Madagascar",
+    "category": "Community & Cultural",
+    "address": "Societe SIAM Behoririka 12, rue Emile Ranarivelo, Antananarivo",
+    "phones": [
+      "00261-331120134"
+    ],
+    "emails": [
+      "bipine.siam@blueline.mg",
+      "jagoulkessavlal@yahoo.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Bipine Veljee",
+        "role": "President"
+      },
+      {
+        "name": "Jagoul Kessavlal",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "mdg-4",
+    "country": "Madagascar",
+    "region": "Africa",
+    "flag": "🇲🇬",
+    "city": "Antananarivo",
+    "name": "Dawoodi Bohra Community Madagascar",
+    "category": "Community & Cultural",
+    "address": "Complexe Socio-Culturel Dawoodi Bohra, Anosizato, Antananarivo",
+    "phones": [
+      "00261-320710860"
+    ],
+    "emails": [
+      "Faizemad@moov.mg",
+      "shabbirbs@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Shaiffudin Baboudjee",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "tza-1",
+    "country": "Tanzania",
+    "region": "Africa",
+    "flag": "🇹🇿",
+    "city": "Dar es Salaam",
+    "name": "Tanzania Asian Development Association (TADA)",
+    "category": "Community & Cultural",
+    "address": "Calico Complex, Plot No. 97-99/101-103, Nyerere Road, PO Box 9021, Dar es Salaam",
+    "phones": [
+      "+255 784610820"
+    ],
+    "emails": [
+      "secretariat@tada.or.tz"
+    ],
+    "website": "http://www.tada.or.tz",
+    "office_bearers": [
+      {
+        "name": "Mr. Bharat Ruparelia",
+        "role": "Secretary"
+      },
+      {
+        "name": "Mr. Dinesh Vaishnav",
+        "role": "Executive Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "tza-2",
+    "country": "Tanzania",
+    "region": "Africa",
+    "flag": "🇹🇿",
+    "city": "Dar es Salaam",
+    "name": "Kalamandalam Tanzania",
+    "category": "Community & Cultural",
+    "address": "PO Box 8418, Dar es Salaam",
+    "phones": [
+      "+255 0767782777"
+    ],
+    "emails": [
+      "si@kiooplass.com"
+    ],
+    "website": "http://www.kalamandalam.co.tz",
+    "office_bearers": [
+      {
+        "name": "Mr. Sam Idicula",
+        "role": "Chairman"
+      },
+      {
+        "name": "Mr. Vinayan Penedict",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "tza-3",
+    "country": "Tanzania",
+    "region": "Africa",
+    "flag": "🇹🇿",
+    "city": "Zanzibar",
+    "name": "Hindoo Union Jamat Zanzibar (Est. 1946)",
+    "category": "Community & Cultural",
+    "address": "Kiponda St. P.O. Box 540, Zanzibar",
+    "phones": [
+      "+255 7776541989",
+      "+255 7772179117"
+    ],
+    "emails": [],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Arvind Chunilal Asawla",
+        "role": "Chairman"
+      },
+      {
+        "name": "Mr. Sunil Bhagwanji",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "tza-4",
+    "country": "Tanzania",
+    "region": "Africa",
+    "flag": "🇹🇿",
+    "city": "Zanzibar",
+    "name": "Arya Samaj Zanzibar (Est. 1906)",
+    "category": "Community & Cultural",
+    "address": "Gizenga St., P.O. Box 121, Zanzibar",
+    "phones": [
+      "+255 24 2231166",
+      "+255 713292529"
+    ],
+    "emails": [],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Suresh Hindocha",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "qat-1",
+    "country": "Qatar",
+    "region": "Global",
+    "flag": "🇶🇦",
+    "city": "Doha",
+    "name": "Indian Cultural Centre (ICC Qatar)",
+    "category": "Community & Cultural",
+    "address": "P.O. Box: 2388, Doha, Qatar",
+    "phones": [
+      "00974 44686607"
+    ],
+    "emails": [
+      "iccqatar@gmail.com"
+    ],
+    "website": "http://www.iccqatar.com",
+    "office_bearers": [
+      {
+        "name": "Mr. Girish Kumar",
+        "role": "President (ICC)"
+      },
+      {
+        "name": "Mr. Sheenu Pillai",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "qat-2",
+    "country": "Qatar",
+    "region": "Global",
+    "flag": "🇶🇦",
+    "city": "Doha",
+    "name": "Indian Community Benevolent Forum (ICBF)",
+    "category": "Community & Cultural",
+    "address": "Help Desk, Embassy Of India, Doha, Qatar",
+    "phones": [
+      "00974 44255727",
+      "+974 55509706",
+      "+974 55821570"
+    ],
+    "emails": [
+      "president@ibpnqatar.com"
+    ],
+    "website": "http://icbfqatar.org",
+    "office_bearers": [
+      {
+        "name": "Mr. Arvind Patil",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Baby Kurian",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "qat-3",
+    "country": "Qatar",
+    "region": "Global",
+    "flag": "🇶🇦",
+    "city": "Doha",
+    "name": "Indian Business Professionals Network (IBPN)",
+    "category": "Community & Cultural",
+    "address": "Doha, Qatar",
+    "phones": [
+      "00974 44255727"
+    ],
+    "emails": [
+      "president@ibpnqatar.com"
+    ],
+    "website": "http://www.ibpnqatar.com",
+    "office_bearers": [
+      {
+        "name": "Mr. KM Varghese",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Yasir Nainar",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "ukr-1",
+    "country": "Ukraine",
+    "region": "Europe",
+    "flag": "🇺🇦",
+    "city": "Kyiv",
+    "name": "India Club Ukraine",
+    "category": "Community & Cultural",
+    "address": "8 Serhiia Strutynskoho Street, Kyiv 01014",
+    "phones": [
+      "+38 044 4962919"
+    ],
+    "emails": [
+      "info@indiaclub.com.ua"
+    ],
+    "website": "http://india-club.com",
+    "office_bearers": [
+      {
+        "name": "Mr. Thamarai Pandian",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Mohan Yadav",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "ukr-2",
+    "country": "Ukraine",
+    "region": "Europe",
+    "flag": "🇺🇦",
+    "city": "Kyiv",
+    "name": "Indian Pharmaceutical Manufacturers Association",
+    "category": "Community & Cultural",
+    "address": "Kyiv, str. Hetman, 27/11th Floor, Suite 60",
+    "phones": [
+      "+38 044 457-97-22"
+    ],
+    "emails": [
+      "info@ipma.ua",
+      "dr.menon@ipma.ua"
+    ],
+    "website": "http://ipma.ua",
+    "office_bearers": [
+      {
+        "name": "Dr. UPR Menon",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "btn-1",
+    "country": "Bhutan",
+    "region": "South Asia",
+    "flag": "🇧🇹",
+    "city": "Phuentsholing",
+    "name": "India House Club Bhutan",
+    "category": "Community & Cultural",
+    "address": "Dasho P.M.Ghalley's House, Ground Floor, Kabraytar, Phuentsholing",
+    "phones": [
+      "00975-5-77110292",
+      "00975-5-17601088"
+    ],
+    "emails": [
+      "Indiahouseclub@druknet.bt"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "P.S. Basu",
+        "role": "General Secretary"
+      },
+      {
+        "name": "Shibu Changia",
+        "role": "Treasurer"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "deu-1",
+    "country": "Germany",
+    "region": "Europe",
+    "flag": "🇩🇪",
+    "city": "Frankfurt",
+    "name": "Bharat Verein e.V.",
+    "category": "Community & Cultural",
+    "address": "Postfach 100415, 60004 Frankfurt/Main",
+    "phones": [
+      "0049-1605229753"
+    ],
+    "emails": [
+      "mail@bharatverein.de"
+    ],
+    "website": "http://www.bharatverein.de",
+    "office_bearers": [
+      {
+        "name": "Mr. Vipin Mishra",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Kishan Agarwal",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "deu-2",
+    "country": "Germany",
+    "region": "Europe",
+    "flag": "🇩🇪",
+    "city": "Bonn",
+    "name": "Indian Association Bonn e.V. (IAB)",
+    "category": "Community & Cultural",
+    "address": "Langenbachstraße 21, 53113 Bonn",
+    "phones": [
+      "0049-0228466066"
+    ],
+    "emails": [
+      "info@iab-online.com"
+    ],
+    "website": "http://www.iab-online.org",
+    "office_bearers": [
+      {
+        "name": "Mr. Yogesh Nama",
+        "role": "Chairman / President"
+      },
+      {
+        "name": "Mr. Ranjit Singh Wadhwa",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "deu-3",
+    "country": "Germany",
+    "region": "Europe",
+    "flag": "🇩🇪",
+    "city": "Hamburg",
+    "name": "Deutsch-Indische Gesellschaft e.V. Hamburg",
+    "category": "Community & Cultural",
+    "address": "Niendorfer Marktplatz 12 – 22459 Hamburg",
+    "phones": [
+      "0049-040-582892",
+      "0049-040-58918868"
+    ],
+    "emails": [
+      "tksen@hotmail.de"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Sibabrata Roy",
+        "role": "Acting President"
+      },
+      {
+        "name": "Mr. Tapan Sen",
+        "role": "Vice President"
+      },
+      {
+        "name": "Ms. Renuka Jain",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "deu-4",
+    "country": "Germany",
+    "region": "Europe",
+    "flag": "🇩🇪",
+    "city": "Munich",
+    "name": "Kerala Samajam Munich e.V.",
+    "category": "Community & Cultural",
+    "address": "Münchhausen Strasse 32, 81247 Munich",
+    "phones": [
+      "+49-1752688989"
+    ],
+    "emails": [
+      "ksmuenchen@gmail.com"
+    ],
+    "website": "http://www.keralasamajammunich.de",
+    "office_bearers": [
+      {
+        "name": "Executive Committee",
+        "role": "President and Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "deu-5",
+    "country": "Germany",
+    "region": "Europe",
+    "flag": "🇩🇪",
+    "city": "Hamburg",
+    "name": "Indian Students Association TUHH",
+    "category": "Community & Cultural",
+    "address": "C/o ASTA, TU Hamburg, Schwarzenbergstr. 95, 21073 Hamburg",
+    "phones": [
+      "0049-017672653676"
+    ],
+    "emails": [
+      "isatuhh@tuhh.de"
+    ],
+    "website": "http://www.tuhh.de",
+    "office_bearers": [
+      {
+        "name": "Mr. Sandeep Menon",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Taranjeet Singh",
+        "role": "Administrator"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "chn-1",
+    "country": "China",
+    "region": "East Asia",
+    "flag": "🇨🇳",
+    "city": "Shanghai",
+    "name": "Indian Association Shanghai (IAS)",
+    "category": "Community & Cultural",
+    "address": "Consulate General of India, Shanghai",
+    "phones": [
+      "0086-21-6275-2913",
+      "+86 13916402462",
+      "+86 15821007275"
+    ],
+    "emails": [
+      "iashanghai@live.com",
+      "rajkhosa2007@gmail.com"
+    ],
+    "website": "http://www.ias.memberlodge.com",
+    "office_bearers": [
+      {
+        "name": "Mr. Raj Khosa",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Sachin Sehgal",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "chn-2",
+    "country": "China",
+    "region": "East Asia",
+    "flag": "🇨🇳",
+    "city": "Shaoxing",
+    "name": "Keqiao-Shaoxing Indian Business Association",
+    "category": "Community & Cultural",
+    "address": "Consulate General of India, Shanghai",
+    "phones": [
+      "0086-21-6275-2913",
+      "0086-156-0575-0708",
+      "0086-186-5810-2128"
+    ],
+    "emails": [
+      "president@ia-shaoxing.org"
+    ],
+    "website": "http://ia-shaoxing.org",
+    "office_bearers": [
+      {
+        "name": "Mr. Neeraj Punhani",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Manoj Kapoor",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "chn-3",
+    "country": "China",
+    "region": "East Asia",
+    "flag": "🇨🇳",
+    "city": "Yiwu",
+    "name": "Indian Association Yiwu",
+    "category": "Community & Cultural",
+    "address": "Consulate General of India, Shanghai",
+    "phones": [
+      "0086-21-6275-2913",
+      "0086-135-8868-1352",
+      "0086-156-5799-0717"
+    ],
+    "emails": [
+      "contact@ic-yiwu.org"
+    ],
+    "website": "http://www.ic-yiwu.org",
+    "office_bearers": [
+      {
+        "name": "Mr. Giridhar",
+        "role": "Member / Representative"
+      },
+      {
+        "name": "Mr. Atul",
+        "role": "Member / Representative"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "omn-1",
+    "country": "Sultanate of Oman",
+    "region": "Global",
+    "flag": "🇴🇲",
+    "city": "Muscat",
+    "name": "Indian Social Club Muscat (Est. 1977)",
+    "category": "Community & Cultural",
+    "address": "P.O. BOX: 2916, PC: 112, Ruwi, Muscat",
+    "phones": [
+      "00968 24701347",
+      "00968 99600260",
+      "00968 24694900"
+    ],
+    "emails": [
+      "dr.sathishnambiar@gmail.com",
+      "cmsardar@omantel.net.om"
+    ],
+    "website": "http://www.iscmuscat.com",
+    "office_bearers": [
+      {
+        "name": "Dr. Sathish Nambiar",
+        "role": "Honorary Chairman"
+      },
+      {
+        "name": "Mr. C.M. Sardar",
+        "role": "Honorary Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "omn-2",
+    "country": "Sultanate of Oman",
+    "region": "Global",
+    "flag": "🇴🇲",
+    "city": "Salalah",
+    "name": "Indian Social Club Salalah (Est. 1996)",
+    "category": "Community & Cultural",
+    "address": "P.O. BOX: 281, PC: 211, Ruwi / Salalah",
+    "phones": [
+      "00968 23235600",
+      "00968 99498939"
+    ],
+    "emails": [
+      "iscsll@omantel.net.om",
+      "manpreet@omantel.net.om"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Manpreet Singh",
+        "role": "Honorary Chairman"
+      },
+      {
+        "name": "Mr. Saseendran U.P.",
+        "role": "Honorary Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "omn-3",
+    "country": "Sultanate of Oman",
+    "region": "Global",
+    "flag": "🇴🇲",
+    "city": "Sohar",
+    "name": "Indian Social Club Sohar (Est. 2010)",
+    "category": "Community & Cultural",
+    "address": "P.O. BOX: 82, PC: 311 RUWI / Sohar",
+    "phones": [
+      "00968 99002453",
+      "00968 99838233"
+    ],
+    "emails": [
+      "isc.sohar@gmail.com",
+      "dr.tondon@gmail.com"
+    ],
+    "website": "http://www.iscsohar.com",
+    "office_bearers": [
+      {
+        "name": "Mr. M.S. Jha",
+        "role": "Honorary Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "usa-1",
+    "country": "United States",
+    "region": "North America",
+    "flag": "🇺🇸",
+    "city": "San Francisco / Silicon Valley",
+    "name": "The Indus Entrepreneurs (TiE) Silicon Valley",
+    "category": "Community & Cultural",
+    "address": "2903 Bunker Hill Lane, Ste. 150 Santa Clara, CA 95054",
+    "phones": [
+      "001-408-567-0700"
+    ],
+    "emails": [
+      "tieadmin@tie.org"
+    ],
+    "website": "http://www.tie.org",
+    "office_bearers": [
+      {
+        "name": "Mr. Venkatesh Shukla",
+        "role": "President (President)"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "usa-2",
+    "country": "United States",
+    "region": "North America",
+    "flag": "🇺🇸",
+    "city": "San Francisco",
+    "name": "American Indian Foundation (AIF)",
+    "category": "Community & Cultural",
+    "address": "4800 Great American Parkway, Suite 400 Santa Clara, CA 95054",
+    "phones": [
+      "001-408-916-1976",
+      "001-408-982-0784"
+    ],
+    "emails": [
+      "luz.pacheco@aif.org"
+    ],
+    "website": "http://www.aif.org",
+    "office_bearers": [
+      {
+        "name": "Ms. Lata Krishnan",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "usa-3",
+    "country": "United States",
+    "region": "North America",
+    "flag": "🇺🇸",
+    "city": "Chicago",
+    "name": "National Federation of Indian Associations (NFIA)",
+    "category": "Community & Cultural",
+    "address": "P.O. Box 59598, Schaumburg IL 60159",
+    "phones": [
+      "001-847-867-1880"
+    ],
+    "emails": [
+      "vjhingan@yahoo.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Ms. Vandana Jhingan",
+        "role": "Representative"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "usa-4",
+    "country": "United States",
+    "region": "North America",
+    "flag": "🇺🇸",
+    "city": "Chicago",
+    "name": "World Hindi Foundation (WHF)",
+    "category": "Community & Cultural",
+    "address": "113 McHenry Road #211, Buffalo Grove, IL 60089",
+    "phones": [
+      "001-847-612-4244"
+    ],
+    "emails": [
+      "citkam@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Kam Gupta",
+        "role": "Coordinator"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "usa-5",
+    "country": "United States",
+    "region": "North America",
+    "flag": "🇺🇸",
+    "city": "Houston",
+    "name": "The Indo American Chamber of Commerce Greater Houston",
+    "category": "Community & Cultural",
+    "address": "One Riverway, Suite #1773, Houston, TX 77056",
+    "phones": [
+      "001-713-624-7131"
+    ],
+    "emails": [
+      "jagdip@iaccgh.com"
+    ],
+    "website": "http://www.iaccgh.com",
+    "office_bearers": [
+      {
+        "name": "Joya Shukla",
+        "role": "President"
+      },
+      {
+        "name": "Jagdip Ahluwalia",
+        "role": "Executive Director"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "usa-6",
+    "country": "United States",
+    "region": "North America",
+    "flag": "🇺🇸",
+    "city": "New York",
+    "name": "Federation of Indian Associations (FIA NY/NJ/CT)",
+    "category": "Community & Cultural",
+    "address": "37-05, 74th st. 2nd floor, Jackson Heights NY 11372",
+    "phones": [
+      "001-973-6475320"
+    ],
+    "emails": [
+      "anand@annamanagement.com"
+    ],
+    "website": "http://www.fianynjct.org",
+    "office_bearers": [
+      {
+        "name": "Ramesh Patel",
+        "role": "Chairman"
+      },
+      {
+        "name": "Anand Patel",
+        "role": "President"
+      },
+      {
+        "name": "Andy Bhatia",
+        "role": "Executive Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "usa-7",
+    "country": "United States",
+    "region": "North America",
+    "flag": "🇺🇸",
+    "city": "San Francisco",
+    "name": "India Community Center (ICC Milpitas)",
+    "category": "Community & Cultural",
+    "address": "525 Los Coches St. Milpitas, CA 95035",
+    "phones": [
+      "001-408-934-1130"
+    ],
+    "emails": [
+      "info@indiacc.org"
+    ],
+    "website": "http://www.indiacc.org",
+    "office_bearers": [
+      {
+        "name": "Pragati Grover",
+        "role": "Executive Director"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "uae-1",
+    "country": "United Arab Emirates",
+    "region": "Global",
+    "flag": "🇦🇪",
+    "city": "Abu Dhabi",
+    "name": "India Social & Cultural Centre (ISC Abu Dhabi)",
+    "category": "Community & Cultural",
+    "address": "Mina Road, P.O. BOX 816, Abu Dhabi, UAE",
+    "phones": [
+      "00971-2-6730066"
+    ],
+    "emails": [
+      "insocial@emirates.net.ae",
+      "info@iscabudhabi.com"
+    ],
+    "website": "http://www.iscabudhabi.com",
+    "office_bearers": [
+      {
+        "name": "Mr. M. Thomas Varghese",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Rajan M. Zachariah",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "uae-2",
+    "country": "United Arab Emirates",
+    "region": "Global",
+    "flag": "🇦🇪",
+    "city": "Al Ain",
+    "name": "Indian Social Centre, Al Ain",
+    "category": "Community & Cultural",
+    "address": "P.O. Box 1620, Al Ain, Abu Dhabi, UAE",
+    "phones": [
+      "00971-3-7221080"
+    ],
+    "emails": [
+      "iscalain@gmail.com",
+      "iscaan@emirates.net.ae"
+    ],
+    "website": "http://www.iscalain.com",
+    "office_bearers": [
+      {
+        "name": "Mr. Naresh Suri",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Sasi Stephen",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "uae-3",
+    "country": "United Arab Emirates",
+    "region": "Global",
+    "flag": "🇦🇪",
+    "city": "Dubai",
+    "name": "ICAI Dubai Chapter",
+    "category": "Community & Cultural",
+    "address": "G-18, Block 2B, Knowledge Village, Dubai, UAE",
+    "phones": [
+      "+971 55 8695576"
+    ],
+    "emails": [
+      "chairman@icaiddubai.org",
+      "icai@dubiinternetcity.net"
+    ],
+    "website": "http://www.icaidubai.org",
+    "office_bearers": [
+      {
+        "name": "CA Chairman",
+        "role": "President, Dubai Chapter"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "mys-1",
+    "country": "Malaysia",
+    "region": "Southeast Asia",
+    "flag": "🇲🇾",
+    "city": "Kuala Lumpur",
+    "name": "Global Organization of People of Indian Origin (GOPIO Malaysia)",
+    "category": "Community & Cultural",
+    "address": "Level 2, Pearl Court, Jalan Thamby Abdullah, Brickfields, 50470 Kuala Lumpur",
+    "phones": [
+      "006-016-2742670",
+      "006-03-22760467"
+    ],
+    "emails": [
+      "gopiointernational1@gmail.com",
+      "selva@gopio.org.my"
+    ],
+    "website": "http://www.gopio.org.my",
+    "office_bearers": [
+      {
+        "name": "Mr. Selvarajoo Sundram",
+        "role": "Chairman (GOPIO International)"
+      },
+      {
+        "name": "Mr. Ravindiran Arjunan",
+        "role": "President (Malaysian Chapter)"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "mys-2",
+    "country": "Malaysia",
+    "region": "Southeast Asia",
+    "flag": "🇲🇾",
+    "city": "Petaling Jaya",
+    "name": "Malaysia Hindu Sangam",
+    "category": "Community & Cultural",
+    "address": "Wisma HMS, 67 Jalan PJS 1/48 Taman Petaling Utama, 46150 Petaling Jaya, Selangor",
+    "phones": [
+      "00603-7784 4244",
+      "00603-7784 4245"
+    ],
+    "emails": [
+      "mohanshanmhs@gmail.com",
+      "president@hindusangam.org.my"
+    ],
+    "website": "http://www.hindusangam.org.my",
+    "office_bearers": [
+      {
+        "name": "Datuk R.S. Mohan Shan",
+        "role": "President (President)"
+      },
+      {
+        "name": "Mr. V. Kandasamy",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "mys-3",
+    "country": "Malaysia",
+    "region": "Southeast Asia",
+    "flag": "🇲🇾",
+    "city": "Kuala Lumpur",
+    "name": "Malaysian Gurdwara Council",
+    "category": "Community & Cultural",
+    "address": "No. 7A, Jalan Haji Salleh, Sentul 51100, Kuala Lumpur",
+    "phones": [
+      "006-03-40502329"
+    ],
+    "emails": [
+      "gurdwaracouncil@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Sardar Jagir Singh A/L Arjan Singh",
+        "role": "President"
+      },
+      {
+        "name": "Mr. V. Harcharan Singh",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "mys-4",
+    "country": "Malaysia",
+    "region": "Southeast Asia",
+    "flag": "🇲🇾",
+    "city": "Kuala Lumpur",
+    "name": "Sri Maha Mariamman Temple Dhevasthanam",
+    "category": "Community & Cultural",
+    "address": "No. 163 Jalan Tun H.S.Lee, 50000 Kuala Lumpur",
+    "phones": [
+      "006-03-20785323",
+      "006-03-20317250",
+      "006-03-61896284"
+    ],
+    "emails": [
+      "datuk.nadarajah@gmail.com",
+      "srimaha163kl@gmail.com"
+    ],
+    "website": "http://www.sreemahamariamman.org",
+    "office_bearers": [
+      {
+        "name": "Tan Sri Datuk R. Nadarajah",
+        "role": "Chairman"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "fra-1",
+    "country": "France",
+    "region": "Europe",
+    "flag": "🇫🇷",
+    "city": "Paris",
+    "name": "Centre Védantique Ramakrishna",
+    "category": "Community & Cultural",
+    "address": "64, Bd Victor Hugo, 77220 Gretz Armainvilliers, France",
+    "phones": [
+      "0033-1-64070311"
+    ],
+    "emails": [
+      "contact@centre-vedantique.fr"
+    ],
+    "website": "http://www.centre-vedantique.fr",
+    "office_bearers": [
+      {
+        "name": "Swami Veetamohananda",
+        "role": "President (Président)"
+      },
+      {
+        "name": "Olivier Ponsard",
+        "role": "General Secretary (Secrétaire Général)"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "fra-2",
+    "country": "France",
+    "region": "Europe",
+    "flag": "🇫🇷",
+    "city": "Paris",
+    "name": "Indian Professionals Association France",
+    "category": "Community & Cultural",
+    "address": "4 Boulevard André Maurois, 75016 Paris",
+    "phones": [
+      "0033-670332703"
+    ],
+    "emails": [
+      "jbhasker@9online.fr"
+    ],
+    "website": "http://www.ipafrance.com",
+    "office_bearers": [
+      {
+        "name": "Jagdish Bhaskar",
+        "role": "President"
+      },
+      {
+        "name": "Manish Shanbhag",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "fra-3",
+    "country": "France",
+    "region": "Global",
+    "flag": "🇫🇷",
+    "city": "Saint-Denis, Réunion",
+    "name": "Tamij Sangam Réunion",
+    "category": "Community & Cultural",
+    "address": "Cabinet - 412 rte Bois de Nèfles St Denis Chaudron, 97490 Saint-Denis",
+    "phones": [
+      "0692 04 13 23"
+    ],
+    "emails": [
+      "chelvame@hotmail.com"
+    ],
+    "website": "http://www.tamijsangam.com",
+    "office_bearers": [
+      {
+        "name": "Dr. Kalaitchelvame Chanemougame",
+        "role": "President"
+      },
+      {
+        "name": "Mrs. Nathalie Ragouvin",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "gbr-1",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "flag": "🇬🇧",
+    "city": "London",
+    "name": "Hindu Forum of Britain (HFB)",
+    "category": "Community & Cultural",
+    "address": "Vascroft Estate, 861 Coronation Road, Park Royal, London NW10 6PT",
+    "phones": [
+      "+44 20 8951 3000"
+    ],
+    "emails": [
+      "info@hfb.org.uk"
+    ],
+    "website": "http://www.hfb.org.uk",
+    "office_bearers": [
+      {
+        "name": "Swaminathan",
+        "role": "Representative"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "gbr-2",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "flag": "🇬🇧",
+    "city": "London",
+    "name": "BAPS Shri Swaminarayan Mandir Neasden",
+    "category": "Community & Cultural",
+    "address": "105-119 Brentfield Road, Neasden, London NW10 8LD",
+    "phones": [
+      "+44 20 8965 2651"
+    ],
+    "emails": [
+      "info@mandir.org"
+    ],
+    "website": "http://londonmandir.baps.org",
+    "office_bearers": [
+      {
+        "name": "Jitu Patel",
+        "role": "Trustee / Coordinator"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "gbr-3",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "flag": "🇬🇧",
+    "city": "Edinburgh",
+    "name": "National Indian Students and Alumni Union UK (NISAU UK)",
+    "category": "Community & Cultural",
+    "address": "London & Edinburgh, UK",
+    "phones": [
+      "+44 (0) 7568194851"
+    ],
+    "emails": [
+      "president@nisu.org.uk",
+      "secretary@nisu.org.uk"
+    ],
+    "website": "http://www.nisu.org.uk",
+    "office_bearers": [
+      {
+        "name": "Miss Sanam Arora",
+        "role": "National President (President)"
+      },
+      {
+        "name": "Benaisha Mehta",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "gbr-4",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "flag": "🇬🇧",
+    "city": "Birmingham",
+    "name": "British Association of Physicians of Indian Origin (BAPIO)",
+    "category": "Community & Cultural",
+    "address": "281-285 Bedford Road, Kempston, Bedford MK42 8QB",
+    "phones": [
+      "0044 1234 212879"
+    ],
+    "emails": [
+      "admin@bapio.co.uk"
+    ],
+    "website": "http://www.bapio.co.uk",
+    "office_bearers": [
+      {
+        "name": "Dr. Ramesh Mehta",
+        "role": "President (President)"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "sen-1",
+    "country": "Senegal",
+    "region": "Africa",
+    "flag": "🇸🇳",
+    "city": "Dakar",
+    "name": "Association Indo Senegalaise Dosti Bandhan",
+    "category": "Community & Cultural",
+    "address": "No. 3664, Centre Culturel Leopold Sedar Senghor, Pikine, Dakar",
+    "phones": [
+      "+221 77 901 04 32"
+    ],
+    "emails": [
+      "dostibandhan@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Nafi Fall",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "sen-2",
+    "country": "Senegal",
+    "region": "Africa",
+    "flag": "🇸🇳",
+    "city": "Kaolack",
+    "name": "Kumar Sanu ke Log de Kaolack",
+    "category": "Community & Cultural",
+    "address": "BP 180, Kaolack, Senegal",
+    "phones": [
+      "+221 77 448 74 60"
+    ],
+    "emails": [
+      "kumarsanukelogkl@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mme Anta Mbaye",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "aus-1",
+    "country": "Australia",
+    "region": "Oceania",
+    "flag": "🇦🇺",
+    "city": "Melbourne",
+    "name": "Federation of Indian Associations of Victoria (FIAV)",
+    "category": "Community & Cultural",
+    "address": "3/85, Foster Street, Dandenong, Vic 3150",
+    "phones": [
+      "0061-434146844"
+    ],
+    "emails": [
+      "president@fiav.asn.au",
+      "sharad.gupta8@gmail.com"
+    ],
+    "website": "http://www.fiav.org.au",
+    "office_bearers": [
+      {
+        "name": "Dr. Sharad Gupta",
+        "role": "President (President)"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "aus-2",
+    "country": "Australia",
+    "region": "Oceania",
+    "flag": "🇦🇺",
+    "city": "Sydney",
+    "name": "United Indian Associations (UIA)",
+    "category": "Community & Cultural",
+    "address": "PO Box 9282, Harris Park NSW 2150",
+    "phones": [
+      "0061 0406 477 483"
+    ],
+    "emails": [
+      "uia_president@yahoo.com.au"
+    ],
+    "website": "http://www.uia.org.au",
+    "office_bearers": [
+      {
+        "name": "Mr. John Kennedy",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "aus-3",
+    "country": "Australia",
+    "region": "Oceania",
+    "flag": "🇦🇺",
+    "city": "Perth",
+    "name": "Indian Society of Western Australia (ISWA)",
+    "category": "Community & Cultural",
+    "address": "58 Burrendah Blvd, Willetton WA 6155",
+    "phones": [
+      "+61 410 793 375"
+    ],
+    "emails": [
+      "info@iswa-perth.org"
+    ],
+    "website": "http://www.iswa-perth.org",
+    "office_bearers": [
+      {
+        "name": "Executive Committee",
+        "role": "President and Management Board"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "aus-4",
+    "country": "Australia",
+    "region": "Oceania",
+    "flag": "🇦🇺",
+    "city": "Canberra",
+    "name": "Federation of Indian Associations in ACT (FINACT)",
+    "category": "Community & Cultural",
+    "address": "Canberra, ACT, Australia",
+    "phones": [],
+    "emails": [
+      "president.finact@gmail.com"
+    ],
+    "website": "http://www.finact.net.au",
+    "office_bearers": [
+      {
+        "name": "Mr. Amardeep Singh",
+        "role": "President"
+      },
+      {
+        "name": "Jasdeep Randhawa",
+        "role": "Representative"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "bra-1",
+    "country": "Brazil",
+    "region": "Latin America",
+    "flag": "🇧🇷",
+    "city": "Sao Paulo",
+    "name": "Indian Association of Sao Paulo (IASP)",
+    "category": "Community & Cultural",
+    "address": "Sao Paulo, Brazil",
+    "phones": [
+      "00-55-11-38496888",
+      "00-55-13-981510782"
+    ],
+    "emails": [
+      "president@indians.org.br"
+    ],
+    "website": "http://www.indians.org.br",
+    "office_bearers": [
+      {
+        "name": "Mr. Kaushik Roy",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Pinaki Trivedi",
+        "role": "Vice President and Administrative Director"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "egy-1",
+    "country": "Egypt",
+    "region": "Global",
+    "flag": "🇪🇬",
+    "city": "Cairo",
+    "name": "Indian Community Association in Egypt (ICAE)",
+    "category": "Community & Cultural",
+    "address": "ICAE, First Floor, Building No.36, Road No.206, Maadi, Cairo-11431",
+    "phones": [
+      "0020-1111122111",
+      "+20623230321",
+      "01062358557"
+    ],
+    "emails": [
+      "indiainfo@indiaegypt.com",
+      "ashish.walia@castolin.com.eg"
+    ],
+    "website": "http://www.indiaegypt.com",
+    "office_bearers": [
+      {
+        "name": "Mr. Vaijanath Kulkarni",
+        "role": "President (MD Galaxy Chemicals Egypt)"
+      },
+      {
+        "name": "Mr. Ashish Walia",
+        "role": "Secretary (GM Messer Eutectic Castolin)"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "idn-1",
+    "country": "Indonesia",
+    "region": "Southeast Asia",
+    "flag": "🇮🇩",
+    "city": "Jakarta",
+    "name": "India Club Jakarta",
+    "category": "Community & Cultural",
+    "address": "Menara Kuningan, 9th Floor, Unit D, Jl.H.R. Rasuna Said Blok X-7 Kav.5, Kuningan, Jakarta",
+    "phones": [
+      "0816 936318"
+    ],
+    "emails": [
+      "indiaclub@cbn.net.id",
+      "indiaclubind@gmail.com"
+    ],
+    "website": "http://www.indiaclubjakarta.org",
+    "office_bearers": [
+      {
+        "name": "Mr. Rakesh Jain",
+        "role": "President (President)"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "idn-2",
+    "country": "Indonesia",
+    "region": "Southeast Asia",
+    "flag": "🇮🇩",
+    "city": "Bali",
+    "name": "Balinese and Indian Friendship Association (BIFA)",
+    "category": "Community & Cultural",
+    "address": "Jl. Raya Seminyak No. 1/73, Seminyak, Kuta, Bali",
+    "phones": [
+      "(0361) 732770"
+    ],
+    "emails": [
+      "bifa2010@gmail.com",
+      "neeta@queenstandoor.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mrs. Neeta Malhotra",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Ramesh Shastry",
+        "role": "General Secretary"
+      },
+      {
+        "name": "Mr. Ajay Dalmia",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "aze-1",
+    "country": "Azerbaijan",
+    "region": "Global",
+    "flag": "🇦🇿",
+    "city": "Baku",
+    "name": "Indian Association Azerbaijan (IAA)",
+    "category": "Community & Cultural",
+    "address": "Baku, Azerbaijan",
+    "phones": [
+      "00994-502000626",
+      "00994-502000456"
+    ],
+    "emails": [
+      "secretary.of.iaa@gmail.com",
+      "anil@esmagroup.com"
+    ],
+    "website": "https://www.facebook.com/Indian-Association-of-Azerbaijan-148239318544529",
+    "office_bearers": [
+      {
+        "name": "Mr. Anil Bhatia",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Kishore Chanchlani",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "syc-1",
+    "country": "Seychelles",
+    "region": "Africa",
+    "flag": "🇸🇨",
+    "city": "Victoria",
+    "name": "Indian Association of Seychelles",
+    "category": "Community & Cultural",
+    "address": "PO Box No: 88, Quincy Street, Victoria, Seychelles",
+    "phones": [
+      "+248-4322838"
+    ],
+    "emails": [
+      "ramu@pillayrgroup.com",
+      "msk@chezdeenu.com"
+    ],
+    "website": "https://www.facebook.com/indianassociationseychelles",
+    "office_bearers": [
+      {
+        "name": "Mr. Ramakrishnan Pillay",
+        "role": "President"
+      },
+      {
+        "name": "Mr. M. Senthil Kumar",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "esp-1",
+    "country": "Spain",
+    "region": "Europe",
+    "flag": "🇪🇸",
+    "city": "Valencia",
+    "name": "Association Hindu de Valencia",
+    "category": "Community & Cultural",
+    "address": "Valencia, Spain",
+    "phones": [
+      "606573787"
+    ],
+    "emails": [
+      "nankaniarjan@hotmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Arjan Nankani",
+        "role": "Representative"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "esp-2",
+    "country": "Spain",
+    "region": "Europe",
+    "flag": "🇪🇸",
+    "city": "Canary Islands",
+    "name": "Indian Association of Canary Islands",
+    "category": "Community & Cultural",
+    "address": "Tenerife Sur, Canary Islands, Spain",
+    "phones": [],
+    "emails": [
+      "rakeshagujaahuja@gmail.com",
+      "info@asoc-hindutenerifesur.es"
+    ],
+    "website": "http://www.asoc-hindutenerifesur.es",
+    "office_bearers": [
+      {
+        "name": "Rakesh Ahuja",
+        "role": "Representative"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "aut-1",
+    "country": "Austria",
+    "region": "Europe",
+    "flag": "🇦🇹",
+    "city": "Vienna",
+    "name": "Hindu Religious Organisation (HRO Austria)",
+    "category": "Community & Cultural",
+    "address": "Lammgasse 1, Vienna 1080, Austria",
+    "phones": [
+      "0043-06502854881"
+    ],
+    "emails": [
+      "eye@dr-sheetal.com"
+    ],
+    "website": "http://www.hroe.at",
+    "office_bearers": [
+      {
+        "name": "Dr. Naresh Sheetal",
+        "role": "President (President)"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "aut-2",
+    "country": "Austria",
+    "region": "Europe",
+    "flag": "🇦🇹",
+    "city": "Vienna",
+    "name": "Vienna International Centre (VIC) Indian Club",
+    "category": "Community & Cultural",
+    "address": "Wagramer Strasse 5, 1220 Vienna",
+    "phones": [
+      "0043-69910668225"
+    ],
+    "emails": [
+      "s.pattery@unido.org"
+    ],
+    "website": "http://vicindianclub.com",
+    "office_bearers": [
+      {
+        "name": "Mr. Sajan Pattery",
+        "role": "President (UNIDO)"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "che-1",
+    "country": "Switzerland",
+    "region": "Europe",
+    "flag": "🇨🇭",
+    "city": "Geneva",
+    "name": "Indian Association Geneva (Est. 1948)",
+    "category": "Community & Cultural",
+    "address": "Case Postale 2, 1211 Geneva",
+    "phones": [
+      "0041-227840852"
+    ],
+    "emails": [
+      "n_r_venkatesh@hotmail.com"
+    ],
+    "website": "http://www.indianassociationgeneva.com",
+    "office_bearers": [
+      {
+        "name": "N.R. Venkatesh",
+        "role": "President"
+      },
+      {
+        "name": "Dr. Manish Wadhwa",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "che-2",
+    "country": "Switzerland",
+    "region": "Europe",
+    "flag": "🇨🇭",
+    "city": "Lausanne",
+    "name": "Indian Association Lausanne",
+    "category": "Community & Cultural",
+    "address": "PO Box 11, 1015 Lausanne",
+    "phones": [
+      "0041-787334731"
+    ],
+    "emails": [
+      "ialausanne@yahoo.com"
+    ],
+    "website": "http://www.ialausanne.com",
+    "office_bearers": [
+      {
+        "name": "Velan Singaravelan",
+        "role": "President"
+      },
+      {
+        "name": "Rubi Bakshi",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "dza-1",
+    "country": "Algeria",
+    "region": "Global",
+    "flag": "🇩🇿",
+    "city": "Algiers",
+    "name": "Telecommunications Consultants India Limited (TCIL Algeria)",
+    "category": "Community & Cultural",
+    "address": "Lott. AADL 98/122, Bt. D4, No. 03, Said Hamdine, Bir Mourad Rais, Alger",
+    "phones": [
+      "+213-21 562 795",
+      "+213-(0) 55 232 0233"
+    ],
+    "emails": [
+      "vijay.kumar@tcil-india.com",
+      "vijaykumartcil@gmail.com"
+    ],
+    "website": "http://www.tcil-india.com",
+    "office_bearers": [
+      {
+        "name": "Mr. Rajiv Gupta",
+        "role": "Project Director (New Delhi)"
+      },
+      {
+        "name": "Mr. Vijay Kumar",
+        "role": "Country Head Algeria"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "ven-1",
+    "country": "Venezuela",
+    "region": "Latin America",
+    "flag": "🇻🇪",
+    "city": "Caracas",
+    "name": "Indian Association of Venezuela",
+    "category": "Community & Cultural",
+    "address": "Caracas, Venezuela",
+    "phones": [
+      "+58 424 2380873",
+      "+58 424 1144741"
+    ],
+    "emails": [
+      "jayadeeps@drreddys.com",
+      "jayadeepshukla@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Sunil Malhotra",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Jaideep Shukla",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "sxm-1",
+    "country": "Sint Maarten",
+    "region": "Global",
+    "flag": "🇸🇽",
+    "city": "Philipsburg",
+    "name": "Indian Merchant Association (IMA Sint Maarten)",
+    "category": "Community & Cultural",
+    "address": "c/o Penny's Dept Store, Back Street, Philipsburg, St.Maarten",
+    "phones": [
+      "+1 721 5424372",
+      "+1 721 5429111"
+    ],
+    "emails": [
+      "slalwani@imasxm.org",
+      "imasxm@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Damodar Rawtani (Damu)",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Sidharth Bijlani (Cookie)",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "cuw-1",
+    "country": "Curacao",
+    "region": "Global",
+    "flag": "🇨🇼",
+    "city": "Willemstad",
+    "name": "Curacao Indian Business Association (CIBA)",
+    "category": "Community & Cultural",
+    "address": "Willemstad, Curacao",
+    "phones": [
+      "+5999 465-2010"
+    ],
+    "emails": [
+      "board@cibacuracao.com"
+    ],
+    "website": "http://www.cibacuracao.com",
+    "office_bearers": [
+      {
+        "name": "Mr. Vinod Daswani",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Bharat Bhojwani",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "abw-1",
+    "country": "Aruba",
+    "region": "Global",
+    "flag": "🇦🇼",
+    "city": "Oranjestad",
+    "name": "Indian Association of Aruba",
+    "category": "Community & Cultural",
+    "address": "Seroe Blanco 52 F, Aruba",
+    "phones": [
+      "+297-5932552"
+    ],
+    "emails": [
+      "prakash12@hotmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Prakash Gupta",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Rajesh Gianchandani",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "cub-1",
+    "country": "Cuba",
+    "region": "Global",
+    "flag": "🇨🇺",
+    "city": "Havana",
+    "name": "Namaste Cuba Group",
+    "category": "Community & Cultural",
+    "address": "Vedado, Havana, Cuba",
+    "phones": [
+      "53776992768"
+    ],
+    "emails": [],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Ms. Milenis",
+        "role": "Head, Namaste Cuba"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "dom-1",
+    "country": "Dominican Republic",
+    "region": "Global",
+    "flag": "🇩🇴",
+    "city": "Santo Domingo",
+    "name": "India-DR Chamber of Commerce",
+    "category": "Community & Cultural",
+    "address": "Luis Amiama Tio #80, Spring Center, Local 111, Arroyo Hondo, Santo Domingo",
+    "phones": [
+      "+1-809-548-8064",
+      "+1-829-423-8406"
+    ],
+    "emails": [
+      "jsingh@ho-tech.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Jabar Singh",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "hti-1",
+    "country": "Haiti",
+    "region": "Global",
+    "flag": "🇭🇹",
+    "city": "Port Au Prince",
+    "name": "Indian Association Haiti",
+    "category": "Community & Cultural",
+    "address": "Port Au Prince, Haiti",
+    "phones": [
+      "509-37017360"
+    ],
+    "emails": [
+      "umesh.plastech@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Jitender Pathania",
+        "role": "President (President)"
+      },
+      {
+        "name": "Umesh Jakati",
+        "role": "Vice President"
+      },
+      {
+        "name": "Jerome Geevarghese",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "bgr-1",
+    "country": "Bulgaria",
+    "region": "Europe",
+    "flag": "🇧🇬",
+    "city": "Sofia",
+    "name": "Association India Bulgaria",
+    "category": "Community & Cultural",
+    "address": "Street Oborishte 119, Floor 3rd, Sofia-Bulgaria",
+    "phones": [
+      "00359 887936808"
+    ],
+    "emails": [
+      "asso.bg@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Shri Lovesh Sharma",
+        "role": "President"
+      },
+      {
+        "name": "Ms. Avantika Shinde",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "jpn-1",
+    "country": "Japan",
+    "region": "East Asia",
+    "flag": "🇯🇵",
+    "city": "Osaka",
+    "name": "The Indian Chamber of Commerce-Japan (ICCJ)",
+    "category": "Community & Cultural",
+    "address": "702, Authentic Higashi Semba Bldg, 2-1, Kitakyuhouji-Machi 1-Chome, Chuo-Ku, Osaka 541-0057",
+    "phones": [
+      "+81-6-6261-1741"
+    ],
+    "emails": [
+      "iccj@vega.ocn.ne.jp",
+      "info@icc-japan.org"
+    ],
+    "website": "http://www.icc-japan.org",
+    "office_bearers": [
+      {
+        "name": "Mr. Ram Kalani",
+        "role": "Honorary President"
+      },
+      {
+        "name": "Mr. Paramjit Chadha",
+        "role": "Honorary Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "jpn-2",
+    "country": "Japan",
+    "region": "East Asia",
+    "flag": "🇯🇵",
+    "city": "Kobe",
+    "name": "The India Club, Kobe (Est. 1904)",
+    "category": "Community & Cultural",
+    "address": "1-7-15, Yamamoto-dori, Chuo-ku, Kobe 650-0003, Hyogo, Japan",
+    "phones": [
+      "+81-78-221-8525"
+    ],
+    "emails": [
+      "indiaclubinfo@gmail.com"
+    ],
+    "website": "http://www.indiaclubjapan.com",
+    "office_bearers": [
+      {
+        "name": "Mr. Sundeep Shah",
+        "role": "Honorary President"
+      },
+      {
+        "name": "Mr. Hiren Zaveri",
+        "role": "Honorary Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "jpn-3",
+    "country": "Japan",
+    "region": "East Asia",
+    "flag": "🇯🇵",
+    "city": "Tokyo",
+    "name": "Indian Community of Edogawa (ICE)",
+    "category": "Community & Cultural",
+    "address": "3-3-15 Nishi Kasai, Edogawa-Ku, Tokyo, 134-0088",
+    "phones": [
+      "+81-3-3688-6612"
+    ],
+    "emails": [
+      "jschandrani@gmail.com"
+    ],
+    "website": "https://www.facebook.com/groups/ice.indians",
+    "office_bearers": [
+      {
+        "name": "Mr. J.S. Chandrani",
+        "role": "President / Coordinator"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "nld-1",
+    "country": "Netherlands",
+    "region": "Europe",
+    "flag": "🇳🇱",
+    "city": "The Hague",
+    "name": "The Netherlands-India Chamber of Commerce & Trade (NICCT)",
+    "category": "Community & Cultural",
+    "address": "WTC Business Center, Prinses Margrietplantsoen 33, 2595 AM The Hague",
+    "phones": [
+      "(+31) (0) 88 99 09 100"
+    ],
+    "emails": [
+      "nicct@nicct.nl",
+      "administration@nicct.nl"
+    ],
+    "website": "http://www.nicct.nl",
+    "office_bearers": [
+      {
+        "name": "Mr. Vipin Moharir",
+        "role": "Chairman"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "nld-2",
+    "country": "Netherlands",
+    "region": "Europe",
+    "flag": "🇳🇱",
+    "city": "The Hague",
+    "name": "Hindi Parishad Nederland (HPN)",
+    "category": "Community & Cultural",
+    "address": "Postbus 32614, 2503 AH Den Haag",
+    "phones": [
+      "(+31) 703671109",
+      "703200992"
+    ],
+    "emails": [
+      "nsmathura@wxs.nl"
+    ],
+    "website": "http://www.hindiparishad.nl",
+    "office_bearers": [
+      {
+        "name": "Mr. Narain Mathura",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "nld-3",
+    "country": "Netherlands",
+    "region": "Europe",
+    "flag": "🇳🇱",
+    "city": "Amstelveen",
+    "name": "Maharashtra Mandal Netherlands (MMNL)",
+    "category": "Community & Cultural",
+    "address": "24 Ringslang, 1187 BT, Amstelveen",
+    "phones": [],
+    "emails": [
+      "maharashtramandalnetherlands@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Vinay Kulkarni",
+        "role": "Chairman"
+      },
+      {
+        "name": "Mr. Bapu Takmoge",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "hun-1",
+    "country": "Hungary",
+    "region": "Europe",
+    "flag": "🇭🇺",
+    "city": "Budapest",
+    "name": "Bharatiya Samaj of Hungary (BSH)",
+    "category": "Community & Cultural",
+    "address": "Budapest 1089, Visi Imre Utca 12, Hungary",
+    "phones": [
+      "36302746325"
+    ],
+    "emails": [
+      "bharatiyasamajofhungary@gmail.com"
+    ],
+    "website": "http://www.bharatiyasamaj.hu",
+    "office_bearers": [
+      {
+        "name": "Mr. Snehangshu Roy",
+        "role": "President"
+      },
+      {
+        "name": "Dr. Sanjay Ganacharya",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "bih-1",
+    "country": "Bosnia & Herzegovina",
+    "region": "Europe",
+    "flag": "🇧🇦",
+    "city": "Sarajevo",
+    "name": "Indo-Bosnia & Herzegovina Friendship Society",
+    "category": "Community & Cultural",
+    "address": "Sarajevo, Husrefa Redzica 13, Bosnia & Herzegovina",
+    "phones": [
+      "38733665444",
+      "38761403542"
+    ],
+    "emails": [
+      "citafsomun@hotmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mrs. Fatima Cita Somun",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Kemal Muftic",
+        "role": "Executive Member (Former Ambassador)"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "bgd-1",
+    "country": "Bangladesh",
+    "region": "South Asia",
+    "flag": "🇧🇩",
+    "city": "Dhaka",
+    "name": "Dhaka Indian Community Forum",
+    "category": "Community & Cultural",
+    "address": "House-36, flat-A1, Road-63, Gulshan-2, Dhaka-121",
+    "phones": [
+      "00-88-01713163886"
+    ],
+    "emails": [
+      "rajulsaran@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Ms. Rajul Saran",
+        "role": "Coordinator"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "bgd-2",
+    "country": "Bangladesh",
+    "region": "South Asia",
+    "flag": "🇧🇩",
+    "city": "Dhaka",
+    "name": "Dhaka Malayali Association",
+    "category": "Community & Cultural",
+    "address": "House-6, Road-7 Sector-3, Uttara Model Town, Dhaka-1230",
+    "phones": [
+      "00-88-01618880088"
+    ],
+    "emails": [
+      "sabnelli@yahoo.com",
+      "dhakamalyalees@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Nellissery Itteera Sebastian",
+        "role": "Representative"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "tto-1",
+    "country": "Trinidad and Tobago",
+    "region": "Global",
+    "flag": "🇹🇹",
+    "city": "Mt. Hope",
+    "name": "Forum of Indian Nationals in Trinidad and Tobago (FINTT)",
+    "category": "Community & Cultural",
+    "address": "6, Savoie, Old French Village, Eric Williams Medical Sciences Complex, Mt. Hope",
+    "phones": [
+      "1-868-751-3559"
+    ],
+    "emails": [],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Dr. Visweswara Rao Kurapati",
+        "role": "President (President)"
+      },
+      {
+        "name": "Dr. Madhava Rao Achanti",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "lbn-1",
+    "country": "Lebanon",
+    "region": "Gulf & Middle East",
+    "flag": "🇱🇧",
+    "city": "Beirut",
+    "name": "Gurdwara Nahr-e-Ibrahim Lebanon",
+    "category": "Community & Cultural",
+    "address": "Hanna Alam building, Amin village, Nahr-e-Ibrahim",
+    "phones": [
+      "00961-76195166"
+    ],
+    "emails": [
+      "satnam.khalsa@yahoo.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Kuldeep Singh",
+        "role": "President"
+      },
+      {
+        "name": "Satnam Singh Bhola",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "lbn-2",
+    "country": "Lebanon",
+    "region": "Gulf & Middle East",
+    "flag": "🇱🇧",
+    "city": "Beirut",
+    "name": "Mandir Mata Vaishnu Devi Lebanon",
+    "category": "Community & Cultural",
+    "address": "Near Bokt Jadeed petrol pump, Aramoun, Kaserwan, Lebanon",
+    "phones": [
+      "00961-71395640",
+      "00961-71550306"
+    ],
+    "emails": [],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Pargat Ram",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "chl-1",
+    "country": "Chile",
+    "region": "Latin America",
+    "flag": "🇨🇱",
+    "city": "Santiago",
+    "name": "Indian Association of Santiago",
+    "category": "Community & Cultural",
+    "address": "Salvador Sanfuentes NO. 2618 Santiago, Chile",
+    "phones": [
+      "00-56-9-9980-6249",
+      "00-56-9-999806249"
+    ],
+    "emails": [
+      "indianassociationsantiago@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Krishan Dadlani",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Surensh Mayani",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "chl-2",
+    "country": "Chile",
+    "region": "Latin America",
+    "flag": "🇨🇱",
+    "city": "Iquique",
+    "name": "Hindu Temple of Iquique",
+    "category": "Community & Cultural",
+    "address": "Rangagua No. 3254, Iquique, Chile",
+    "phones": [
+      "00-56-57-2766982",
+      "00-56-9-95462187"
+    ],
+    "emails": [
+      "hindutempleofiquique@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Harish Kumar Sadarangani",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Ashok Jadhwani",
+        "role": "Vice President and Treasurer"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "bhr-1",
+    "country": "Kingdom of Bahrain",
+    "region": "Global",
+    "flag": "🇧🇭",
+    "city": "Manama",
+    "name": "The Indian Club Bahrain (Est. 1915)",
+    "category": "Community & Cultural",
+    "address": "P.O. Box: 356, Manama, Kingdom of Bahrain",
+    "phones": [
+      "00973 17253157",
+      "00973 17255490",
+      "00973 17242065"
+    ],
+    "emails": [
+      "indianclubbahrain@gmail.com",
+      "ashoksre@gmail.com"
+    ],
+    "website": "http://www.indianclubbahrain.com",
+    "office_bearers": [
+      {
+        "name": "Lobo Anand",
+        "role": "President"
+      },
+      {
+        "name": "Ashok Kumar",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "bhr-2",
+    "country": "Kingdom of Bahrain",
+    "region": "Global",
+    "flag": "🇧🇭",
+    "city": "Manama",
+    "name": "The Bahrain Keraleeya Samajam (BKS)",
+    "category": "Community & Cultural",
+    "address": "P.O. Box: 757, Kingdom of Bahrain",
+    "phones": [
+      "00973 17251878",
+      "00973 17250412"
+    ],
+    "emails": [
+      "bksamajam@gmail.com",
+      "radhakrishnapillaipv@gmail.com"
+    ],
+    "website": "http://www.bksbahrain.com",
+    "office_bearers": [
+      {
+        "name": "P.V. Radhakrishna Pillai",
+        "role": "President"
+      },
+      {
+        "name": "Veeramani N.K.",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "bhr-3",
+    "country": "Kingdom of Bahrain",
+    "region": "Global",
+    "flag": "🇧🇭",
+    "city": "Manama",
+    "name": "Thattai Hindu Community Bahrain (Shrinathji Temple)",
+    "category": "Community & Cultural",
+    "address": "P.O. Box: 1498, Kingdom of Bahrain",
+    "phones": [
+      "00973 17256131",
+      "00973 17270259"
+    ],
+    "emails": [
+      "thattaib@gmail.com",
+      "mahesh@shrinathjitemplebahrain.com"
+    ],
+    "website": "http://www.shrinathjitemplebahrain.com",
+    "office_bearers": [
+      {
+        "name": "Sushil Muljimal",
+        "role": "Chairman"
+      },
+      {
+        "name": "Mahesh Chandrasen Bhatia",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "phl-1",
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "flag": "🇵🇭",
+    "city": "Manila",
+    "name": "Federation of Indian Chambers of Commerce (Phils.)",
+    "category": "Community & Cultural",
+    "address": "Rm. 1803 Cityland 10 Tower 1, 156 H.V. dela Costa St. Salcedo Vill. Makati City",
+    "phones": [
+      "+63 2 8140918",
+      "+63 2 8447222",
+      "09176263422"
+    ],
+    "emails": [
+      "info@ficci.com.ph",
+      "ficci@ficci.com.ph"
+    ],
+    "website": "http://www.ficci.com.ph",
+    "office_bearers": [
+      {
+        "name": "Mr. Rex Daryanani",
+        "role": "President (President)"
+      },
+      {
+        "name": "Mr. Lal Chatlani",
+        "role": "Vice President (Internal)"
+      },
+      {
+        "name": "Mr. Raj Advani",
+        "role": "Vice President (External)"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "phl-2",
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "flag": "🇵🇭",
+    "city": "Makati City",
+    "name": "Bharati Ladies Club Manila",
+    "category": "Community & Cultural",
+    "address": "513 Sen Gil Puyat Ave, North Forbes Park, Makati City",
+    "phones": [
+      "+63 906 4884147",
+      "+63 917 8438498",
+      "+63 2 8286461"
+    ],
+    "emails": [
+      "Shanupushkarmisra@gmail.com",
+      "Chayanikadhar@hotmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Ms. Shanu Misra",
+        "role": "President"
+      },
+      {
+        "name": "Ms. Chayanika Sinha",
+        "role": "Vice President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "nzl-1",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "flag": "🇳🇿",
+    "city": "Auckland",
+    "name": "Auckland Indian Association",
+    "category": "Community & Cultural",
+    "address": "202 Harbourside Drive, Karaka, Auckland 2113",
+    "phones": [
+      "09 950 3322",
+      "027 4380 711",
+      "021 525 865"
+    ],
+    "emails": [
+      "pgovind@xnet.co.nz",
+      "bhartisuresh@gmail.com"
+    ],
+    "website": "http://www.aiai.org.nz",
+    "office_bearers": [
+      {
+        "name": "Parshottambhai Govind",
+        "role": "President"
+      },
+      {
+        "name": "Bharti Patel",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "nzl-2",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "flag": "🇳🇿",
+    "city": "Wellington",
+    "name": "Wellington Indian Association",
+    "category": "Community & Cultural",
+    "address": "4 Arizona Grove, Brooklyn, Wellington 6021",
+    "phones": [
+      "04 3814554",
+      "027 373 1421",
+      "021 155 8263"
+    ],
+    "emails": [
+      "president@wia.org.nz",
+      "secretary@wia.org.nz"
+    ],
+    "website": "http://www.wia.org.nz",
+    "office_bearers": [
+      {
+        "name": "Taruna Bhana",
+        "role": "President"
+      },
+      {
+        "name": "Manisha Morar",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "nzl-3",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "flag": "🇳🇿",
+    "city": "Christchurch",
+    "name": "Christchurch Indian Association",
+    "category": "Community & Cultural",
+    "address": "4 Murphys Road, Halswell, Christchurch 8025",
+    "phones": [
+      "03 322 7398",
+      "021 298 4090",
+      "021-942-632"
+    ],
+    "emails": [
+      "bhanasix@gmail.com",
+      "christchurchindians@outlook.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Ramesh Bhana",
+        "role": "President"
+      },
+      {
+        "name": "Nikesh Ganda",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "npl-1",
+    "country": "Nepal",
+    "region": "South Asia",
+    "flag": "🇳🇵",
+    "city": "Kathmandu",
+    "name": "Indian Citizens Association of Nepal (ICAN)",
+    "category": "Community & Cultural",
+    "address": "Second Floor, Shiva Arcade, Basantpur, Kathmandu, Nepal",
+    "phones": [
+      "00-977-1-4243209",
+      "00-977-1-4232195",
+      "00-977-981037852"
+    ],
+    "emails": [
+      "ravi@info.com.np"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Shri Ravi Pansari",
+        "role": "President"
+      },
+      {
+        "name": "Shri S.S. Kedia",
+        "role": "Outgoing President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "lka-1",
+    "country": "Sri Lanka",
+    "region": "South Asia",
+    "flag": "🇱🇰",
+    "city": "Colombo",
+    "name": "Global Organization of People of Indian Origin (GOPIO Sri Lanka)",
+    "category": "Community & Cultural",
+    "address": "43 Abdul Jabbar MW, Colombo 12, Sri Lanka",
+    "phones": [
+      "+94 11 2435468"
+    ],
+    "emails": [
+      "gopiolanka@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Kaushik Udeshi",
+        "role": "President"
+      },
+      {
+        "name": "Suppiah Shanmuganathan",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "lka-2",
+    "country": "Sri Lanka",
+    "region": "South Asia",
+    "flag": "🇱🇰",
+    "city": "Colombo",
+    "name": "Ceylon Parsis Anjuman",
+    "category": "Community & Cultural",
+    "address": "No. 40, 5th Lane, Colombo-3",
+    "phones": [
+      "+94 11 2697673",
+      "+94 11 2573404"
+    ],
+    "emails": [
+      "vkchosky@sltnet.lk"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Cyrus Pestonji Unwalla",
+        "role": "President"
+      },
+      {
+        "name": "Mr. K. Chosky",
+        "role": "Trustee"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "lka-3",
+    "country": "Sri Lanka",
+    "region": "South Asia",
+    "flag": "🇱🇰",
+    "city": "Colombo",
+    "name": "Sindhis Association of Sri Lanka",
+    "category": "Community & Cultural",
+    "address": "No. 32, 11th Lane, Colombo-3",
+    "phones": [
+      "+94 77 7255148"
+    ],
+    "emails": [
+      "sunil@kayel.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Sunil Shamdasani",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "ita-1",
+    "country": "Italy",
+    "region": "Europe",
+    "flag": "🇮🇹",
+    "city": "Rome",
+    "name": "Indian Community Association Italy",
+    "category": "Community & Cultural",
+    "address": "Bucine (Arezzo) & Rome, Italy",
+    "phones": [],
+    "emails": [
+      "bspabla@hotmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Balbir Singh Pabla",
+        "role": "President"
+      },
+      {
+        "name": "Ram Krishan Singh Neggi",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "ita-2",
+    "country": "Italy",
+    "region": "Europe",
+    "flag": "🇮🇹",
+    "city": "Rome",
+    "name": "Indo-Italia Friendship Forum",
+    "category": "Community & Cultural",
+    "address": "Rome, Italy",
+    "phones": [],
+    "emails": [
+      "namaskar.it@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Balraj Singh",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "zaf-1",
+    "country": "South Africa",
+    "region": "Africa",
+    "flag": "🇿🇦",
+    "city": "Durban",
+    "name": "South African Hindu Maha Sabha (Est. 1912)",
+    "category": "Community & Cultural",
+    "address": "280 Dr Yusuf Dadu Street, Durban, South Africa",
+    "phones": [
+      "0027-836337550"
+    ],
+    "emails": [
+      "kalicharan@telkomsa.net"
+    ],
+    "website": "http://www.sahms.org.za",
+    "office_bearers": [
+      {
+        "name": "Mr. Sinthal Ramiah",
+        "role": "Regional Specialist"
+      },
+      {
+        "name": "Avish Kalicharan",
+        "role": "Festival Director"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "zaf-2",
+    "country": "South Africa",
+    "region": "Africa",
+    "flag": "🇿🇦",
+    "city": "Johannesburg",
+    "name": "India Club South Africa",
+    "category": "Community & Cultural",
+    "address": "Johannesburg, South Africa",
+    "phones": [
+      "0027-839665577",
+      "0027-827775996"
+    ],
+    "emails": [
+      "admin@indiaclub.co.za",
+      "debajitshome@unioncolours.com"
+    ],
+    "website": "http://www.indiaclub.co.za",
+    "office_bearers": [
+      {
+        "name": "Gourish Chakraborty",
+        "role": "Representative"
+      },
+      {
+        "name": "Debajit Shome",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "zaf-3",
+    "country": "South Africa",
+    "region": "Africa",
+    "flag": "🇿🇦",
+    "city": "Pretoria",
+    "name": "Shree Pretoria Hindu Seva Samaj",
+    "category": "Community & Cultural",
+    "address": "264 13th Avenue, Laudium, Pretoria, South Africa",
+    "phones": [
+      "0027 12 374 6354"
+    ],
+    "emails": [
+      "sphss108@telkomsa.net"
+    ],
+    "website": "http://www.sphss108.co.za",
+    "office_bearers": [
+      {
+        "name": "Pranay Devchand",
+        "role": "President"
+      },
+      {
+        "name": "Mihir Joshi",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "bwa-1",
+    "country": "Botswana",
+    "region": "Africa",
+    "flag": "🇧🇼",
+    "city": "Gaborone",
+    "name": "Indian Community Association Botswana",
+    "category": "Community & Cultural",
+    "address": "Plot No. 8934, African Mall, Box-1816, Gaborone, Botswana",
+    "phones": [
+      "+267 312 805",
+      "+267 35 9638"
+    ],
+    "emails": [
+      "guru@gurugroup.bw",
+      "sanjay.variety@info.bw"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Executive Board",
+        "role": "Representative"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "can-1",
+    "country": "Canada",
+    "region": "North America",
+    "flag": "🇨🇦",
+    "city": "Toronto",
+    "name": "ICAI Toronto Chapter",
+    "category": "Community & Cultural",
+    "address": "66 Wellington Street West, P.O.Box 1069, Toronto, ON M5K 1P2",
+    "phones": [],
+    "emails": [
+      "info@icaitoronto.com",
+      "rdesai@icaitoronto.com"
+    ],
+    "website": "http://www.icaitoronto.com",
+    "office_bearers": [
+      {
+        "name": "Management Committee",
+        "role": "Chairman / Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "sau-1",
+    "country": "Saudi Arabia",
+    "region": "Global",
+    "flag": "🇸🇦",
+    "city": "Jeddah",
+    "name": "ICAI Jeddah Chapter",
+    "category": "Community & Cultural",
+    "address": "P.O.Box No. 248, Abdul Latif Jameel Co, Jeddah-21411",
+    "phones": [
+      "+966 50 3695631",
+      "+966 2 6927171"
+    ],
+    "emails": [
+      "bhamlana@alj.com"
+    ],
+    "website": "http://www.icaijeddah.org",
+    "office_bearers": [
+      {
+        "name": "Executive Committee",
+        "role": "Chairman"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "sau-2",
+    "country": "Saudi Arabia",
+    "region": "Global",
+    "flag": "🇸🇦",
+    "city": "Al Khobar",
+    "name": "ICAI Eastern Province Chapter",
+    "category": "Community & Cultural",
+    "address": "P.O.Box-3705, Alkhobar-31952, Kingdom of Saudi Arabia",
+    "phones": [
+      "+966 3 8498 582",
+      "+966 3 8827224"
+    ],
+    "emails": [
+      "mmmerchant@kanoosa.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "M..M.. Merchant",
+        "role": "Coordinator"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "ken-1",
+    "country": "Kenya",
+    "region": "Africa",
+    "flag": "🇰🇪",
+    "city": "Nairobi",
+    "name": "ICAI Kenya Chapter / Indian Association Kenya",
+    "category": "Community & Cultural",
+    "address": "P.O. Box 18307-00500, 3rd floor, Centre Point, Next to Hospital Hill Primary School, Nairobi",
+    "phones": [
+      "+254 20 225 578",
+      "+254 20 336 149"
+    ],
+    "emails": [
+      "tact@kenya.com",
+      "chairman@icaikenya.org"
+    ],
+    "website": "http://www.icaikenya.org",
+    "office_bearers": [
+      {
+        "name": "Chairman, Kenya Chapter",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "nga-1",
+    "country": "Nigeria",
+    "region": "Africa",
+    "flag": "🇳🇬",
+    "city": "Lagos",
+    "name": "Indian Community Nigeria",
+    "category": "Community & Cultural",
+    "address": "Plot 251-B, Sapara Williams Street, Victoria Island, Lagos, Nigeria",
+    "phones": [
+      "+234 1 7761 550",
+      "+234 1 766001"
+    ],
+    "emails": [
+      "nksomani@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "N.K. Somani",
+        "role": "Coordinator / Representative"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "png-1",
+    "country": "Papua New Guinea",
+    "region": "Oceania",
+    "flag": "🇵🇬",
+    "city": "Port Moresby",
+    "name": "Society of Indian Chartered Accountants Inc.",
+    "category": "Community & Cultural",
+    "address": "P.O.Box No. 7260, Boroko 111, TLI Haus, Badili, Hubert Murray H/Way, NCD, Port Moresby",
+    "phones": [
+      "+675 320 1581"
+    ],
+    "emails": [
+      "shiam@tlipng.com"
+    ],
+    "website": "http://www.sica.org.pg",
+    "office_bearers": [
+      {
+        "name": "Management Committee",
+        "role": "President / Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "kwt-1",
+    "country": "Kuwait",
+    "region": "Global",
+    "flag": "🇰🇼",
+    "city": "Kuwait City",
+    "name": "Indian Doctors Forum Kuwait (IDF)",
+    "category": "Community & Cultural",
+    "address": "P.O. Box 1427, Hawally 32015, Kuwait",
+    "phones": [
+      "+965 66564118",
+      "+965 66786073"
+    ],
+    "emails": [
+      "mrpresidentidf@gmail.com"
+    ],
+    "website": "http://www.indiandoctorsforum.org",
+    "office_bearers": [
+      {
+        "name": "Dr. Abhay Patwari",
+        "role": "President (President)"
+      },
+      {
+        "name": "Dr. Surendra Nayak",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "kwt-2",
+    "country": "Kuwait",
+    "region": "Global",
+    "flag": "🇰🇼",
+    "city": "Kuwait City",
+    "name": "Indian Lawyers’ Forum Kuwait",
+    "category": "Community & Cultural",
+    "address": "Kuwait City, Kuwait",
+    "phones": [
+      "+965 97203939",
+      "+965 97260159"
+    ],
+    "emails": [
+      "lawyersforum@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Adv. Palavilayil Thomas Panicker",
+        "role": "President"
+      },
+      {
+        "name": "Adv. Suresh Pulikkal",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "kwt-3",
+    "country": "Kuwait",
+    "region": "Global",
+    "flag": "🇰🇼",
+    "city": "Kuwait City",
+    "name": "Indian Dentists’ Alliance in Kuwait (IDAK)",
+    "category": "Community & Cultural",
+    "address": "P.O. Box 7660, Salmiya 22087, Kuwait",
+    "phones": [
+      "+965 99363843",
+      "+965 97656253"
+    ],
+    "emails": [
+      "idakuwait@yahoo.com",
+      "jitudoc@yahoo.com"
+    ],
+    "website": "http://www.idakuwait.com",
+    "office_bearers": [
+      {
+        "name": "Dr. Jitendra Ariga",
+        "role": "President"
+      },
+      {
+        "name": "Dr. Jijan Sam Thomas",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "kwt-4",
+    "country": "Kuwait",
+    "region": "Global",
+    "flag": "🇰🇼",
+    "city": "Kuwait City",
+    "name": "Kuwait Engineers Forum (KEF)",
+    "category": "Community & Cultural",
+    "address": "P.O. Box 6570, Salmiya 22076, Kuwait",
+    "phones": [
+      "+965 98004609",
+      "+965 99706834"
+    ],
+    "emails": [
+      "gc@kefkuwait.org",
+      "kefkuwait@kefkuwait.org"
+    ],
+    "website": "http://www.kefkuwait.org",
+    "office_bearers": [
+      {
+        "name": "Mr. Anil Kumar K.V.",
+        "role": "General Coordinator (General Convener)"
+      },
+      {
+        "name": "Mr. Sree Kumar G.",
+        "role": "Coordinator"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "kwt-5",
+    "country": "Kuwait",
+    "region": "Global",
+    "flag": "🇰🇼",
+    "city": "Kuwait City",
+    "name": "Indian Cultural Society (ICS Kuwait)",
+    "category": "Community & Cultural",
+    "address": "P.O. Box 47066, Fahaheel 64023, Kuwait",
+    "phones": [
+      "+965 66568147",
+      "+965 94450833",
+      "+965 69005623"
+    ],
+    "emails": [
+      "ics.kuwait@gmail.com"
+    ],
+    "website": "http://www.icskuwait.org",
+    "office_bearers": [
+      {
+        "name": "Ashfaque Ahmed Khan",
+        "role": "President (President)"
+      },
+      {
+        "name": "Mr. M. Khaliq Zaman",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "kwt-6",
+    "country": "Kuwait",
+    "region": "Global",
+    "flag": "🇰🇼",
+    "city": "Kuwait City",
+    "name": "IIT-IIM Alumni Association Kuwait",
+    "category": "Community & Cultural",
+    "address": "Kuwait",
+    "phones": [
+      "+965 66246000",
+      "+965 66478932"
+    ],
+    "emails": [
+      "iitm.aak@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Peeyush Jain",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Ashish Verma",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "kwt-7",
+    "country": "Kuwait",
+    "region": "Global",
+    "flag": "🇰🇼",
+    "city": "Kuwait City",
+    "name": "BAPS Swaminarayan Sanstha Kuwait",
+    "category": "Community & Cultural",
+    "address": "P.O. Box 2650, Al Ardiya 92400, Kuwait",
+    "phones": [
+      "+965 97223617",
+      "+965 66071247"
+    ],
+    "emails": [
+      "bapskwt@gmail.com"
+    ],
+    "website": "http://www.baps.org",
+    "office_bearers": [
+      {
+        "name": "Mr. Kirit Kumar Shroff",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Suresh Choksi",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "kwt-8",
+    "country": "Kuwait",
+    "region": "Global",
+    "flag": "🇰🇼",
+    "city": "Kuwait City",
+    "name": "Kuwait Kerala Muslim Association (KKMA)",
+    "category": "Community & Cultural",
+    "address": "P.O. Box 47959, Fahaheel 64030, Kuwait",
+    "phones": [
+      "+965 97808039",
+      "+965 97869392"
+    ],
+    "emails": [
+      "kkma@kkma.net"
+    ],
+    "website": "http://www.kkma.net",
+    "office_bearers": [
+      {
+        "name": "Mr. Abdul Fathah Thayyil",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Basheer K.",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "kwt-9",
+    "country": "Kuwait",
+    "region": "Global",
+    "flag": "🇰🇼",
+    "city": "Kuwait City",
+    "name": "Telugu Kala Samithi Kuwait (TKS)",
+    "category": "Community & Cultural",
+    "address": "P.O. Box Kuwait",
+    "phones": [
+      "+965 97200952",
+      "+965 66844298"
+    ],
+    "emails": [
+      "vsrkoduri@gmail.com",
+      "tks_kuwait@yahoo.co.uk"
+    ],
+    "website": "http://www.tkskuwait.com",
+    "office_bearers": [
+      {
+        "name": "Mr. Venkat Koduri",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Shridhar Radharapu",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "kwt-10",
+    "country": "Kuwait",
+    "region": "Global",
+    "flag": "🇰🇼",
+    "city": "Kuwait City",
+    "name": "Maharashtra Mandal Kuwait",
+    "category": "Community & Cultural",
+    "address": "Kuwait",
+    "phones": [
+      "+965 66975317",
+      "+965 99399218"
+    ],
+    "emails": [
+      "president@maharashtramandalkw.org",
+      "secretary@maharashtramandalkw.org"
+    ],
+    "website": "http://www.maharashtramandalkw.org",
+    "office_bearers": [
+      {
+        "name": "Mr. Vishwajeet Dubal",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Vijay Kumar Naik",
+        "role": "General Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "sgp-1",
+    "country": "Singapore",
+    "region": "Southeast Asia",
+    "flag": "🇸🇬",
+    "city": "Singapore",
+    "name": "ICAI Singapore Chapter",
+    "category": "Community & Cultural",
+    "address": "3 Shenton way, # 22-09 a Shenton House, Singapore 068805",
+    "phones": [
+      "+65 96169145"
+    ],
+    "emails": [
+      "venkita@gmail.com"
+    ],
+    "website": "http://www.icaisingapore.org",
+    "office_bearers": [
+      {
+        "name": "CA Venkita",
+        "role": "Representative / President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "uga-1",
+    "country": "Uganda",
+    "region": "Africa",
+    "flag": "🇺🇬",
+    "city": "Kampala",
+    "name": "The Indian Association Uganda / ICAI Uganda Chapter",
+    "category": "Community & Cultural",
+    "address": "Plot No. 10/12, Nakasero Lane, P.O.Box 21138, Kampala, Uganda",
+    "phones": [
+      "+256 41 4504 503",
+      "+256 772 220074"
+    ],
+    "emails": [
+      "rajeshchaplot@graphicsystems-ea.com"
+    ],
+    "website": "http://www.indianassociationuganda.org",
+    "office_bearers": [
+      {
+        "name": "Rajesh Chaplot",
+        "role": "Representative / Coordinator"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "zmb-1",
+    "country": "Zambia",
+    "region": "Africa",
+    "flag": "🇿🇲",
+    "city": "Lusaka",
+    "name": "ICAI Zambia Chapter",
+    "category": "Community & Cultural",
+    "address": "P.O.Box No. 31162, Lusaka, Zambia",
+    "phones": [
+      "+260 1 242150"
+    ],
+    "emails": [],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Executive Board",
+        "role": "Representative"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "zwe-1",
+    "country": "Zimbabwe",
+    "region": "Africa",
+    "flag": "🇿🇼",
+    "city": "Harare",
+    "name": "Harare Hindoo Society",
+    "category": "Community & Cultural",
+    "address": "28, Anson Road, Ridgeview, Harare, Zimbabwe",
+    "phones": [
+      "00263 4778405"
+    ],
+    "emails": [
+      "hindoosociety@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Gunvantbhai J. Shah",
+        "role": "President"
+      },
+      {
+        "name": "Mr. Mukesh Jeevan",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "zwe-2",
+    "country": "Zimbabwe",
+    "region": "Africa",
+    "flag": "🇿🇼",
+    "city": "Bulawayo",
+    "name": "Bulawayo Islamic Society",
+    "category": "Community & Cultural",
+    "address": "P.O.Box 1029, Bulawayo, Zimbabwe",
+    "phones": [
+      "00263 966523",
+      "00263 966865"
+    ],
+    "emails": [
+      "bhs.chairman@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Mr. Jayesh Kumar Desai",
+        "role": "Chairman"
+      },
+      {
+        "name": "Mr. Mohammed Lunat",
+        "role": "President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "per-1",
+    "country": "Peru",
+    "region": "Latin America",
+    "flag": "🇵🇪",
+    "city": "Lima",
+    "name": "Peru India Friendship Association",
+    "category": "Community & Cultural",
+    "address": "Circun Golf Los Incas, NO. 182, Golf Colony, Apt 201D, Surco, Lima 33, Peru",
+    "phones": [],
+    "emails": [
+      "asocdeamistadperuindia@gmail.com",
+      "pramodmitta25@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Pramod Kumar Mittal",
+        "role": "President (President)"
+      },
+      {
+        "name": "Lilita Kamal Daryanani",
+        "role": "Vice President"
+      },
+      {
+        "name": "Mrs. Sushma Kumar Kapur",
+        "role": "Secretary"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "rus-1",
+    "country": "Russian Federation",
+    "region": "Global",
+    "flag": "🇷🇺",
+    "city": "Moscow",
+    "name": "DISHA - Russian-Indian Friendship Society",
+    "category": "Community & Cultural",
+    "address": "House No.9/2, Flat No.97, Str. Ostravityanova, Moscow 117198",
+    "phones": [
+      "+7 925 7715934"
+    ],
+    "emails": [
+      "rsinghmos@gmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Dr. R. Singh",
+        "role": "Coordinator / President"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "rus-2",
+    "country": "Russian Federation",
+    "region": "Global",
+    "flag": "🇷🇺",
+    "city": "Moscow",
+    "name": "ISKCON Moscow Temple",
+    "category": "Community & Cultural",
+    "address": "Leningradsky Prospect, Moscow, Russia",
+    "phones": [
+      "007 495 7471985"
+    ],
+    "emails": [
+      "sanjeetlo8@hotmail.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Sanjay Kumar",
+        "role": "Temple Manager"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  },
+  {
+    "id": "rus-3",
+    "country": "Russian Federation",
+    "region": "Global",
+    "flag": "🇷🇺",
+    "city": "Moscow",
+    "name": "Gurudwara Committee Moscow",
+    "category": "Community & Cultural",
+    "address": "Str. Vorshaskiy, Metro Nagodinskay, Moscow",
+    "phones": [
+      "+7 925 8608266"
+    ],
+    "emails": [
+      "gulmirmadhand@hotiriai.com"
+    ],
+    "website": "",
+    "office_bearers": [
+      {
+        "name": "Gulmir Madhan",
+        "role": "President / Chief Granthi"
+      }
+    ],
+    "status": "Verified Official Diaspora Organization",
+    "verified_date": "2026-11-16",
+    "source": "Indian Mission / Embassy Records"
+  }
+]

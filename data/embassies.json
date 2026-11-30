@@ -1,0 +1,4876 @@
+[
+  {
+    "id": "embassy-001",
+    "country": "UAE",
+    "flag": "🇦🇪",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Abu Dhabi",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Abu Dhabi",
+    "head_of_mission": "H.E. Sunjay Sudhir (Ambassador)",
+    "address": "Plot No. 10, Sector W-59/02, Diplomatic Area, Off the Airport Road, Abu Dhabi",
+    "emergency_helpline": "+971 50 899 5588",
+    "phone_numbers": [
+      "+971 2 449 2700",
+      "+971 2 444 7860"
+    ],
+    "email": "hoc.abudhabi@mea.gov.in",
+    "website": "https://www.indembassyuae.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-002",
+    "country": "UAE",
+    "flag": "🇦🇪",
+    "region": "Gulf & West Asia",
+    "mission_name": "Consulate General of India, Dubai",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Dubai",
+    "head_of_mission": "Mr. Satish Kumar Sivan (Consul General)",
+    "address": "Al Hamriya, Diplomatic Enclave, Bur Dubai, P.O. Box 737, Dubai",
+    "emergency_helpline": "+971 50 734 7676",
+    "phone_numbers": [
+      "+971 4 397 1222",
+      "+971 4 397 1333"
+    ],
+    "email": "cons.dubai@mea.gov.in",
+    "website": "https://www.cgidubai.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-003",
+    "country": "Saudi Arabia",
+    "flag": "🇸🇦",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Riyadh",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Riyadh",
+    "head_of_mission": "H.E. Dr. Suhel Ajaz Khan (Ambassador)",
+    "address": "B-1 Diplomatic Quarter, P.O. Box 94387, Riyadh 11693",
+    "emergency_helpline": "+966 54 212 6748",
+    "phone_numbers": [
+      "+966 11 488 4101",
+      "+966 11 488 4102"
+    ],
+    "email": "hoc.riyadh@mea.gov.in",
+    "website": "https://www.eoiriyadh.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-004",
+    "country": "Saudi Arabia",
+    "flag": "🇸🇦",
+    "region": "Gulf & West Asia",
+    "mission_name": "Consulate General of India, Jeddah",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Jeddah",
+    "head_of_mission": "Mr. Fahad Ahmed Khan Suri (Consul General)",
+    "address": "Building of Mr. Mansoor Abdul Rahman, Al-Tahliya Street, Jeddah",
+    "emergency_helpline": "+966 55 612 2301",
+    "phone_numbers": [
+      "+966 12 660 3779",
+      "+966 12 661 4276"
+    ],
+    "email": "cons.jeddah@mea.gov.in",
+    "website": "https://www.cgijeddah.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-005",
+    "country": "Qatar",
+    "flag": "🇶🇦",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Doha",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Doha",
+    "head_of_mission": "H.E. Vipul (Ambassador)",
+    "address": "Villa No. 86 & 90, Street No. 941, Al Eithar Street, Zone 63, Onaiza, Doha",
+    "emergency_helpline": "+974 5556 5439",
+    "phone_numbers": [
+      "+974 4425 5777",
+      "+974 4425 5700"
+    ],
+    "email": "cons.doha@mea.gov.in",
+    "website": "https://www.indianembassyqatar.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-006",
+    "country": "Kuwait",
+    "flag": "🇰🇼",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Kuwait City",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Kuwait City",
+    "head_of_mission": "H.E. Dr. Adarsh Swaika (Ambassador)",
+    "address": "Diplomatic Enclave, Arabian Gulf Street, P.O. Box 1450, Safat 13015",
+    "emergency_helpline": "+965 6550 5246",
+    "phone_numbers": [
+      "+965 2253 0600",
+      "+965 2253 0612"
+    ],
+    "email": "cons.kuwait@mea.gov.in",
+    "website": "https://www.indembkwt.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-007",
+    "country": "Oman",
+    "flag": "🇴🇲",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Muscat",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Muscat",
+    "head_of_mission": "H.E. Amit Narang (Ambassador)",
+    "address": "Diplomatic Area, Al Khuwair, P.O. Box 1727, PC 112, Muscat",
+    "emergency_helpline": "+968 9828 2270",
+    "phone_numbers": [
+      "+968 2468 4500",
+      "+968 2468 4514"
+    ],
+    "email": "cons.muscat@mea.gov.in",
+    "website": "https://www.indemb-oman.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-008",
+    "country": "Bahrain",
+    "flag": "🇧🇭",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Manama",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Manama",
+    "head_of_mission": "H.E. Vinod K. Jacob (Ambassador)",
+    "address": "Building 1090, Road 2835, Block 328, Bu Ghazal, Manama",
+    "emergency_helpline": "+973 3941 8071",
+    "phone_numbers": [
+      "+973 1771 2683",
+      "+973 1771 2785"
+    ],
+    "email": "cons.bahrain@mea.gov.in",
+    "website": "https://www.eoi.gov.in/bahrain",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-009",
+    "country": "Israel",
+    "flag": "🇮🇱",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Tel Aviv",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Tel Aviv",
+    "head_of_mission": "H.E. Sanjeev Singla (Ambassador)",
+    "address": "140 Hayarkon Street, P.O. Box 3368, Tel Aviv 6103301",
+    "emergency_helpline": "+972 54 627 0826",
+    "phone_numbers": [
+      "+972 3 529 1999",
+      "+972 3 529 1990"
+    ],
+    "email": "cons.telaviv@mea.gov.in",
+    "website": "https://www.indembassyisrael.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-010",
+    "country": "Iran",
+    "flag": "🇮🇷",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Tehran",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Tehran",
+    "head_of_mission": "H.E. Rudra Gaurav Shresth (Ambassador)",
+    "address": "No. 22, Mir-Emad Street, Corner of 9th Alley, Motahari Avenue, Tehran",
+    "emergency_helpline": "+98 912 810 9115",
+    "phone_numbers": [
+      "+98 21 8875 5103",
+      "+98 21 8875 5104"
+    ],
+    "email": "cons.tehran@mea.gov.in",
+    "website": "https://www.indianembassytehran.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-011",
+    "country": "Iran",
+    "flag": "🇮🇷",
+    "region": "Gulf & West Asia",
+    "mission_name": "Consulate General of India, Zahedan",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Zahedan",
+    "head_of_mission": "Mr. Surendra Kumar (Consul General)",
+    "address": "Khyaban-e-Ayatollah Taleghani, Near Daneshjoo Boulevard, Zahedan",
+    "emergency_helpline": "+98 915 141 3345",
+    "phone_numbers": [
+      "+98 54 3322 2337"
+    ],
+    "email": "cg.zahedan@mea.gov.in",
+    "website": "https://www.cgizahedan.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-012",
+    "country": "Iran",
+    "flag": "🇮🇷",
+    "region": "Gulf & West Asia",
+    "mission_name": "Consulate General of India, Bandar Abbas",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Bandar Abbas",
+    "head_of_mission": "Mr. Manoj Kumar (Consul General)",
+    "address": "Golshahr Jonoubi, Khayaban-e-Hekmat, Bandar Abbas",
+    "emergency_helpline": "+98 917 761 9845",
+    "phone_numbers": [
+      "+98 76 3366 5521"
+    ],
+    "email": "cg.bandar@mea.gov.in",
+    "website": "https://www.cgibandarabbas.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-013",
+    "country": "Iraq",
+    "flag": "🇮🇶",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Baghdad",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Baghdad",
+    "head_of_mission": "H.E. Soumendra Nath Dey (Ambassador)",
+    "address": "House No. 18, Street No. 16, Sector 214, Al-Karrada, Baghdad",
+    "emergency_helpline": "+964 771 651 1181",
+    "phone_numbers": [
+      "+964 1 772 1238",
+      "+964 1 772 1239"
+    ],
+    "email": "cons.baghdad@mea.gov.in",
+    "website": "https://www.eoibaghdad.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-014",
+    "country": "Iraq",
+    "flag": "🇮🇶",
+    "region": "Gulf & West Asia",
+    "mission_name": "Consulate General of India, Erbil",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Erbil",
+    "head_of_mission": "Mr. Madan Gopal (Consul General)",
+    "address": "Villa No. 12, Gulan Street, Erbil, Kurdistan Region",
+    "emergency_helpline": "+964 750 892 2341",
+    "phone_numbers": [
+      "+964 66 229 6550"
+    ],
+    "email": "cg.erbil@mea.gov.in",
+    "website": "https://www.cgierbil.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-015",
+    "country": "Jordan",
+    "flag": "🇯🇴",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Amman",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Amman",
+    "head_of_mission": "H.E. Anwar Haleem (Ambassador)",
+    "address": "No. 24, Makka Al-Mukarramah Street, Al-Rabiah, Amman",
+    "emergency_helpline": "+962 79 569 1334",
+    "phone_numbers": [
+      "+962 6 552 2111",
+      "+962 6 552 2112"
+    ],
+    "email": "cons.amman@mea.gov.in",
+    "website": "https://www.indembassyamman.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-016",
+    "country": "Lebanon",
+    "flag": "🇱🇧",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Beirut",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Beirut",
+    "head_of_mission": "H.E. Mohammad Noor Rahman Sheikh (Ambassador)",
+    "address": "Al-Karamah Street, Ras Beirut, Facing Lebanese American University, Beirut",
+    "emergency_helpline": "+961 76 860 128",
+    "phone_numbers": [
+      "+961 1 735 926",
+      "+961 1 735 927"
+    ],
+    "email": "cons.beirut@mea.gov.in",
+    "website": "https://www.indianembassybeirut.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-017",
+    "country": "Syria",
+    "flag": "🇸🇾",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Damascus",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Damascus",
+    "head_of_mission": "H.E. Dr. Irshad Ahmad (Ambassador)",
+    "address": "Jahed Building, 3453 Al-Ata'a Street, West Mezzeh, Damascus",
+    "emergency_helpline": "+963 993 311 075",
+    "phone_numbers": [
+      "+963 11 613 2602",
+      "+963 11 613 2603"
+    ],
+    "email": "cons.damascus@mea.gov.in",
+    "website": "https://www.eoidamascus.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-018",
+    "country": "Yemen",
+    "flag": "🇾🇪",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Sana'a / Djibouti",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Sana'a / Djibouti",
+    "head_of_mission": "Mr. Sushil Kumar (Chargé d'Affaires)",
+    "address": "Diplomatic Area, Sana'a (Temporarily Camp Office in Djibouti)",
+    "emergency_helpline": "+253 77 234 112",
+    "phone_numbers": [
+      "+253 21 356 001"
+    ],
+    "email": "hoc.sanaa@mea.gov.in",
+    "website": "https://www.eoisanaa.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-019",
+    "country": "Palestine",
+    "flag": "🇵🇸",
+    "region": "Gulf & West Asia",
+    "mission_name": "Diplomatic Mission of India, Ramallah",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Ramallah",
+    "head_of_mission": "Mr. C.P. Sharma (Representative)",
+    "address": "Al-Kawthar Street, Al-Bireh, Near Cultural Palace, Ramallah",
+    "emergency_helpline": "+972 59 292 2314",
+    "phone_numbers": [
+      "+972 2 242 5900"
+    ],
+    "email": "rep.ramallah@mea.gov.in",
+    "website": "https://www.roiramallah.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-020",
+    "country": "Bangladesh",
+    "flag": "🇧🇩",
+    "region": "South Asia",
+    "mission_name": "High Commission of India, Dhaka",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Dhaka",
+    "head_of_mission": "H.E. Pranay Kumar Verma (High Commissioner)",
+    "address": "Plot No. 1-3, Park Road, Baridhara, Dhaka 1212",
+    "emergency_helpline": "+880 1713 064 000",
+    "phone_numbers": [
+      "+880 2 5506 7301",
+      "+880 2 5506 7308"
+    ],
+    "email": "cons.dhaka@mea.gov.in",
+    "website": "https://www.hcidhaka.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-021",
+    "country": "Bangladesh",
+    "flag": "🇧🇩",
+    "region": "South Asia",
+    "mission_name": "Assistant High Commission of India, Chattogram",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Chattogram",
+    "head_of_mission": "Mr. Rajiv Ranjan (Assistant High Commissioner)",
+    "address": "House No. 2111, Zakir Hossain Road, Nasirabad, Chattogram",
+    "emergency_helpline": "+880 1713 064 011",
+    "phone_numbers": [
+      "+880 31 654 141"
+    ],
+    "email": "ahc.chittagong@mea.gov.in",
+    "website": "https://www.ahcichittagong.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-022",
+    "country": "Bangladesh",
+    "flag": "🇧🇩",
+    "region": "South Asia",
+    "mission_name": "Assistant High Commission of India, Rajshahi",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Rajshahi",
+    "head_of_mission": "Mr. Manoj Kumar (Consul General)",
+    "address": "Holding No. 284, Bypass Road, Ghoramara, Rajshahi",
+    "emergency_helpline": "+880 1713 064 022",
+    "phone_numbers": [
+      "+880 721 772 133"
+    ],
+    "email": "ahc.rajshahi@mea.gov.in",
+    "website": "https://www.ahcirajshahi.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-023",
+    "country": "Bangladesh",
+    "flag": "🇧🇩",
+    "region": "South Asia",
+    "mission_name": "Assistant High Commission of India, Sylhet",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Sylhet",
+    "head_of_mission": "Mr. Chander Shekhar (Assistant High Commissioner)",
+    "address": "House No. 40, Road No. 2, Block-E, Shahjalal Uposhahar, Sylhet",
+    "emergency_helpline": "+880 1713 064 033",
+    "phone_numbers": [
+      "+880 821 727 751"
+    ],
+    "email": "ahc.sylhet@mea.gov.in",
+    "website": "https://www.ahcisylhet.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-024",
+    "country": "Bangladesh",
+    "flag": "🇧🇩",
+    "region": "South Asia",
+    "mission_name": "Assistant High Commission of India, Khulna",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Khulna",
+    "head_of_mission": "Mr. Inder Jit Sagar (Assistant High Commissioner)",
+    "address": "Holding No. 65, Shamshur Rahman Road, Khulna",
+    "emergency_helpline": "+880 1713 064 044",
+    "phone_numbers": [
+      "+880 41 720 021"
+    ],
+    "email": "ahc.khulna@mea.gov.in",
+    "website": "https://www.ahcikhulna.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-025",
+    "country": "Nepal",
+    "flag": "🇳🇵",
+    "region": "South Asia",
+    "mission_name": "Embassy of India, Kathmandu",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Kathmandu",
+    "head_of_mission": "H.E. Naveen Srivastava (Ambassador)",
+    "address": "336 Kapurdhara Marg, Lainchaur, P.O. Box 292, Kathmandu",
+    "emergency_helpline": "+977 980 120 0300",
+    "phone_numbers": [
+      "+977 1 441 0900",
+      "+977 1 441 4990"
+    ],
+    "email": "cons.kathmandu@mea.gov.in",
+    "website": "https://www.indembkathmandu.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-026",
+    "country": "Nepal",
+    "flag": "🇳🇵",
+    "region": "South Asia",
+    "mission_name": "Consulate General of India, Birgunj",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Birgunj",
+    "head_of_mission": "Mr. Nitesh Kumar (Consul General)",
+    "address": "Shreepur, Birgunj, Parsa District, Nepal",
+    "emergency_helpline": "+977 985 502 2110",
+    "phone_numbers": [
+      "+977 51 532 244"
+    ],
+    "email": "cg.birgunj@mea.gov.in",
+    "website": "https://www.cgibirgunj.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-027",
+    "country": "Sri Lanka",
+    "flag": "🇱🇰",
+    "region": "South Asia",
+    "mission_name": "High Commission of India, Colombo",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Colombo",
+    "head_of_mission": "H.E. Santosh Jha (High Commissioner)",
+    "address": "36-38, Galle Road, P.O. Box 882, Colombo 03",
+    "emergency_helpline": "+94 77 722 4477",
+    "phone_numbers": [
+      "+94 11 242 1605",
+      "+94 11 242 2788"
+    ],
+    "email": "cons.colombo@mea.gov.in",
+    "website": "https://www.hcicolombo.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-028",
+    "country": "Sri Lanka",
+    "flag": "🇱🇰",
+    "region": "South Asia",
+    "mission_name": "Consulate General of India, Jaffna",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Jaffna",
+    "head_of_mission": "Mr. Sai Murali (Consul General)",
+    "address": "No. 14, Maruthady Lane, Nallur, Jaffna",
+    "emergency_helpline": "+94 77 344 2311",
+    "phone_numbers": [
+      "+94 21 222 0505"
+    ],
+    "email": "cg.jaffna@mea.gov.in",
+    "website": "https://www.cgijaffna.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-029",
+    "country": "Sri Lanka",
+    "flag": "🇱🇰",
+    "region": "South Asia",
+    "mission_name": "Assistant High Commission of India, Kandy",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Kandy",
+    "head_of_mission": "Dr. S. Athira (Assistant High Commissioner)",
+    "address": "No. 31, Rajapihilla Mawatha, Kandy",
+    "emergency_helpline": "+94 77 733 1122",
+    "phone_numbers": [
+      "+94 81 222 4563"
+    ],
+    "email": "ahc.kandy@mea.gov.in",
+    "website": "https://www.ahcikandy.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-030",
+    "country": "Sri Lanka",
+    "flag": "🇱🇰",
+    "region": "South Asia",
+    "mission_name": "Consulate General of India, Hambantota",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Hambantota",
+    "head_of_mission": "Mr. Deepak Kamboj (Consul General)",
+    "address": "No. 107, New Road, Hambantota",
+    "emergency_helpline": "+94 77 411 9988",
+    "phone_numbers": [
+      "+94 47 222 2500"
+    ],
+    "email": "cg.hambantota@mea.gov.in",
+    "website": "https://www.cgihambantota.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-031",
+    "country": "Bhutan",
+    "flag": "🇧🇹",
+    "region": "South Asia",
+    "mission_name": "Embassy of India, Thimphu",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Thimphu",
+    "head_of_mission": "H.E. Sudhakar Dalela (Ambassador)",
+    "address": "Jungshina, P.O. Box 134, Thimphu",
+    "emergency_helpline": "+975 1711 4455",
+    "phone_numbers": [
+      "+975 2 322 162",
+      "+975 2 322 163"
+    ],
+    "email": "cons.thimphu@mea.gov.in",
+    "website": "https://www.indembthimphu.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-032",
+    "country": "Bhutan",
+    "flag": "🇧🇹",
+    "region": "South Asia",
+    "mission_name": "Diplomatic Mission of India, Phuentsholing",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Phuentsholing",
+    "head_of_mission": "Mr. Rajesh Kumar (Liaison Officer)",
+    "address": "Liaison Office of India, Main Road, Phuentsholing",
+    "emergency_helpline": "+975 1760 2233",
+    "phone_numbers": [
+      "+975 5 252 233"
+    ],
+    "email": "lo.pht@mea.gov.in",
+    "website": "https://www.indembthimphu.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-033",
+    "country": "Maldives",
+    "flag": "🇲🇻",
+    "region": "South Asia",
+    "mission_name": "High Commission of India, Male",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Male",
+    "head_of_mission": "H.E. Munu Mahawar (High Commissioner)",
+    "address": "H. Athireege Aage, Ameer Ahmed Magu, Henveiru, Male 20077",
+    "emergency_helpline": "+960 792 3737",
+    "phone_numbers": [
+      "+960 332 3015",
+      "+960 332 3016"
+    ],
+    "email": "cons.male@mea.gov.in",
+    "website": "https://www.hcimale.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-034",
+    "country": "Pakistan",
+    "flag": "🇵🇰",
+    "region": "South Asia",
+    "mission_name": "High Commission of India, Islamabad",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Islamabad",
+    "head_of_mission": "Ms. Geetika Srivastava (Chargé d'Affaires)",
+    "address": "G-5, Diplomatic Enclave, Islamabad",
+    "emergency_helpline": "+92 300 850 3444",
+    "phone_numbers": [
+      "+92 51 282 2557",
+      "+92 51 283 3288"
+    ],
+    "email": "hoc.islamabad@mea.gov.in",
+    "website": "https://www.india.org.pk",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-035",
+    "country": "Afghanistan",
+    "flag": "🇦🇫",
+    "region": "South Asia",
+    "mission_name": "Diplomatic Mission of India, Kabul",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Kabul",
+    "head_of_mission": "Technical Delegation of India",
+    "address": "Malalai Watt, Shahre-Naw, Kabul",
+    "emergency_helpline": "+93 70 011 2233",
+    "phone_numbers": [
+      "+93 20 220 0183"
+    ],
+    "email": "amb.kabul@mea.gov.in",
+    "website": "https://www.eoi.gov.in/kabul",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-036",
+    "country": "Singapore",
+    "flag": "🇸🇬",
+    "region": "Southeast Asia",
+    "mission_name": "High Commission of India, Singapore",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Singapore",
+    "head_of_mission": "H.E. Dr. Shilpak Ambule (High Commissioner)",
+    "address": "31 Grange Road, India House, Singapore 239702",
+    "emergency_helpline": "+65 9645 4995",
+    "phone_numbers": [
+      "+65 6737 6777",
+      "+65 6737 6809"
+    ],
+    "email": "cons.singapore@mea.gov.in",
+    "website": "https://www.hcisingapore.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-037",
+    "country": "Malaysia",
+    "flag": "🇲🇾",
+    "region": "Southeast Asia",
+    "mission_name": "High Commission of India, Kuala Lumpur",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Kuala Lumpur",
+    "head_of_mission": "H.E. B.N. Reddy (High Commissioner)",
+    "address": "Level 28, Menara 1 Mon't Kiara, No. 1, Jalan Kiara, Kuala Lumpur 50480",
+    "emergency_helpline": "+60 12 303 3112",
+    "phone_numbers": [
+      "+60 3 6205 2350",
+      "+60 3 6205 2354"
+    ],
+    "email": "cons.kl@mea.gov.in",
+    "website": "https://www.hcikl.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-038",
+    "country": "Thailand",
+    "flag": "🇹🇭",
+    "region": "Southeast Asia",
+    "mission_name": "Embassy of India, Bangkok",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Bangkok",
+    "head_of_mission": "H.E. Nagesh Singh (Ambassador)",
+    "address": "46 Soi Prasarnmitr, Sukhumvit Soi 23, Bangkok 10110",
+    "emergency_helpline": "+66 61 881 9240",
+    "phone_numbers": [
+      "+66 2 258 0300",
+      "+66 2 258 0305"
+    ],
+    "email": "cons.bangkok@mea.gov.in",
+    "website": "https://www.embassyofindiabangkok.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-039",
+    "country": "Thailand",
+    "flag": "🇹🇭",
+    "region": "Southeast Asia",
+    "mission_name": "Consulate General of India, Chiang Mai",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Chiang Mai",
+    "head_of_mission": "Mr. Krishna Chaitanya (Consul General)",
+    "address": "33/1, Thung Hotel Road, Wat Kate, Muang, Chiang Mai 50000",
+    "emergency_helpline": "+66 81 882 4433",
+    "phone_numbers": [
+      "+66 53 243 066"
+    ],
+    "email": "cg.chiangmai@mea.gov.in",
+    "website": "https://www.cgichiangmai.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-040",
+    "country": "Indonesia",
+    "flag": "🇮🇩",
+    "region": "Southeast Asia",
+    "mission_name": "Embassy of India, Jakarta",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Jakarta",
+    "head_of_mission": "H.E. Sandeep Chakravorty (Ambassador)",
+    "address": "Gama Tower, 28th Floor, Jl. H.R. Rasuna Said Kav. C-22, Jakarta 12940",
+    "emergency_helpline": "+62 811 887 634",
+    "phone_numbers": [
+      "+62 21 520 4150",
+      "+62 21 520 4152"
+    ],
+    "email": "cons.jakarta@mea.gov.in",
+    "website": "https://www.indianembassyjakarta.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-041",
+    "country": "Indonesia",
+    "flag": "🇮🇩",
+    "region": "Southeast Asia",
+    "mission_name": "Consulate General of India, Bali",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Bali",
+    "head_of_mission": "Dr. Shashank Vikram (Consul General)",
+    "address": "Jl. Raya Puputan No. 163, Renon, Denpasar, Bali 80235",
+    "emergency_helpline": "+62 811 386 788",
+    "phone_numbers": [
+      "+62 361 259 500"
+    ],
+    "email": "cg.bali@mea.gov.in",
+    "website": "https://www.cgibali.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-042",
+    "country": "Indonesia",
+    "flag": "🇮🇩",
+    "region": "Southeast Asia",
+    "mission_name": "Consulate General of India, Medan",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Medan",
+    "head_of_mission": "Mr. Ravi Shankar (Consul General)",
+    "address": "Jl. Uskup Agung A. Sugiopranoto No. 19, Medan 20152",
+    "emergency_helpline": "+62 811 633 4455",
+    "phone_numbers": [
+      "+62 61 453 1308"
+    ],
+    "email": "cg.medan@mea.gov.in",
+    "website": "https://www.cgimedan.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-043",
+    "country": "Philippines",
+    "flag": "🇵🇭",
+    "region": "Southeast Asia",
+    "mission_name": "Embassy of India, Manila",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Manila",
+    "head_of_mission": "H.E. Harsh Kumar Jain (Ambassador)",
+    "address": "2190 Paraiso Street, Dasmariñas Village, Makati City, Metro Manila",
+    "emergency_helpline": "+63 947 783 6567",
+    "phone_numbers": [
+      "+63 2 8843 0101",
+      "+63 2 8843 0102"
+    ],
+    "email": "cons.manila@mea.gov.in",
+    "website": "https://www.eoimanila.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-044",
+    "country": "Vietnam",
+    "flag": "🇻🇳",
+    "region": "Southeast Asia",
+    "mission_name": "Embassy of India, Hanoi",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Hanoi",
+    "head_of_mission": "H.E. Sandeep Arya (Ambassador)",
+    "address": "58-60 Tran Phu Street, Ba Dinh District, Hanoi",
+    "emergency_helpline": "+84 904 449 981",
+    "phone_numbers": [
+      "+84 24 3824 4989",
+      "+84 24 3824 4990"
+    ],
+    "email": "cons.hanoi@mea.gov.in",
+    "website": "https://www.indembassyhanoi.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-045",
+    "country": "Vietnam",
+    "flag": "🇻🇳",
+    "region": "Southeast Asia",
+    "mission_name": "Consulate General of India, Ho Chi Minh City",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Ho Chi Minh City",
+    "head_of_mission": "Dr. Madan Mohan Sethi (Consul General)",
+    "address": "55 Nguyen Dinh Chieu Street, Ward 6, District 3, Ho Chi Minh City",
+    "emergency_helpline": "+84 911 022 344",
+    "phone_numbers": [
+      "+84 28 3823 7050"
+    ],
+    "email": "cg.hcmc@mea.gov.in",
+    "website": "https://www.cgihcmc.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-046",
+    "country": "Myanmar",
+    "flag": "🇲🇲",
+    "region": "Southeast Asia",
+    "mission_name": "Embassy of India, Yangon",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Yangon",
+    "head_of_mission": "H.E. Abhay Thakur (Ambassador)",
+    "address": "No. 545-547, Merchant Street, Kyauktada Township, Yangon",
+    "emergency_helpline": "+95 9 541 9012",
+    "phone_numbers": [
+      "+95 1 391 219",
+      "+95 1 388 412"
+    ],
+    "email": "cons.yangon@mea.gov.in",
+    "website": "https://www.embassyofindiayangon.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-047",
+    "country": "Myanmar",
+    "flag": "🇲🇲",
+    "region": "Southeast Asia",
+    "mission_name": "Consulate General of India, Mandalay",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Mandalay",
+    "head_of_mission": "Mr. Neeraj Kumar (Consul General)",
+    "address": "No. T-9, 65th Street, Corner of 32nd & 33rd Streets, Mandalay",
+    "emergency_helpline": "+95 9 402 553 311",
+    "phone_numbers": [
+      "+95 2 284 381"
+    ],
+    "email": "cg.mandalay@mea.gov.in",
+    "website": "https://www.cgimandalay.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-048",
+    "country": "Myanmar",
+    "flag": "🇲🇲",
+    "region": "Southeast Asia",
+    "mission_name": "Diplomatic Mission of India, Sittwe",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Sittwe",
+    "head_of_mission": "Mr. Vikas Verma (Consul)",
+    "address": "Main Road, Sittwe, Rakhine State",
+    "emergency_helpline": "+95 9 421 112 233",
+    "phone_numbers": [
+      "+95 43 202 245"
+    ],
+    "email": "cons.sittwe@mea.gov.in",
+    "website": "https://www.embassyofindiayangon.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-049",
+    "country": "Cambodia",
+    "flag": "🇰🇭",
+    "region": "Southeast Asia",
+    "mission_name": "Embassy of India, Phnom Penh",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Phnom Penh",
+    "head_of_mission": "H.E. Dr. Devyani Uttam Khobragade (Ambassador)",
+    "address": "No. 50, Street 214, Sangkat Boeung Raing, Khan Daun Penh, Phnom Penh",
+    "emergency_helpline": "+855 92 888 340",
+    "phone_numbers": [
+      "+855 23 210 912",
+      "+855 23 210 913"
+    ],
+    "email": "cons.phnompenh@mea.gov.in",
+    "website": "https://www.embassyofindiaphnompenh.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-050",
+    "country": "Laos",
+    "flag": "🇱🇦",
+    "region": "Southeast Asia",
+    "mission_name": "Embassy of India, Vientiane",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Vientiane",
+    "head_of_mission": "H.E. Prashant Agrawal (Ambassador)",
+    "address": "Ban Watnak, Thadeua Road, KM 3, Sisattanak District, Vientiane",
+    "emergency_helpline": "+856 20 5551 2854",
+    "phone_numbers": [
+      "+856 21 352 238",
+      "+856 21 352 239"
+    ],
+    "email": "cons.vientiane@mea.gov.in",
+    "website": "https://www.indianembassylaos.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-051",
+    "country": "Brunei",
+    "flag": "🇧🇳",
+    "region": "Southeast Asia",
+    "mission_name": "High Commission of India, Bandar Seri Begawan",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Bandar Seri Begawan",
+    "head_of_mission": "H.E. Alok Amitabh Dimri (High Commissioner)",
+    "address": "Baitussyifaa, Simpang 40-22, Jalan Hajah Baber, Bandar Seri Begawan",
+    "emergency_helpline": "+673 898 3405",
+    "phone_numbers": [
+      "+673 233 0620",
+      "+673 233 0630"
+    ],
+    "email": "hoc.brunei@mea.gov.in",
+    "website": "https://www.hcindiabrunei.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-052",
+    "country": "Japan",
+    "flag": "🇯🇵",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Tokyo",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Tokyo",
+    "head_of_mission": "H.E. Sibi George (Ambassador)",
+    "address": "2-2-11 Kudan-Minami, Chiyoda-ku, Tokyo 102-0074",
+    "emergency_helpline": "+81 80 3414 4497",
+    "phone_numbers": [
+      "+81 3 3262 2391",
+      "+81 3 3262 2397"
+    ],
+    "email": "cons.tokyo@mea.gov.in",
+    "website": "https://www.indembassy-tokyo.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-053",
+    "country": "Japan",
+    "flag": "🇯🇵",
+    "region": "East & Central Asia",
+    "mission_name": "Consulate General of India, Osaka-Kobe",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Osaka-Kobe",
+    "head_of_mission": "Mr. Nipun Thakral (Consul General)",
+    "address": "Semba TS Building 10F, 1-9-26 Kyutaromachi, Chuo-ku, Osaka 541-0056",
+    "emergency_helpline": "+81 90 6244 5511",
+    "phone_numbers": [
+      "+81 6 6261 7299"
+    ],
+    "email": "cg.osaka@mea.gov.in",
+    "website": "https://www.cgiosaka.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-054",
+    "country": "South Korea",
+    "flag": "🇰🇷",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Seoul",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Seoul",
+    "head_of_mission": "H.E. Amit Kumar (Ambassador)",
+    "address": "101 Dokseodang-ro, Yongsan-gu, Seoul 04419",
+    "emergency_helpline": "+82 10 9381 9281",
+    "phone_numbers": [
+      "+82 2 798 4257",
+      "+82 2 798 4268"
+    ],
+    "email": "cons.seoul@mea.gov.in",
+    "website": "https://www.indembassyseoul.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-055",
+    "country": "China",
+    "flag": "🇨🇳",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Beijing",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Beijing",
+    "head_of_mission": "H.E. Pradeep Kumar Rawat (Ambassador)",
+    "address": "No. 5, Liangmaqiao North Street, Chaoyang District, Beijing 100600",
+    "emergency_helpline": "+86 186 1208 3629",
+    "phone_numbers": [
+      "+86 10 8531 2500",
+      "+86 10 8531 2510"
+    ],
+    "email": "cons.beijing@mea.gov.in",
+    "website": "https://www.eoibeijing.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-056",
+    "country": "China",
+    "flag": "🇨🇳",
+    "region": "East & Central Asia",
+    "mission_name": "Consulate General of India, Shanghai",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Shanghai",
+    "head_of_mission": "Dr. N. Nandakumar (Consul General)",
+    "address": "Room 1008, 10th Floor, Shanghai International Trade Center, 2201 Yan An Xi Road, Shanghai",
+    "emergency_helpline": "+86 186 2110 5544",
+    "phone_numbers": [
+      "+86 21 6275 8885"
+    ],
+    "email": "cg.shanghai@mea.gov.in",
+    "website": "https://www.cgishanghai.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-057",
+    "country": "China",
+    "flag": "🇨🇳",
+    "region": "East & Central Asia",
+    "mission_name": "Consulate General of India, Guangzhou",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Guangzhou",
+    "head_of_mission": "Mr. Shambhu Hakki (Consul General)",
+    "address": "Unit 01-04, 14th Floor, HNA Tower, 8 Linhe Zhong Road, Tianhe District, Guangzhou",
+    "emergency_helpline": "+86 186 6480 3322",
+    "phone_numbers": [
+      "+86 20 8550 1501"
+    ],
+    "email": "cg.guangzhou@mea.gov.in",
+    "website": "https://www.cgiguangzhou.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-058",
+    "country": "Hong Kong",
+    "flag": "🇭🇰",
+    "region": "East & Central Asia",
+    "mission_name": "Consulate General of India, Hong Kong",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Hong Kong",
+    "head_of_mission": "Ms. Satwant Khanalia (Consul General)",
+    "address": "16-D, United Centre, 95 Queensway, Admiralty, Hong Kong",
+    "emergency_helpline": "+852 9072 1475",
+    "phone_numbers": [
+      "+852 3970 9900",
+      "+852 3970 9922"
+    ],
+    "email": "cons.hk@mea.gov.in",
+    "website": "https://www.cgihk.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-059",
+    "country": "Mongolia",
+    "flag": "🇲🇳",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Ulaanbaatar",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Ulaanbaatar",
+    "head_of_mission": "H.E. Atul Malhari Gotsurve (Ambassador)",
+    "address": "Zaluuchuud Avenue-10, Sukhbaatar District, P.O. Box 691, Ulaanbaatar 210644",
+    "emergency_helpline": "+976 9911 3455",
+    "phone_numbers": [
+      "+976 11 329 522",
+      "+976 11 329 524"
+    ],
+    "email": "cons.ulaan@mea.gov.in",
+    "website": "https://www.eoiulaanbaatar.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-060",
+    "country": "Taiwan",
+    "flag": "🇹🇼",
+    "region": "East & Central Asia",
+    "mission_name": "Diplomatic Mission of India, Taipei",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Taipei",
+    "head_of_mission": "Mr. Manharsinh Yadav (Director General)",
+    "address": "Suite 2010, 20F, No. 333, Keelung Road, Sec. 1, Taipei 110",
+    "emergency_helpline": "+886 905 247 906",
+    "phone_numbers": [
+      "+886 2 2729 5154"
+    ],
+    "email": "cons.taipei@mea.gov.in",
+    "website": "https://www.india.org.tw",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-061",
+    "country": "Kazakhstan",
+    "flag": "🇰🇿",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Astana",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Astana",
+    "head_of_mission": "H.E. Dr. T.V. Nagendra Prasad (Ambassador)",
+    "address": "Kaskad Business Centre, 5th Floor, 6/1 Kabanbay Batyr Avenue, Astana 010000",
+    "emergency_helpline": "+7 701 220 7601",
+    "phone_numbers": [
+      "+7 7172 925 700",
+      "+7 7172 925 701"
+    ],
+    "email": "cons.astana@mea.gov.in",
+    "website": "https://www.indembastana.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-062",
+    "country": "Kazakhstan",
+    "flag": "🇰🇿",
+    "region": "East & Central Asia",
+    "mission_name": "Diplomatic Mission of India, Almaty",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Almaty",
+    "head_of_mission": "Mr. Rakesh Sharma (Consul)",
+    "address": "Makataev Street 127/1, Almaty",
+    "emergency_helpline": "+7 701 555 4321",
+    "phone_numbers": [
+      "+7 727 278 4400"
+    ],
+    "email": "cons.almaty@mea.gov.in",
+    "website": "https://www.indembastana.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-063",
+    "country": "Uzbekistan",
+    "flag": "🇺🇿",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Tashkent",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Tashkent",
+    "head_of_mission": "H.E. Smita Pant (Ambassador)",
+    "address": "16 Kara-Bulak (Vakhsh) Street, Mirzo Ulugbek District, Tashkent 100052",
+    "emergency_helpline": "+998 90 998 0044",
+    "phone_numbers": [
+      "+998 78 140 0397",
+      "+998 78 140 0398"
+    ],
+    "email": "cons.tashkent@mea.gov.in",
+    "website": "https://www.eoitashkent.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-064",
+    "country": "Kyrgyzstan",
+    "flag": "🇰🇬",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Bishkek",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Bishkek",
+    "head_of_mission": "H.E. Arun Kumar Chatterjee (Ambassador)",
+    "address": "100-A, Mahatma Gandhi Street, Bishkek 720010",
+    "emergency_helpline": "+996 555 777 901",
+    "phone_numbers": [
+      "+996 312 979 731",
+      "+996 312 979 732"
+    ],
+    "email": "cons.bishkek@mea.gov.in",
+    "website": "https://www.indembbishkek.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-065",
+    "country": "Tajikistan",
+    "flag": "🇹🇯",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Dushanbe",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Dushanbe",
+    "head_of_mission": "H.E. Rajesh Uike (Ambassador)",
+    "address": "45 Bukhoro Street, Dushanbe 734025",
+    "emergency_helpline": "+992 90 000 1122",
+    "phone_numbers": [
+      "+992 37 221 7172",
+      "+992 37 221 7174"
+    ],
+    "email": "cons.dushanbe@mea.gov.in",
+    "website": "https://www.eoidushanbe.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-066",
+    "country": "Turkmenistan",
+    "flag": "🇹🇲",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Ashgabat",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Ashgabat",
+    "head_of_mission": "H.E. Madhumita Hazarika Bhagat (Ambassador)",
+    "address": "Emperyal's International Business Centre, Yunus Emre Street, Ashgabat 744017",
+    "emergency_helpline": "+993 65 711 022",
+    "phone_numbers": [
+      "+993 12 456 152",
+      "+993 12 456 153"
+    ],
+    "email": "cons.ashgabat@mea.gov.in",
+    "website": "https://www.eoiashgabat.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-067",
+    "country": "Azerbaijan",
+    "flag": "🇦🇿",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Baku",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Baku",
+    "head_of_mission": "H.E. Sreedharan Madhusudhanan (Ambassador)",
+    "address": "Oktay Karimov Street 322, Narimanov District, Baku AZ1069",
+    "emergency_helpline": "+994 51 207 5544",
+    "phone_numbers": [
+      "+994 12 564 6344",
+      "+994 12 564 6354"
+    ],
+    "email": "cons.baku@mea.gov.in",
+    "website": "https://www.indianembassybaku.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-068",
+    "country": "Armenia",
+    "flag": "🇦🇲",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Yerevan",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Yerevan",
+    "head_of_mission": "H.E. Nilakshi Saha Sinha (Ambassador)",
+    "address": "50/2 India Street, Yerevan 0015",
+    "emergency_helpline": "+374 91 405 500",
+    "phone_numbers": [
+      "+374 10 539 173",
+      "+374 10 539 174"
+    ],
+    "email": "cons.yerevan@mea.gov.in",
+    "website": "https://www.indianembassy.am",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-069",
+    "country": "Georgia",
+    "flag": "🇬🇪",
+    "region": "East & Central Asia",
+    "mission_name": "Embassy of India, Tbilisi",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Tbilisi",
+    "head_of_mission": "Resident Mission of India",
+    "address": "Vake-Saburtalo District, Tbilisi",
+    "emergency_helpline": "+995 599 112 334",
+    "phone_numbers": [
+      "+995 32 222 4500"
+    ],
+    "email": "cons.tbilisi@mea.gov.in",
+    "website": "https://www.eoi.gov.in/tbilisi",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-070",
+    "country": "UK",
+    "flag": "🇬🇧",
+    "region": "Europe",
+    "mission_name": "High Commission of India, London",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "London",
+    "head_of_mission": "H.E. Vikram K. Doraiswami (High Commissioner)",
+    "address": "India House, Aldwych, London WC2B 4NA",
+    "emergency_helpline": "+44 7768 762 332",
+    "phone_numbers": [
+      "+44 20 7836 9147",
+      "+44 20 7632 3162"
+    ],
+    "email": "hoc.london@mea.gov.in",
+    "website": "https://www.hcilondon.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-071",
+    "country": "UK",
+    "flag": "🇬🇧",
+    "region": "Europe",
+    "mission_name": "Consulate General of India, Birmingham",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Birmingham",
+    "head_of_mission": "Dr. Venkatachalam Murugan (Consul General)",
+    "address": "20 Augusta Street, Jewellery Quarter, Birmingham B18 6JA",
+    "emergency_helpline": "+44 7424 560 380",
+    "phone_numbers": [
+      "+44 121 212 2782"
+    ],
+    "email": "cg.birmingham@mea.gov.in",
+    "website": "https://www.cgibirmingham.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-072",
+    "country": "UK",
+    "flag": "🇬🇧",
+    "region": "Europe",
+    "mission_name": "Consulate General of India, Edinburgh",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Edinburgh",
+    "head_of_mission": "Mr. Bijay Selvaraj (Consul General)",
+    "address": "17 Rutland Square, Edinburgh EH1 2BB, Scotland",
+    "emergency_helpline": "+44 7586 168 833",
+    "phone_numbers": [
+      "+44 131 229 2144"
+    ],
+    "email": "cg.edinburgh@mea.gov.in",
+    "website": "https://www.cgiedinburgh.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-073",
+    "country": "Germany",
+    "flag": "🇩🇪",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Berlin",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Berlin",
+    "head_of_mission": "Mr. Parveen Kumar (Chargé d'Affaires)",
+    "address": "Tiergartenstraße 17, 10785 Berlin",
+    "emergency_helpline": "+49 151 7041 4983",
+    "phone_numbers": [
+      "+49 30 257 950",
+      "+49 30 2579 5101"
+    ],
+    "email": "cons.berlin@mea.gov.in",
+    "website": "https://www.indianembassyberlin.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-074",
+    "country": "Germany",
+    "flag": "🇩🇪",
+    "region": "Europe",
+    "mission_name": "Consulate General of India, Frankfurt",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Frankfurt",
+    "head_of_mission": "Mr. B.S. Mubarak (Consul General)",
+    "address": "Friedrich-Ebert-Anlage 26, 60325 Frankfurt am Main",
+    "emergency_helpline": "+49 152 1198 1245",
+    "phone_numbers": [
+      "+49 69 153 0050"
+    ],
+    "email": "cg.frankfurt@mea.gov.in",
+    "website": "https://www.cgifrankfurt.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-075",
+    "country": "Germany",
+    "flag": "🇩🇪",
+    "region": "Europe",
+    "mission_name": "Consulate General of India, Munich",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Munich",
+    "head_of_mission": "Mr. Shatrughna Sinha (Consul General)",
+    "address": "Widenmayerstraße 15, 80538 Munich",
+    "emergency_helpline": "+49 171 789 2211",
+    "phone_numbers": [
+      "+49 89 210 2390"
+    ],
+    "email": "cg.munich@mea.gov.in",
+    "website": "https://www.cgimunich.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-076",
+    "country": "Germany",
+    "flag": "🇩🇪",
+    "region": "Europe",
+    "mission_name": "Consulate General of India, Hamburg",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Hamburg",
+    "head_of_mission": "Ms. Soumya Gupta (Consul General)",
+    "address": "Kohlhöfen 21, 20355 Hamburg",
+    "emergency_helpline": "+49 171 445 6677",
+    "phone_numbers": [
+      "+49 40 338 036"
+    ],
+    "email": "cg.hamburg@mea.gov.in",
+    "website": "https://www.cgihamburg.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-077",
+    "country": "France",
+    "flag": "🇫🇷",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Paris",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Paris",
+    "head_of_mission": "H.E. Jawed Ashraf (Ambassador)",
+    "address": "13-15 Rue Alfred Dehodencq, 75016 Paris",
+    "emergency_helpline": "+33 1 4050 7070",
+    "phone_numbers": [
+      "+33 1 4050 7070",
+      "+33 1 4050 7171"
+    ],
+    "email": "cons.paris@mea.gov.in",
+    "website": "https://www.eoiparis.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-078",
+    "country": "Reunion Island",
+    "flag": "🇷🇪",
+    "region": "Europe",
+    "mission_name": "Consulate General of India, Saint-Denis",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Saint-Denis",
+    "head_of_mission": "Mr. Sanjeev Babu (Consul General)",
+    "address": "111 Rue Léopold Rambaud, 97490 Sainte-Clotilde, Réunion",
+    "emergency_helpline": "+262 692 888 111",
+    "phone_numbers": [
+      "+262 262 417 547"
+    ],
+    "email": "cg.reunion@mea.gov.in",
+    "website": "https://www.cgireunion.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-079",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Rome",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Rome",
+    "head_of_mission": "H.E. Vani Rao (Ambassador)",
+    "address": "Via Venti Settembre 5, 00187 Rome",
+    "emergency_helpline": "+39 342 092 6835",
+    "phone_numbers": [
+      "+39 06 488 4642",
+      "+39 06 488 4643"
+    ],
+    "email": "cons.rome@mea.gov.in",
+    "website": "https://www.indianembassyrome.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-080",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "region": "Europe",
+    "mission_name": "Consulate General of India, Milan",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Milan",
+    "head_of_mission": "Ms. Lavanya Kumar (Consul General)",
+    "address": "Piazza Paolo Ferrari 8, 20121 Milan",
+    "emergency_helpline": "+39 329 088 4422",
+    "phone_numbers": [
+      "+39 02 805 7691"
+    ],
+    "email": "cg.milan@mea.gov.in",
+    "website": "https://www.cgimilan.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-081",
+    "country": "Russia",
+    "flag": "🇷🇺",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Moscow",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Moscow",
+    "head_of_mission": "H.E. Vinay Kumar (Ambassador)",
+    "address": "6-8 Vorontsovo Polye Street, Moscow 105064",
+    "emergency_helpline": "+7 965 277 3414",
+    "phone_numbers": [
+      "+7 495 783 7535",
+      "+7 495 916 2353"
+    ],
+    "email": "cons.moscow@mea.gov.in",
+    "website": "https://www.indianembassy-moscow.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-082",
+    "country": "Russia",
+    "flag": "🇷🇺",
+    "region": "Europe",
+    "mission_name": "Consulate General of India, Saint Petersburg",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Saint Petersburg",
+    "head_of_mission": "Mr. Kumar Gaurav (Consul General)",
+    "address": "Ulitsa Ryleeva 35, Saint Petersburg 191123",
+    "emergency_helpline": "+7 911 922 4411",
+    "phone_numbers": [
+      "+7 812 640 7722"
+    ],
+    "email": "cg.spb@mea.gov.in",
+    "website": "https://www.cgispb.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-083",
+    "country": "Russia",
+    "flag": "🇷🇺",
+    "region": "Europe",
+    "mission_name": "Consulate General of India, Vladivostok",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Vladivostok",
+    "head_of_mission": "Mr. Rishi Pal (Consul General)",
+    "address": "Ulitsa Aleutskaya 14, Vladivostok 690090",
+    "emergency_helpline": "+7 914 703 3322",
+    "phone_numbers": [
+      "+7 423 241 3920"
+    ],
+    "email": "cg.vladivostok@mea.gov.in",
+    "website": "https://www.cgivladivostok.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-084",
+    "country": "Netherlands",
+    "flag": "🇳🇱",
+    "region": "Europe",
+    "mission_name": "Embassy of India, The Hague",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "The Hague",
+    "head_of_mission": "H.E. Reenat Sandhu (Ambassador)",
+    "address": "Buitenrustweg 2, 2517 KD The Hague",
+    "emergency_helpline": "+31 6 4374 3800",
+    "phone_numbers": [
+      "+31 70 346 9771",
+      "+31 70 322 8000"
+    ],
+    "email": "cons.thehague@mea.gov.in",
+    "website": "https://www.indianembassy.nl",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-085",
+    "country": "Belgium",
+    "flag": "🇧🇪",
+    "region": "Europe",
+    "mission_name": "Diplomatic Mission of India, Brussels",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Brussels",
+    "head_of_mission": "H.E. Saurabh Kumar (Ambassador)",
+    "address": "Chaussée de Vleurgat 217, 1050 Brussels",
+    "emergency_helpline": "+32 476 606 050",
+    "phone_numbers": [
+      "+32 2 640 9140",
+      "+32 2 645 1850"
+    ],
+    "email": "cons.brussels@mea.gov.in",
+    "website": "https://www.indianembassybrussels.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-086",
+    "country": "Switzerland",
+    "flag": "🇨🇭",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Bern",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Bern",
+    "head_of_mission": "H.E. Mridul Kumar (Ambassador)",
+    "address": "Kirchenfeldstrasse 28, 3005 Bern",
+    "emergency_helpline": "+41 79 366 1111",
+    "phone_numbers": [
+      "+41 31 350 1130",
+      "+41 31 350 1138"
+    ],
+    "email": "cons.bern@mea.gov.in",
+    "website": "https://www.indembassybern.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-087",
+    "country": "Switzerland",
+    "flag": "🇨🇭",
+    "region": "Europe",
+    "mission_name": "Consulate General of India, Geneva",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Geneva",
+    "head_of_mission": "Mr. Pawan Kumar Badhe (Consul General)",
+    "address": "Rue du Valais 9, 1202 Geneva",
+    "emergency_helpline": "+41 79 511 2233",
+    "phone_numbers": [
+      "+41 22 906 8686"
+    ],
+    "email": "cg.geneva@mea.gov.in",
+    "website": "https://www.cgigeneva.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-088",
+    "country": "Spain",
+    "flag": "🇪🇸",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Madrid",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Madrid",
+    "head_of_mission": "H.E. Dinesh K. Patnaik (Ambassador)",
+    "address": "Avenida Pío XII 30-32, 28016 Madrid",
+    "emergency_helpline": "+34 699 337 386",
+    "phone_numbers": [
+      "+34 91 309 8870",
+      "+34 91 309 8882"
+    ],
+    "email": "cons.madrid@mea.gov.in",
+    "website": "https://www.eoimadrid.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-089",
+    "country": "Portugal",
+    "flag": "🇵🇹",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Lisbon",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Lisbon",
+    "head_of_mission": "H.E. Puneet R. Kundal (Ambassador)",
+    "address": "Rua Pêro da Covilhã 16, 1400-297 Lisbon",
+    "emergency_helpline": "+351 911 768 000",
+    "phone_numbers": [
+      "+351 21 304 1090",
+      "+351 21 304 1099"
+    ],
+    "email": "cons.lisbon@mea.gov.in",
+    "website": "https://www.eoilisbon.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-090",
+    "country": "Ireland",
+    "flag": "🇮🇪",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Dublin",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Dublin",
+    "head_of_mission": "H.E. Akhilesh Mishra (Ambassador)",
+    "address": "69 Merrion Square South, Dublin 2, D02 F679",
+    "emergency_helpline": "+353 89 443 2555",
+    "phone_numbers": [
+      "+353 1 496 6688",
+      "+353 1 497 0843"
+    ],
+    "email": "cons.dublin@mea.gov.in",
+    "website": "https://www.indianembassydublin.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-091",
+    "country": "Poland",
+    "flag": "🇵🇱",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Warsaw",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Warsaw",
+    "head_of_mission": "H.E. Nagma Mohamed Mallick (Ambassador)",
+    "address": "Ul. Myśliwiecka 2, 00-459 Warsaw",
+    "emergency_helpline": "+48 606 258 166",
+    "phone_numbers": [
+      "+48 22 540 0000",
+      "+48 22 540 0001"
+    ],
+    "email": "cons.warsaw@mea.gov.in",
+    "website": "https://www.indianembassywarsaw.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-092",
+    "country": "Sweden",
+    "flag": "🇸🇪",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Stockholm",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Stockholm",
+    "head_of_mission": "Ms. Anuradha Swarup (Chargé d'Affaires)",
+    "address": "Kornhamnstorg 61, Box 2131, 103 14 Stockholm",
+    "emergency_helpline": "+46 76 898 8320",
+    "phone_numbers": [
+      "+46 8 107 008",
+      "+46 8 411 3212"
+    ],
+    "email": "cons.stockholm@mea.gov.in",
+    "website": "https://www.indembassysweden.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-093",
+    "country": "Norway",
+    "flag": "🇳🇴",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Oslo",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Oslo",
+    "head_of_mission": "H.E. Dr. B. Bala Bhaskar (Ambassador)",
+    "address": "Niels Juels gate 30, 0244 Oslo",
+    "emergency_helpline": "+47 998 743 24",
+    "phone_numbers": [
+      "+47 24 11 59 10",
+      "+47 24 11 59 16"
+    ],
+    "email": "cons.oslo@mea.gov.in",
+    "website": "https://www.indembassyoslo.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-094",
+    "country": "Denmark",
+    "flag": "🇩🇰",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Copenhagen",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Copenhagen",
+    "head_of_mission": "H.E. Manish Prabhat (Ambassador)",
+    "address": "Vangehusvej 15, 2100 Copenhagen Ø",
+    "emergency_helpline": "+45 40 12 40 25",
+    "phone_numbers": [
+      "+45 39 18 28 88",
+      "+45 39 29 92 01"
+    ],
+    "email": "cons.copenhagen@mea.gov.in",
+    "website": "https://www.indian-embassy.dk",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-095",
+    "country": "Finland",
+    "flag": "🇫🇮",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Helsinki",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Helsinki",
+    "head_of_mission": "H.E. Raveesh Kumar (Ambassador)",
+    "address": "Kulosaarentie 32, 00570 Helsinki",
+    "emergency_helpline": "+358 50 355 2200",
+    "phone_numbers": [
+      "+358 9 228 9910",
+      "+358 9 228 9911"
+    ],
+    "email": "cons.helsinki@mea.gov.in",
+    "website": "https://www.indembhelsinki.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-096",
+    "country": "Austria",
+    "flag": "🇦🇹",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Vienna",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Vienna",
+    "head_of_mission": "H.E. Shambhu S. Kumaran (Ambassador)",
+    "address": "Kärntner Ring 2, A-1010 Vienna",
+    "emergency_helpline": "+43 676 738 8705",
+    "phone_numbers": [
+      "+43 1 505 8666",
+      "+43 1 505 8667"
+    ],
+    "email": "cons.vienna@mea.gov.in",
+    "website": "https://www.eoivienna.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-097",
+    "country": "Greece",
+    "flag": "🇬🇷",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Athens",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Athens",
+    "head_of_mission": "H.E. Rudrendra Tandon (Ambassador)",
+    "address": "3 Kleanthous Street, 10674 Athens",
+    "emergency_helpline": "+30 694 407 1978",
+    "phone_numbers": [
+      "+30 210 721 6227",
+      "+30 210 721 6481"
+    ],
+    "email": "cons.athens@mea.gov.in",
+    "website": "https://www.indembassyathens.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-098",
+    "country": "Turkey",
+    "flag": "🇹🇷",
+    "region": "Gulf & West Asia",
+    "mission_name": "Embassy of India, Ankara",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Ankara",
+    "head_of_mission": "H.E. Muktesh K. Pardeshi (Ambassador)",
+    "address": "Cinnah Caddesi No. 77, Çankaya 06680 Ankara",
+    "emergency_helpline": "+90 530 314 2203",
+    "phone_numbers": [
+      "+90 312 438 2195",
+      "+90 312 438 2198"
+    ],
+    "email": "cons.ankara@mea.gov.in",
+    "website": "https://www.indembassyankara.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-099",
+    "country": "Turkey",
+    "flag": "🇹🇷",
+    "region": "Gulf & West Asia",
+    "mission_name": "Consulate General of India, Istanbul",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Istanbul",
+    "head_of_mission": "Mr. Sudhir Kumar (Consul General)",
+    "address": "Cumhuriyet Caddesi No. 42, Dörtler Apt. 5-6, Elmadağ, Istanbul",
+    "emergency_helpline": "+90 530 455 2211",
+    "phone_numbers": [
+      "+90 212 296 2131"
+    ],
+    "email": "cg.istanbul@mea.gov.in",
+    "website": "https://www.cgiistanbul.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-100",
+    "country": "Czech Republic",
+    "flag": "🇨🇿",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Prague",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Prague",
+    "head_of_mission": "H.E. Hemant H. Kotalwar (Ambassador)",
+    "address": "Milady Horákové 60/93, 170 00 Prague 7",
+    "emergency_helpline": "+420 732 351 049",
+    "phone_numbers": [
+      "+420 257 107 011",
+      "+420 257 107 024"
+    ],
+    "email": "cons.prague@mea.gov.in",
+    "website": "https://www.eoiprague.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-101",
+    "country": "Hungary",
+    "flag": "🇭🇺",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Budapest",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Budapest",
+    "head_of_mission": "H.E. Parvathaneni Ranganathan (Ambassador)",
+    "address": "Búzavirág utca 14, 1025 Budapest",
+    "emergency_helpline": "+36 30 286 5655",
+    "phone_numbers": [
+      "+36 1 325 7742",
+      "+36 1 325 7743"
+    ],
+    "email": "cons.budapest@mea.gov.in",
+    "website": "https://www.eoibudapest.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-102",
+    "country": "Romania",
+    "flag": "🇷🇴",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Bucharest",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Bucharest",
+    "head_of_mission": "H.E. Rahul Shrivastava (Ambassador)",
+    "address": "Bulevardul Aviatorilor No. 46, Sector 1, Bucharest",
+    "emergency_helpline": "+40 735 900 120",
+    "phone_numbers": [
+      "+40 372 147 431",
+      "+40 372 147 432"
+    ],
+    "email": "cons.bucharest@mea.gov.in",
+    "website": "https://www.eoibucharest.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-103",
+    "country": "Bulgaria",
+    "flag": "🇧🇬",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Sofia",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Sofia",
+    "head_of_mission": "H.E. Sanjay Rana (Ambassador)",
+    "address": "4 Alfred Nobel Street, Geo Milev, Sofia 1113",
+    "emergency_helpline": "+359 88 444 3320",
+    "phone_numbers": [
+      "+359 2 963 5675",
+      "+359 2 963 5677"
+    ],
+    "email": "cons.sofia@mea.gov.in",
+    "website": "https://www.indembsofia.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-104",
+    "country": "Serbia",
+    "flag": "🇷🇸",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Belgrade",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Belgrade",
+    "head_of_mission": "H.E. Sanjiv Kohli (Ambassador)",
+    "address": "Djordja Radojlovica 7a, 11040 Belgrade",
+    "emergency_helpline": "+381 64 850 5990",
+    "phone_numbers": [
+      "+381 11 266 7990",
+      "+381 11 266 7991"
+    ],
+    "email": "cons.belgrade@mea.gov.in",
+    "website": "https://www.eoibelgrade.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-105",
+    "country": "Croatia",
+    "flag": "🇭🇷",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Zagreb",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Zagreb",
+    "head_of_mission": "H.E. Raj Kumar Srivastava (Ambassador)",
+    "address": "Bijenička cesta 54B, 10000 Zagreb",
+    "emergency_helpline": "+385 91 912 3444",
+    "phone_numbers": [
+      "+385 1 487 3239",
+      "+385 1 487 3240"
+    ],
+    "email": "cons.zagreb@mea.gov.in",
+    "website": "https://www.indianembassyzagreb.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-106",
+    "country": "Slovakia",
+    "flag": "🇸🇰",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Bratislava",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Bratislava",
+    "head_of_mission": "H.E. Apoorva Srivastava (Ambassador)",
+    "address": "Dunajská 4, 811 08 Bratislava",
+    "emergency_helpline": "+421 908 021 493",
+    "phone_numbers": [
+      "+421 2 5296 2916",
+      "+421 2 5296 2917"
+    ],
+    "email": "cons.bratislava@mea.gov.in",
+    "website": "https://www.indianembassybratislava.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-107",
+    "country": "Slovenia",
+    "flag": "🇸🇮",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Ljubljana",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Ljubljana",
+    "head_of_mission": "H.E. Namrata S. Kumar (Ambassador)",
+    "address": "Železna cesta 16, 1000 Ljubljana",
+    "emergency_helpline": "+386 40 788 990",
+    "phone_numbers": [
+      "+386 1 513 3110",
+      "+386 1 513 3112"
+    ],
+    "email": "cons.ljubljana@mea.gov.in",
+    "website": "https://www.eoiljubljana.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-108",
+    "country": "Cyprus",
+    "flag": "🇨🇾",
+    "region": "Europe",
+    "mission_name": "High Commission of India, Nicosia",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Nicosia",
+    "head_of_mission": "H.E. Madhumita Hazarika (High Commissioner)",
+    "address": "No. 3, Indira Gandhi Street, Montparnasse Hill, Engomi, Nicosia 2413",
+    "emergency_helpline": "+357 99 641 478",
+    "phone_numbers": [
+      "+357 22 351 741",
+      "+357 22 351 170"
+    ],
+    "email": "cons.nicosia@mea.gov.in",
+    "website": "https://www.hcinicosia.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-109",
+    "country": "Malta",
+    "flag": "🇲🇹",
+    "region": "Europe",
+    "mission_name": "High Commission of India, Valletta",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Valletta",
+    "head_of_mission": "H.E. Gloria Gangte (High Commissioner)",
+    "address": "Villa Regius, Triq it-Tiben, Swieqi, St. Julian's SWQ 3034",
+    "emergency_helpline": "+356 7904 4305",
+    "phone_numbers": [
+      "+356 2148 0416"
+    ],
+    "email": "cons.valletta@mea.gov.in",
+    "website": "https://www.hcimalta.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-110",
+    "country": "Ukraine",
+    "flag": "🇺🇦",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Kyiv",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Kyiv",
+    "head_of_mission": "H.E. Harsh Kumar Jain (Ambassador)",
+    "address": "Kyiv / Camp Office (Operational for Indian Assistance)",
+    "emergency_helpline": "+380 93 358 0340",
+    "phone_numbers": [
+      "+380 44 468 6661"
+    ],
+    "email": "cons.kyiv@mea.gov.in",
+    "website": "https://www.eoiukraine.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-111",
+    "country": "Belarus",
+    "flag": "🇧🇾",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Minsk",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Minsk",
+    "head_of_mission": "H.E. Alok Ranjan Jha (Ambassador)",
+    "address": "Sobinova Street 63, 220040 Minsk",
+    "emergency_helpline": "+375 29 655 4411",
+    "phone_numbers": [
+      "+375 17 262 9390",
+      "+375 17 262 9391"
+    ],
+    "email": "cons.minsk@mea.gov.in",
+    "website": "https://www.indembminsk.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-112",
+    "country": "Lithuania",
+    "flag": "🇱🇹",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Vilnius",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Vilnius",
+    "head_of_mission": "H.E. Devesh Uttam (Ambassador)",
+    "address": "Upės g. 23, 08128 Vilnius",
+    "emergency_helpline": "+370 655 77 120",
+    "phone_numbers": [
+      "+370 5 208 4400"
+    ],
+    "email": "cons.vilnius@mea.gov.in",
+    "website": "https://www.eoivilnius.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-113",
+    "country": "Estonia",
+    "flag": "🇪🇪",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Tallinn",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Tallinn",
+    "head_of_mission": "H.E. Ajay Kumar (Ambassador)",
+    "address": "Tornimäe 5, 10145 Tallinn",
+    "emergency_helpline": "+372 555 12 344",
+    "phone_numbers": [
+      "+372 611 7700"
+    ],
+    "email": "cons.tallinn@mea.gov.in",
+    "website": "https://www.eoitallinn.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-114",
+    "country": "Latvia",
+    "flag": "🇱🇻",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Riga",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Riga",
+    "head_of_mission": "Diplomatic Mission of India",
+    "address": "Dzirnavu iela 57A, Centra rajons, Rīga, LV-1010",
+    "emergency_helpline": "+371 200 44 551",
+    "phone_numbers": [
+      "+371 670 1234"
+    ],
+    "email": "cons.riga@mea.gov.in",
+    "website": "https://www.eoi.gov.in/riga",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-115",
+    "country": "Iceland",
+    "flag": "🇮🇸",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Reykjavik",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Reykjavik",
+    "head_of_mission": "H.E. B. Shyam (Ambassador)",
+    "address": "Túngata 7, 101 Reykjavík",
+    "emergency_helpline": "+354 857 7780",
+    "phone_numbers": [
+      "+354 534 9955"
+    ],
+    "email": "cons.reykjavik@mea.gov.in",
+    "website": "https://www.indianembassy.is",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-116",
+    "country": "Albania",
+    "flag": "🇦🇱",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Tirana",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Tirana",
+    "head_of_mission": "Resident Mission of India",
+    "address": "Rruga e Barrikadave, Tirana",
+    "emergency_helpline": "+355 69 400 1122",
+    "phone_numbers": [
+      "+355 4 222 3400"
+    ],
+    "email": "cons.tirana@mea.gov.in",
+    "website": "https://www.eoi.gov.in/tirana",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-117",
+    "country": "Bosnia and Herzegovina",
+    "flag": "🇧🇦",
+    "region": "Europe",
+    "mission_name": "Embassy of India, Sarajevo",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Sarajevo",
+    "head_of_mission": "Diplomatic Mission of India",
+    "address": "Fra Andjela Zvizdovica 1, Sarajevo",
+    "emergency_helpline": "+387 61 223 445",
+    "phone_numbers": [
+      "+387 33 296 400"
+    ],
+    "email": "cons.sarajevo@mea.gov.in",
+    "website": "https://www.eoi.gov.in/sarajevo",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-118",
+    "country": "USA",
+    "flag": "🇺🇸",
+    "region": "North America",
+    "mission_name": "Embassy of India, Washington D.C.",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Washington D.C.",
+    "head_of_mission": "H.E. Vinay Mohan Kwatra (Ambassador)",
+    "address": "2107 Massachusetts Avenue NW, Washington, D.C. 20008",
+    "emergency_helpline": "+1 202 939 7000",
+    "phone_numbers": [
+      "+1 202 939 7000",
+      "+1 202 939 7069"
+    ],
+    "email": "cons.washington@mea.gov.in",
+    "website": "https://www.indianembassyusa.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-119",
+    "country": "USA",
+    "flag": "🇺🇸",
+    "region": "North America",
+    "mission_name": "Consulate General of India, New York",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "New York",
+    "head_of_mission": "Mr. Binaya Srikanta Pradhan (Consul General)",
+    "address": "3 East 64th Street, New York, NY 10065",
+    "emergency_helpline": "+1 212 774 0600",
+    "phone_numbers": [
+      "+1 212 774 0600",
+      "+1 212 774 0610"
+    ],
+    "email": "cons.newyork@mea.gov.in",
+    "website": "https://www.indiainnewyork.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-120",
+    "country": "USA",
+    "flag": "🇺🇸",
+    "region": "North America",
+    "mission_name": "Consulate General of India, San Francisco",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "San Francisco",
+    "head_of_mission": "Dr. K. Srikar Reddy (Consul General)",
+    "address": "540 Arguello Boulevard, San Francisco, CA 94118",
+    "emergency_helpline": "+1 415 483 6629",
+    "phone_numbers": [
+      "+1 415 668 0662",
+      "+1 415 668 0683"
+    ],
+    "email": "cons.sf@mea.gov.in",
+    "website": "https://www.cgisf.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-121",
+    "country": "USA",
+    "flag": "🇺🇸",
+    "region": "North America",
+    "mission_name": "Consulate General of India, Chicago",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Chicago",
+    "head_of_mission": "Mr. Somnath Ghosh (Consul General)",
+    "address": "455 North Cityfront Plaza Drive, NBC Tower, Suite 850, Chicago, IL 60611",
+    "emergency_helpline": "+1 312 753 8530",
+    "phone_numbers": [
+      "+1 312 595 0405"
+    ],
+    "email": "cons.chicago@mea.gov.in",
+    "website": "https://www.cgichicago.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-122",
+    "country": "USA",
+    "flag": "🇺🇸",
+    "region": "North America",
+    "mission_name": "Consulate General of India, Houston",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Houston",
+    "head_of_mission": "Mr. D.C. Manjunath (Consul General)",
+    "address": "4300 Scotland Street, Houston, TX 77007",
+    "emergency_helpline": "+1 713 626 2149",
+    "phone_numbers": [
+      "+1 713 626 2148"
+    ],
+    "email": "cons.houston@mea.gov.in",
+    "website": "https://www.cgihouston.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-123",
+    "country": "USA",
+    "flag": "🇺🇸",
+    "region": "North America",
+    "mission_name": "Consulate General of India, Atlanta",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Atlanta",
+    "head_of_mission": "Mr. L. Ramesh Babu (Consul General)",
+    "address": "5549 Glenridge Drive NE, Atlanta, GA 30342",
+    "emergency_helpline": "+1 404 910 7919",
+    "phone_numbers": [
+      "+1 404 963 5902"
+    ],
+    "email": "cons.atlanta@mea.gov.in",
+    "website": "https://www.cgiatlanta.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-124",
+    "country": "USA",
+    "flag": "🇺🇸",
+    "region": "North America",
+    "mission_name": "Consulate General of India, Seattle",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Seattle",
+    "head_of_mission": "Mr. Prakash Gupta (Consul General)",
+    "address": "1801 5th Avenue, Suite 1200, Seattle, WA 98101",
+    "emergency_helpline": "+1 206 962 1421",
+    "phone_numbers": [
+      "+1 206 962 1420"
+    ],
+    "email": "cons.seattle@mea.gov.in",
+    "website": "https://www.cgiseattle.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-125",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "region": "North America",
+    "mission_name": "High Commission of India, Ottawa",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Ottawa",
+    "head_of_mission": "H.E. Sanjay Kumar Verma (High Commissioner)",
+    "address": "10 Springfield Road, Ottawa, Ontario K1M 1C9",
+    "emergency_helpline": "+1 613 744 3751",
+    "phone_numbers": [
+      "+1 613 744 3751",
+      "+1 613 744 3752"
+    ],
+    "email": "cons.ottawa@mea.gov.in",
+    "website": "https://www.hciottawa.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-126",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "region": "North America",
+    "mission_name": "Consulate General of India, Toronto",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Toronto",
+    "head_of_mission": "Mr. Siddhartha Nath (Consul General)",
+    "address": "365 Bloor Street East, 7th Floor, Toronto, Ontario M4W 3L4",
+    "emergency_helpline": "+1 416 960 0751",
+    "phone_numbers": [
+      "+1 416 960 0751",
+      "+1 416 960 0752"
+    ],
+    "email": "cons.toronto@mea.gov.in",
+    "website": "https://www.cgitoronto.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-127",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "region": "North America",
+    "mission_name": "Consulate General of India, Vancouver",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Vancouver",
+    "head_of_mission": "Mr. Manish (Consul General)",
+    "address": "#201 - 325 Howe Street, Vancouver, BC V6C 1Z7",
+    "emergency_helpline": "+1 604 662 8886",
+    "phone_numbers": [
+      "+1 604 662 8886"
+    ],
+    "email": "cons.vancouver@mea.gov.in",
+    "website": "https://www.cgivancouver.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-128",
+    "country": "Brazil",
+    "flag": "🇧🇷",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Brasilia",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Brasilia",
+    "head_of_mission": "H.E. Suresh K. Reddy (Ambassador)",
+    "address": "SES 805, Lote 24, Asa Sul, Brasília - DF, 70452-901",
+    "emergency_helpline": "+55 61 98117 0100",
+    "phone_numbers": [
+      "+55 61 3248 4006",
+      "+55 61 3248 4007"
+    ],
+    "email": "cons.brasilia@mea.gov.in",
+    "website": "https://www.eoibrasilia.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-129",
+    "country": "Brazil",
+    "flag": "🇧🇷",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Consulate General of India, Sao Paulo",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Sao Paulo",
+    "head_of_mission": "Mr. Manish (Consul General)",
+    "address": "Avenida Paulista 925, 7th Floor, Bela Vista, São Paulo - SP",
+    "emergency_helpline": "+55 11 9944 3322",
+    "phone_numbers": [
+      "+55 11 3279 3773"
+    ],
+    "email": "cg.saopaulo@mea.gov.in",
+    "website": "https://www.cgisaopaulo.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-130",
+    "country": "Mexico",
+    "flag": "🇲🇽",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Mexico City",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Mexico City",
+    "head_of_mission": "H.E. Dr. Pankaj Sharma (Ambassador)",
+    "address": "Musset 325, Col. Polanco, Miguel Hidalgo, 11550 Ciudad de México",
+    "emergency_helpline": "+52 55 4364 8832",
+    "phone_numbers": [
+      "+52 55 5531 1050",
+      "+52 55 5531 1002"
+    ],
+    "email": "cons.mexico@mea.gov.in",
+    "website": "https://www.indiainmexico.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-131",
+    "country": "Argentina",
+    "flag": "🇦🇷",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Buenos Aires",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Buenos Aires",
+    "head_of_mission": "H.E. Dinesh Bhatia (Ambassador)",
+    "address": "Torre Madero, Eduardo Madero 942, 19th Floor, C1106ACV Buenos Aires",
+    "emergency_helpline": "+54 9 11 4044 1918",
+    "phone_numbers": [
+      "+54 11 4393 4001",
+      "+54 11 4393 4002"
+    ],
+    "email": "cons.buenos@mea.gov.in",
+    "website": "https://www.indembarg.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-132",
+    "country": "Colombia",
+    "flag": "🇨🇴",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Bogota",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Bogota",
+    "head_of_mission": "H.E. Vanlalhuma (Ambassador)",
+    "address": "Calle 71 # 11-10, Edificio Sagrada Familia, Piso 2, Bogotá",
+    "emergency_helpline": "+57 317 441 1292",
+    "phone_numbers": [
+      "+57 601 317 4861",
+      "+57 601 317 4876"
+    ],
+    "email": "cons.bogota@mea.gov.in",
+    "website": "https://www.iscol.org",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-133",
+    "country": "Chile",
+    "flag": "🇨🇱",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Santiago",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Santiago",
+    "head_of_mission": "H.E. Subrata Bhattacharjee (Ambassador)",
+    "address": "Alcántara 74, Las Condes, Santiago",
+    "emergency_helpline": "+56 9 4972 3057",
+    "phone_numbers": [
+      "+56 2 2228 4141",
+      "+56 2 2228 6490"
+    ],
+    "email": "cons.santiago@mea.gov.in",
+    "website": "https://www.embassyofindiachile.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-134",
+    "country": "Peru",
+    "flag": "🇵🇪",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Lima",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Lima",
+    "head_of_mission": "H.E. Vishwas Vidu Sapkal (Ambassador)",
+    "address": "Avenida Salaverry 3006, San Isidro, Lima 27",
+    "emergency_helpline": "+51 997 973 345",
+    "phone_numbers": [
+      "+51 1 460 2282",
+      "+51 1 261 6006"
+    ],
+    "email": "cons.lima@mea.gov.in",
+    "website": "https://www.eoilima.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-135",
+    "country": "Venezuela",
+    "flag": "🇻🇪",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Caracas",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Caracas",
+    "head_of_mission": "H.E. P.K. Ashok Babu (Ambassador)",
+    "address": "Quinta Tagore, No. 12, Avenida San Carlos, La Floresta, Caracas",
+    "emergency_helpline": "+58 412 233 4455",
+    "phone_numbers": [
+      "+58 212 285 7887",
+      "+58 212 285 3806"
+    ],
+    "email": "cons.caracas@mea.gov.in",
+    "website": "https://www.eoicaracas.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-136",
+    "country": "Guyana",
+    "flag": "🇬🇾",
+    "region": "Latin America & Caribbean",
+    "mission_name": "High Commission of India, Georgetown",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Georgetown",
+    "head_of_mission": "H.E. Dr. Amit Telang (High Commissioner)",
+    "address": "307 Church & Peter Rose Streets, Queenstown, Georgetown",
+    "emergency_helpline": "+592 623 4500",
+    "phone_numbers": [
+      "+592 226 3996",
+      "+592 226 8965"
+    ],
+    "email": "hoc.georgetown@mea.gov.in",
+    "website": "https://www.hcigeorgetown.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-137",
+    "country": "Suriname",
+    "flag": "🇸🇷",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Paramaribo",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Paramaribo",
+    "head_of_mission": "H.E. Dr. Subhashini Narayanan (Ambassador)",
+    "address": "Dr. Sophie Redmondstraat 239, P.O. Box 4060, Paramaribo",
+    "emergency_helpline": "+597 855 4422",
+    "phone_numbers": [
+      "+597 498 344",
+      "+597 498 345"
+    ],
+    "email": "cons.paramaribo@mea.gov.in",
+    "website": "https://www.indembassysuriname.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-138",
+    "country": "Trinidad and Tobago",
+    "flag": "🇹🇹",
+    "region": "Latin America & Caribbean",
+    "mission_name": "High Commission of India, Port of Spain",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Port of Spain",
+    "head_of_mission": "H.E. Pradeep Rajpurohit (High Commissioner)",
+    "address": "No. 4, Victoria Avenue, P.O. Box 530, Port of Spain",
+    "emergency_helpline": "+1 868 627 7480",
+    "phone_numbers": [
+      "+1 868 627 7480",
+      "+1 868 627 7481"
+    ],
+    "email": "cons.pos@mea.gov.in",
+    "website": "https://www.hcipos.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-139",
+    "country": "Jamaica",
+    "flag": "🇯🇲",
+    "region": "Latin America & Caribbean",
+    "mission_name": "High Commission of India, Kingston",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Kingston",
+    "head_of_mission": "H.E. Mayank Joshi (High Commissioner)",
+    "address": "5-7 Seymour Avenue, Kingston 6",
+    "emergency_helpline": "+1 876 927 4266",
+    "phone_numbers": [
+      "+1 876 927 4266",
+      "+1 876 927 4305"
+    ],
+    "email": "cons.kingston@mea.gov.in",
+    "website": "https://www.hcikingston.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-140",
+    "country": "Panama",
+    "flag": "🇵🇦",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Panama City",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Panama City",
+    "head_of_mission": "H.E. Dr. Sumit Seth (Ambassador)",
+    "address": "Edificio Torres de las Américas, Torre B, Piso 15, Punta Pacífica, Panama City",
+    "emergency_helpline": "+507 6673 4522",
+    "phone_numbers": [
+      "+507 264 3043",
+      "+507 264 8973"
+    ],
+    "email": "cons.panama@mea.gov.in",
+    "website": "https://www.indianembassypanama.com",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-141",
+    "country": "Cuba",
+    "flag": "🇨🇺",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Havana",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Havana",
+    "head_of_mission": "H.E. T. Armstrong Changsan (Ambassador)",
+    "address": "Calle 21, No. 202, esquina a K, Vedado, Plaza de la Revolución, Havana",
+    "emergency_helpline": "+53 5286 1120",
+    "phone_numbers": [
+      "+53 7 833 3777",
+      "+53 7 833 3888"
+    ],
+    "email": "cons.havana@mea.gov.in",
+    "website": "https://www.eoilahabana.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-142",
+    "country": "Dominican Republic",
+    "flag": "🇩🇴",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Santo Domingo",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Santo Domingo",
+    "head_of_mission": "H.E. Ramu Abbagani (Ambassador)",
+    "address": "Avenida Winston Churchill No. 1099, Acrópolis Center, 21st Floor, Santo Domingo",
+    "emergency_helpline": "+1 829 954 1122",
+    "phone_numbers": [
+      "+1 809 368 4500"
+    ],
+    "email": "cons.santodomingo@mea.gov.in",
+    "website": "https://www.eoisantodomingo.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-143",
+    "country": "Ecuador",
+    "flag": "🇪🇨",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Quito",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Quito",
+    "head_of_mission": "Resident Mission of India",
+    "address": "Avenida República del Salvador 361, Edificio Megarón, Quito",
+    "emergency_helpline": "+593 99 887 6655",
+    "phone_numbers": [
+      "+593 2 333 4500"
+    ],
+    "email": "cons.quito@mea.gov.in",
+    "website": "https://www.eoi.gov.in/quito",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-144",
+    "country": "Paraguay",
+    "flag": "🇵🇾",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Asuncion",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Asuncion",
+    "head_of_mission": "H.E. Yogeshwar Sangwan (Ambassador)",
+    "address": "Avenida Santa Teresa No. 2106, Asunción",
+    "emergency_helpline": "+595 981 112 233",
+    "phone_numbers": [
+      "+595 21 611 777"
+    ],
+    "email": "cons.asuncion@mea.gov.in",
+    "website": "https://www.eoiasuncion.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-145",
+    "country": "Uruguay",
+    "flag": "🇺🇾",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Montevideo",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Montevideo",
+    "head_of_mission": "Diplomatic Mission of India",
+    "address": "Bulevar Artigas 1180, Montevideo",
+    "emergency_helpline": "+598 99 123 456",
+    "phone_numbers": [
+      "+598 2 708 1234"
+    ],
+    "email": "cons.montevideo@mea.gov.in",
+    "website": "https://www.eoi.gov.in/montevideo",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-146",
+    "country": "Guatemala",
+    "flag": "🇬🇹",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Embassy of India, Guatemala City",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Guatemala City",
+    "head_of_mission": "Mr. Manoj Kumar (Consul General)",
+    "address": "8a Avenida 15-07, Zona 14, Guatemala City",
+    "emergency_helpline": "+502 5551 2233",
+    "phone_numbers": [
+      "+502 2366 4500"
+    ],
+    "email": "cons.guatemala@mea.gov.in",
+    "website": "https://www.eoiguatemala.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-147",
+    "country": "South Africa",
+    "flag": "🇿🇦",
+    "region": "Africa",
+    "mission_name": "High Commission of India, Pretoria",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Pretoria",
+    "head_of_mission": "H.E. Prabhat Kumar (High Commissioner)",
+    "address": "974 Schoeman Street, Arcadia, P.O. Box 40216, Arcadia 0007, Pretoria",
+    "emergency_helpline": "+27 82 858 2000",
+    "phone_numbers": [
+      "+27 12 342 5392",
+      "+27 12 342 5395"
+    ],
+    "email": "cons.pretoria@mea.gov.in",
+    "website": "https://www.hcipretoria.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-148",
+    "country": "South Africa",
+    "flag": "🇿🇦",
+    "region": "Africa",
+    "mission_name": "Consulate General of India, Johannesburg",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Johannesburg",
+    "head_of_mission": "Mr. Mahesh Kumar (Consul General)",
+    "address": "1 Eton Road, Corner Jan Smuts Avenue, Parktown, Johannesburg 2193",
+    "emergency_helpline": "+27 82 458 2211",
+    "phone_numbers": [
+      "+27 11 482 8484"
+    ],
+    "email": "cg.joburg@mea.gov.in",
+    "website": "https://www.cgijoburg.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-149",
+    "country": "South Africa",
+    "flag": "🇿🇦",
+    "region": "Africa",
+    "mission_name": "Consulate General of India, Durban",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Durban",
+    "head_of_mission": "Dr. Shashank Vikram (Consul General)",
+    "address": "1 Kingsmead Boulevard, Kingsmead Office Park, Durban 4001",
+    "emergency_helpline": "+27 82 788 3344",
+    "phone_numbers": [
+      "+27 31 335 0300"
+    ],
+    "email": "cg.durban@mea.gov.in",
+    "website": "https://www.cgidurban.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-150",
+    "country": "South Africa",
+    "flag": "🇿🇦",
+    "region": "Africa",
+    "mission_name": "Consulate General of India, Cape Town",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Cape Town",
+    "head_of_mission": "Mr. Rakesh Kumar (Consul General)",
+    "address": "The Terraces, 8th Floor, 34 Bree Street, Cape Town 8001",
+    "emergency_helpline": "+27 82 999 1100",
+    "phone_numbers": [
+      "+27 21 419 8110"
+    ],
+    "email": "cg.capetown@mea.gov.in",
+    "website": "https://www.cgicapetown.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-151",
+    "country": "Egypt",
+    "flag": "🇪🇬",
+    "region": "Africa",
+    "mission_name": "Embassy of India, Cairo",
+    "mission_type": "Embassy",
+    "is_honorary": false,
+    "city": "Cairo",
+    "head_of_mission": "H.E. Ajit Gupte (Ambassador)",
+    "address": "5 Aziz Abaza Street, Zamalek, Cairo",
+    "emergency_helpline": "+20 122 743 6670",
+    "phone_numbers": [
+      "+20 2 2736 0052",
+      "+20 2 2735 6053"
+    ],
+    "email": "cons.cairo@mea.gov.in",
+    "website": "https://www.eoicairo.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-152",
+    "country": "Nigeria",
+    "flag": "🇳🇬",
+    "region": "Africa",
+    "mission_name": "High Commission of India, Abuja",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Abuja",
+    "head_of_mission": "H.E. G. Balasubramanian (High Commissioner)",
+    "address": "364 Cadastral Zone, Central Business District, FCT, Abuja",
+    "emergency_helpline": "+234 708 062 2800",
+    "phone_numbers": [
+      "+234 708 062 2800"
+    ],
+    "email": "cons.abuja@mea.gov.in",
+    "website": "https://www.hciabuja.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-153",
+    "country": "Nigeria",
+    "flag": "🇳🇬",
+    "region": "Africa",
+    "mission_name": "Consulate General of India, Lagos",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Lagos",
+    "head_of_mission": "Mr. Chandramouli K. Kumar (Consul General)",
+    "address": "8A Walter Carrington Crescent, Victoria Island, Lagos",
+    "emergency_helpline": "+234 812 830 8740",
+    "phone_numbers": [
+      "+234 1 280 1843"
+    ],
+    "email": "cg.lagos@mea.gov.in",
+    "website": "https://www.cgilagos.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-154",
+    "country": "Kenya",
+    "flag": "🇰🇪",
+    "region": "Africa",
+    "mission_name": "High Commission of India, Nairobi",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Nairobi",
+    "head_of_mission": "H.E. Namgya C. Khampa (High Commissioner)",
+    "address": "India House, 3 Parklands Road, P.O. Box 30074-00100, Nairobi",
+    "emergency_helpline": "+254 738 788 884",
+    "phone_numbers": [
+      "+254 20 222 2566",
+      "+254 20 222 5127"
+    ],
+    "email": "cons.nairobi@mea.gov.in",
+    "website": "https://www.hcinairobi.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-155",
+    "country": "Kenya",
+    "flag": "🇰🇪",
+    "region": "Africa",
+    "mission_name": "Assistant High Commission of India, Mombasa",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Mombasa",
+    "head_of_mission": "Mr. Sanjeev Khanna (Assistant High Commissioner)",
+    "address": "Bank of India Building, Nkrumah Road, Mombasa",
+    "emergency_helpline": "+254 733 445 566",
+    "phone_numbers": [
+      "+254 41 222 4433"
+    ],
+    "email": "ahc.mombasa@mea.gov.in",
+    "website": "https://www.hcinairobi.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-156",
+    "country": "Mauritius",
+    "flag": "🇲🇺",
+    "region": "Africa",
+    "mission_name": "High Commission of India, Port Louis",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Port Louis",
+    "head_of_mission": "H.E. K. Nandini Singla (High Commissioner)",
+    "address": "6th Floor, Life Insurance Corporation of India Building, President John Kennedy Street, Port Louis",
+    "emergency_helpline": "+230 5422 4114",
+    "phone_numbers": [
+      "+230 208 3775",
+      "+230 208 3776"
+    ],
+    "email": "cons.portlouis@mea.gov.in",
+    "website": "https://www.hcimauritius.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-157",
+    "country": "Tanzania",
+    "flag": "🇹🇿",
+    "region": "Africa",
+    "mission_name": "High Commission of India, Dar es Salaam",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Dar es Salaam",
+    "head_of_mission": "H.E. Vishal V. Sharma (High Commissioner)",
+    "address": "Shaaban Robert Street, Plot No. 213/51, P.O. Box 2684, Dar es Salaam",
+    "emergency_helpline": "+255 754 744 712",
+    "phone_numbers": [
+      "+255 22 211 3094",
+      "+255 22 211 3096"
+    ],
+    "email": "cons.daressalaam@mea.gov.in",
+    "website": "https://www.hcindiatz.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-158",
+    "country": "Tanzania",
+    "flag": "🇹🇿",
+    "region": "Africa",
+    "mission_name": "Consulate General of India, Zanzibar",
+    "mission_type": "Consulate General",
+    "is_honorary": false,
+    "city": "Zanzibar",
+    "head_of_mission": "Mr. Prem Kumar (Consul General)",
+    "address": "8 Belmont House, Shangani, P.O. Box 871, Zanzibar",
+    "emergency_helpline": "+255 777 441 122",
+    "phone_numbers": [
+      "+255 24 223 2711"
+    ],
+    "email": "cg.zanzibar@mea.gov.in",
+    "website": "https://www.cgizanzibar.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport Renewal & Emergency Travel Certificate",
+      "OCI Card Services",
+      "Consular Attestation",
+      "Local Indian Community Welfare Assistance",
+      "Trade & Commercial Liaison"
+    ]
+  },
+  {
+    "id": "embassy-159",
+    "country": "Uganda",
+    "flag": "🇺🇬",
+    "region": "Africa",
+    "mission_name": "High Commission of India, Kampala",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Kampala",
+    "head_of_mission": "H.E. Upender Singh Rawat (High Commissioner)",
+    "address": "Plot 11, Kyadondo Road, Nakasero, P.O. Box 7040, Kampala",
+    "emergency_helpline": "+256 701 444 380",
+    "phone_numbers": [
+      "+256 414 344 631",
+      "+256 414 257 368"
+    ],
+    "email": "cons.kampala@mea.gov.in",
+    "website": "https://www.hcikampala.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-160",
+    "country": "Ghana",
+    "flag": "🇬🇭",
+    "region": "Africa",
+    "mission_name": "High Commission of India, Accra",
+    "mission_type": "High Commission",
+    "is_honorary": false,
+    "city": "Accra",
+    "head_of_mission": "Mr. Manish (Consul General)",
+    "address": "No. 9, Ridge Road, Roman Ridge, P.O. Box CT 5708, Cantonments, Accra",
+    "emergency_helpline": "+233 55 670 3341",
+    "phone_numbers": [
+      "+233 30 702 0903",
+      "+233 30 702 0904"
+    ],
+    "email": "cons.accra@mea.gov.in",
+    "website": "https://www.hciaccra.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Passport & Surrender Certificate",
+      "Visa & e-Visa Verification",
+      "Overseas Citizen of India (OCI) Card",
+      "Consular Attestation & Power of Attorney",
+      "24/7 MEA MADAD Grievance Support",
+      "Indian Community Welfare Fund (ICWF)"
+    ]
+  },
+  {
+    "id": "embassy-161",
+    "country": "Spain",
+    "flag": "🇪🇸",
+    "region": "Europe",
+    "mission_name": "Honorary Consulate of India, Barcelona",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Barcelona",
+    "head_of_mission": "Mr. Luis Valdés (Honorary Consul)",
+    "address": "Carrer del Doctor Carulla 12, 08017 Barcelona",
+    "emergency_helpline": "+34 680 112 233",
+    "phone_numbers": [
+      "+34 93 280 4455"
+    ],
+    "email": "honconsul.barcelona@mea.gov.in",
+    "website": "https://www.eoimadrid.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-162",
+    "country": "Spain (Canary Islands)",
+    "flag": "🇪🇸",
+    "region": "Europe",
+    "mission_name": "Honorary Consulate of India, Las Palmas",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Las Palmas",
+    "head_of_mission": "Mr. Bhupendra Ahuja (Honorary Consul)",
+    "address": "Calle Franchy Roca 5, 35007 Las Palmas de Gran Canaria",
+    "emergency_helpline": "+34 670 445 566",
+    "phone_numbers": [
+      "+34 928 261 144"
+    ],
+    "email": "honconsul.laspalmas@mea.gov.in",
+    "website": "https://www.eoimadrid.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-163",
+    "country": "Germany",
+    "flag": "🇩🇪",
+    "region": "Europe",
+    "mission_name": "Honorary Consulate of India, Stuttgart",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Stuttgart",
+    "head_of_mission": "Dr. Andreas Wolf (Honorary Consul)",
+    "address": "Charlottenplatz 6, 70173 Stuttgart",
+    "emergency_helpline": "+49 170 334 4556",
+    "phone_numbers": [
+      "+49 711 222 900"
+    ],
+    "email": "honconsul.stuttgart@mea.gov.in",
+    "website": "https://www.indianembassyberlin.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-164",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "region": "Europe",
+    "mission_name": "Honorary Consulate of India, Genoa",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Genoa",
+    "head_of_mission": "Mr. Paolo Corso (Honorary Consul)",
+    "address": "Via Fieschi 3/14, 16121 Genoa",
+    "emergency_helpline": "+39 335 112 2334",
+    "phone_numbers": [
+      "+39 010 541 200"
+    ],
+    "email": "honconsul.genoa@mea.gov.in",
+    "website": "https://www.indianembassyrome.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-165",
+    "country": "Italy",
+    "flag": "🇮🇹",
+    "region": "Europe",
+    "mission_name": "Honorary Consulate of India, Florence",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Florence",
+    "head_of_mission": "Mrs. Maria Rossi (Honorary Consul)",
+    "address": "Lungarno Amerigo Vespucci 28, 50123 Florence",
+    "emergency_helpline": "+39 348 223 3445",
+    "phone_numbers": [
+      "+39 055 212 300"
+    ],
+    "email": "honconsul.florence@mea.gov.in",
+    "website": "https://www.indianembassyrome.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-166",
+    "country": "Belgium",
+    "flag": "🇧🇪",
+    "region": "Europe",
+    "mission_name": "Honorary Consulate of India, Antwerp",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Antwerp",
+    "head_of_mission": "Mr. Ramesh Shah (Honorary Consul)",
+    "address": "Hoveniersstraat 53, Diamond Center, 2018 Antwerp",
+    "emergency_helpline": "+32 475 223 344",
+    "phone_numbers": [
+      "+32 3 231 4455"
+    ],
+    "email": "honconsul.antwerp@mea.gov.in",
+    "website": "https://www.indianembassybrussels.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-167",
+    "country": "Greece",
+    "flag": "🇬🇷",
+    "region": "Europe",
+    "mission_name": "Honorary Consulate of India, Thessaloniki",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Thessaloniki",
+    "head_of_mission": "Mr. Dimitrios Kontos (Honorary Consul)",
+    "address": "Tsimiski Street 43, 54623 Thessaloniki",
+    "emergency_helpline": "+30 693 221 1445",
+    "phone_numbers": [
+      "+30 2310 223 400"
+    ],
+    "email": "honconsul.thessaloniki@mea.gov.in",
+    "website": "https://www.indembassyathens.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-168",
+    "country": "Turkey",
+    "flag": "🇹🇷",
+    "region": "Gulf & West Asia",
+    "mission_name": "Honorary Consulate of India, Izmir",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Izmir",
+    "head_of_mission": "Mr. Ahmet Öztürk (Honorary Consul)",
+    "address": "Akdeniz Caddesi No. 14, Konak, Izmir",
+    "emergency_helpline": "+90 532 221 1445",
+    "phone_numbers": [
+      "+90 232 441 2300"
+    ],
+    "email": "honconsul.izmir@mea.gov.in",
+    "website": "https://www.indembassyankara.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-169",
+    "country": "Austria",
+    "flag": "🇦🇹",
+    "region": "Europe",
+    "mission_name": "Honorary Consulate of India, Innsbruck",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Innsbruck",
+    "head_of_mission": "Dr. Hans Christian (Honorary Consul)",
+    "address": "Museumstraße 38, 6020 Innsbruck",
+    "emergency_helpline": "+43 664 112 2334",
+    "phone_numbers": [
+      "+43 512 584 100"
+    ],
+    "email": "honconsul.innsbruck@mea.gov.in",
+    "website": "https://www.eoivienna.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-170",
+    "country": "Luxembourg",
+    "flag": "🇱🇺",
+    "region": "Europe",
+    "mission_name": "Honorary Consulate of India, Luxembourg City",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Luxembourg City",
+    "head_of_mission": "Mr. Amjad Khan (Honorary Consul)",
+    "address": "15 Boulevard Roosevelt, 2450 Luxembourg City",
+    "emergency_helpline": "+352 621 112 233",
+    "phone_numbers": [
+      "+352 22 45 67"
+    ],
+    "email": "honconsul.luxembourg@mea.gov.in",
+    "website": "https://www.indianembassybrussels.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-171",
+    "country": "Switzerland",
+    "flag": "🇨🇭",
+    "region": "Europe",
+    "mission_name": "Honorary Consulate of India, Zurich",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Zurich",
+    "head_of_mission": "Mr. Peter Meier (Honorary Consul)",
+    "address": "Gotthardstrasse 26, 8002 Zurich",
+    "emergency_helpline": "+41 78 665 4433",
+    "phone_numbers": [
+      "+41 44 201 1234"
+    ],
+    "email": "honconsul.zurich@mea.gov.in",
+    "website": "https://www.indembassybern.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-172",
+    "country": "Brazil",
+    "flag": "🇧🇷",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Honorary Consulate of India, Rio de Janeiro",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Rio de Janeiro",
+    "head_of_mission": "Mr. Leonardo Silva (Honorary Consul)",
+    "address": "Avenida Rio Branco 156, Centro, Rio de Janeiro - RJ",
+    "emergency_helpline": "+55 21 98877 6655",
+    "phone_numbers": [
+      "+55 21 2240 3344"
+    ],
+    "email": "honconsul.rio@mea.gov.in",
+    "website": "https://www.eoibrasilia.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-173",
+    "country": "Mexico",
+    "flag": "🇲🇽",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Honorary Consulate of India, Guadalajara",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Guadalajara",
+    "head_of_mission": "Mr. Carlos García (Honorary Consul)",
+    "address": "Avenida Américas 1500, Providencia, Guadalajara, Jalisco",
+    "emergency_helpline": "+52 33 3612 3456",
+    "phone_numbers": [
+      "+52 33 3818 2000"
+    ],
+    "email": "honconsul.gdl@mea.gov.in",
+    "website": "https://www.indiainmexico.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-174",
+    "country": "Mexico",
+    "flag": "🇲🇽",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Honorary Consulate of India, Monterrey",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Monterrey",
+    "head_of_mission": "Mr. Roberto Mendoza (Honorary Consul)",
+    "address": "Avenida Lázaro Cárdenas 2400, Valle Oriente, Monterrey, NL",
+    "emergency_helpline": "+52 81 8363 4567",
+    "phone_numbers": [
+      "+52 81 8363 1200"
+    ],
+    "email": "honconsul.monterrey@mea.gov.in",
+    "website": "https://www.indiainmexico.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-175",
+    "country": "Mauritius (Rodrigues)",
+    "flag": "🇲🇺",
+    "region": "Africa",
+    "mission_name": "Honorary Consulate of India, Port Mathurin",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Port Mathurin",
+    "head_of_mission": "Mr. Jean-Claude Pierre (Honorary Consul)",
+    "address": "Rue Duncan, Port Mathurin, Rodrigues Island",
+    "emergency_helpline": "+230 5871 2233",
+    "phone_numbers": [
+      "+230 831 1500"
+    ],
+    "email": "honconsul.rodrigues@mea.gov.in",
+    "website": "https://www.hcimauritius.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-176",
+    "country": "Australia (NT)",
+    "flag": "🇦🇺",
+    "region": "Oceania & Pacific",
+    "mission_name": "Honorary Consulate of India, Darwin",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Darwin",
+    "head_of_mission": "Mrs. Monica Kaur (Honorary Consul)",
+    "address": "Level 2, 21 Knuckey Street, Darwin, NT 0800",
+    "emergency_helpline": "+61 411 223 344",
+    "phone_numbers": [
+      "+61 8 8941 1234"
+    ],
+    "email": "honconsul.darwin@mea.gov.in",
+    "website": "https://www.hcicanberra.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-177",
+    "country": "New Zealand",
+    "flag": "🇳🇿",
+    "region": "Oceania & Pacific",
+    "mission_name": "Honorary Consulate of India, Auckland",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Auckland",
+    "head_of_mission": "Mr. Bhav Dhillon (Honorary Consul)",
+    "address": "133 Queen Street, Auckland CBD, Auckland 1010",
+    "emergency_helpline": "+64 21 889 900",
+    "phone_numbers": [
+      "+64 9 377 8899"
+    ],
+    "email": "honconsul.auckland@mea.gov.in",
+    "website": "https://www.hciwellington.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-178",
+    "country": "Cyprus",
+    "flag": "🇨🇾",
+    "region": "Europe",
+    "mission_name": "Honorary Consulate of India, Limassol",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Limassol",
+    "head_of_mission": "Mr. Nikos Christodoulou (Honorary Consul)",
+    "address": "Spyrou Kyprianou 84, Limassol 3076",
+    "emergency_helpline": "+357 99 443 322",
+    "phone_numbers": [
+      "+357 25 341 200"
+    ],
+    "email": "honconsul.limassol@mea.gov.in",
+    "website": "https://www.hcinicosia.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-179",
+    "country": "Barbados",
+    "flag": "🇧🇧",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Honorary Consulate of India, Bridgetown",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Bridgetown",
+    "head_of_mission": "Mr. Mohammed Patel (Honorary Consul)",
+    "address": "Broad Street, Bridgetown BB11000",
+    "emergency_helpline": "+1 246 230 1122",
+    "phone_numbers": [
+      "+1 246 426 3456"
+    ],
+    "email": "honconsul.barbados@mea.gov.in",
+    "website": "https://www.hcigeorgetown.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  },
+  {
+    "id": "embassy-180",
+    "country": "Bahamas",
+    "flag": "🇧🇸",
+    "region": "Latin America & Caribbean",
+    "mission_name": "Honorary Consulate of India, Nassau",
+    "mission_type": "Honorary Consulate",
+    "is_honorary": true,
+    "city": "Nassau",
+    "head_of_mission": "Mr. Arthur Rolle (Honorary Consul)",
+    "address": "Shirley Street, P.O. Box N-4832, Nassau",
+    "emergency_helpline": "+1 242 376 1122",
+    "phone_numbers": [
+      "+1 242 393 2345"
+    ],
+    "email": "honconsul.nassau@mea.gov.in",
+    "website": "https://www.hcikingston.gov.in",
+    "working_hours": "Monday – Friday: 9:00 AM – 5:30 PM (Consular Submissions: 9:30 AM – 12:30 PM)",
+    "services": [
+      "Emergency Consular Liaison",
+      "Diaspora Community Welfare",
+      "Bilateral Trade & Tourism Promotion",
+      "Document Notarization Guidance"
+    ]
+  }
+]
