@@ -10,6 +10,7 @@
     "dev": "wrangler dev",
     "test": "node scripts/test_edge_api.js",
     "test:api": "node scripts/test_edge_api.js",
+    "test:auth": "node scripts/test_auth_api.js",
     "deploy:preview": "wrangler deploy"
   },
   "devDependencies": {

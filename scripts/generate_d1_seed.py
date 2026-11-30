@@ -107,6 +107,7 @@ def main():
             "role": "superadmin",
             "status": "approved",
             "provider": "system",
+            "password_hash": "54a5c67138074b46c7150eb4935edbde:7a26f3b838958cca4eaef67b682b80d6cb0cd658c9677b03aff214194ae992c3",  # Admin@NRI2026!
             "avatar_url": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&auto=format&fit=crop&q=80"
         },
         {
@@ -116,6 +117,7 @@ def main():
             "role": "editor",
             "status": "approved",
             "provider": "google",
+            "password_hash": "63f8fd4781bb67dea1dd9574d41dd951:55d8990f6cf3b913ec509ee20de7626d28b9b5f0cf3d3c5c2429d67f5de0204d",  # Editor@NRI2026!
             "avatar_url": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&auto=format&fit=crop&q=80"
         },
         {
@@ -125,12 +127,13 @@ def main():
             "role": "editor",
             "status": "pending",
             "provider": "google",
+            "password_hash": "b62ff7539f5af9dedd00e9e1df609c07:4be0d2f78b4247387cfc15f9f747918be63d658c937d23b83923e47e4bc2c197",  # Reporter@NRI2026!
             "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80"
         }
     ]
 
     for u in default_users:
-        sql = f"INSERT OR IGNORE INTO users (id, email, name, role, status, provider, avatar_url) VALUES ({escape_sql(u['id'])}, {escape_sql(u['email'])}, {escape_sql(u['name'])}, {escape_sql(u['role'])}, {escape_sql(u['status'])}, {escape_sql(u['provider'])}, {escape_sql(u['avatar_url'])});"
+        sql = f"INSERT OR REPLACE INTO users (id, email, name, role, status, provider, password_hash, avatar_url) VALUES ({escape_sql(u['id'])}, {escape_sql(u['email'])}, {escape_sql(u['name'])}, {escape_sql(u['role'])}, {escape_sql(u['status'])}, {escape_sql(u['provider'])}, {escape_sql(u['password_hash'])}, {escape_sql(u['avatar_url'])});"
         lines.append(sql)
 
     lines.append("\n-- 2. CANONICAL NEWS STORIES (68 ITEMS)")
