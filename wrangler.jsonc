@@ -15,7 +15,7 @@
     {
       "binding": "DB",
       "database_name": "nri-news-db",
-      "database_id": "local-nri-news-db",
+      "database_id": "0b719568-b6da-4a3d-9996-266989ec3a37",
       "migrations_dir": "migrations"
     }
   ],
