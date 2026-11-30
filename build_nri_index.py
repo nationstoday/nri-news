@@ -51,10 +51,10 @@ html = f"""<!DOCTYPE html>
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/logo.png">
 
-  <!-- Google Fonts: Pair Plus Jakarta Sans for clean headlines, UI & captions with Merriweather for authoritative body text -->
+  <!-- Google Fonts: Plus Jakarta Sans for clean modern headlines/UI + Merriweather for authoritative body text -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&display=swap" rel="stylesheet">
 
   <style>
     :root {{
@@ -79,15 +79,11 @@ html = f"""<!DOCTYPE html>
       --text-muted: #64748b;
       --text-soft: #94a3b8;
       
-      /* Clean Sans-Serif for Headlines, UI, and Captions */
-      --font-headlines: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-ui: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-
-      /* Authoritative Serif for Body Text */
-      --font-body: 'Merriweather', Georgia, 'Times New Roman', serif;
-      --font-serif: 'Merriweather', Georgia, 'Times New Roman', serif;
+      /* Typography System: Clean Sans-Serif for Headlines & UI, Authoritative Serif for Body Text */
+      --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Merriweather', Georgia, serif;
+      --font-body: 'Merriweather', Georgia, serif;
       
       --radius-sm: 6px;
       --radius-md: 10px;
@@ -112,34 +108,145 @@ html = f"""<!DOCTYPE html>
     }}
 
     body {{
-      font-family: var(--font-body);
+      font-family: var(--font-sans);
       background-color: var(--bg-body);
       color: var(--text-main);
-      line-height: 1.7;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }}
 
-    /* HEADLINES, CLEAN UI, BUTTONS, BADGES, AND CAPTIONS: SANS-SERIF */
+    /* CLEAN SANS-SERIF HEADLINES, UI & CAPTIONS */
     h1, h2, h3, h4, h5, h6,
-    .brand-text-block, .masthead-logo-title, .brand-link, .brand-text, .site-header,
-    .nav-link, button, .btn, .header-cta-btn, .pill-btn, .action-pill-btn,
-    .tag, .badge, .category-badge, .tab-btn, .filter-pill, .cat-pill,
-    label, input, select, textarea, .form-group,
-    .meta-row, .card-meta, .date-tag, .author-tag, .caption,
-    .stat-val, .stat-lbl, .ticker-title, .ticker-tag,
-    .footer-heading, .footer-links, .assoc-mini-cat, .btn-action-sm,
-    .modal-tab-btn, .modal-action-btn, .modal-badge, .badge-type,
-    .next-dock-title, .next-dock-sub, .next-dock-target, .next-dock-action,
-    .column-country-title, .column-badge-count, .embassy-country-badge,
-    .embassy-card-type, .embassy-contact-lbl, .pbd-tag, .quick-contact-btn {{
-      font-family: var(--font-headlines);
+    .hero-title, .masthead-logo-title, .section-title-wrap h2,
+    .news-card-title, .lead-story-title, .spotlight-story-title,
+    .protocol-card h4, .helpline-item h5, .assoc-title, .mission-name,
+    .nav-link, .header-cta-btn, .btn, .badge, .cat-pill, .region-pill,
+    .btn-view, .btn-load-more, label, th, .meta-tag, .ticker-tag,
+    .news-card-meta, .spotlight-card-meta, .section-subtitle {{
+      font-family: var(--font-sans) !important;
+      letter-spacing: -0.015em;
     }}
 
-    /* AUTHORITATIVE JOURNALISTIC BODY TEXT: SERIF */
-    p, .news-card-summary, .card-desc, .news-summary,
-    .lead-summary, .body-copy, blockquote, .article-body,
-    .modal-text-body, .assoc-address-text, .editorial-lead {{
-      font-family: var(--font-body);
+    /* AUTHORITATIVE SERIF BODY TEXT & DESCRIPTIONS */
+    p, .lead-story-summary, .news-card-summary, .spotlight-story-meta,
+    .section-title-wrap p, .sos-header-block p, .protocol-card p,
+    .pbd-text-block p, .achiever-card p, .hero-lead, .modal-body p {{
+      font-family: var(--font-serif);
+      line-height: 1.72;
+    }}
+
+    /* TOP SCROLL PROGRESS BAR */
+    .scroll-progress-bar {{
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3.5px;
+      width: 100%;
+      background: linear-gradient(90deg, #FF671F 0%, #06038D 50%, #046A38 100%);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      z-index: 99999;
+      pointer-events: none;
+      transition: transform 0.08s linear;
+    }}
+    @media (prefers-reduced-motion: no-preference) {{
+      @supports (animation-timeline: scroll()) {{
+        @keyframes grow-scroll-progress {{
+          from {{ transform: scaleX(0); }}
+          to {{ transform: scaleX(1); }}
+        }}
+        .scroll-progress-bar {{
+          animation: grow-scroll-progress auto linear;
+          animation-timeline: scroll();
+        }}
+      }}
+    }}
+
+    /* WHAT'S COMING NEXT FLOATING RADAR PILL */
+    .whats-next-floating-pill {{
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #07152B;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 9999px;
+      box-shadow: 0 8px 24px rgba(7, 21, 43, 0.28), 0 0 0 2px rgba(255, 103, 31, 0.45);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      z-index: 990;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      backdrop-filter: blur(8px);
+      user-select: none;
+    }}
+    .whats-next-floating-pill:hover {{
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 12px 30px rgba(7, 21, 43, 0.4), 0 0 0 2px var(--saffron);
+      background: #0A1C38;
+    }}
+    .pill-pulse-dot {{
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #FF671F;
+      box-shadow: 0 0 0 0 rgba(255, 103, 31, 0.7);
+      animation: pillPulse 2s infinite;
+      flex-shrink: 0;
+    }}
+    @keyframes pillPulse {{
+      0% {{ box-shadow: 0 0 0 0 rgba(255, 103, 31, 0.7); }}
+      70% {{ box-shadow: 0 0 0 8px rgba(255, 103, 31, 0); }}
+      100% {{ box-shadow: 0 0 0 0 rgba(255, 103, 31, 0); }}
+    }}
+    .pill-text-wrap {{
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }}
+    .pill-label {{
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: #FF8B47;
+      text-transform: uppercase;
+      font-family: var(--font-sans);
+    }}
+    .pill-target {{
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #ffffff;
+      white-space: nowrap;
+      font-family: var(--font-sans);
+    }}
+    .pill-arrow-icon {{
+      font-size: 1.1rem;
+      color: #FFDBBB;
+      transition: transform 0.2s ease;
+      font-weight: 900;
+    }}
+    .whats-next-floating-pill:hover .pill-arrow-icon {{
+      transform: translateY(2px);
+    }}
+
+    /* SCROLL REVEAL ENTRANCE ANIMATIONS */
+    .scroll-reveal {{
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }}
+    .scroll-reveal.in-view {{
+      opacity: 1;
+      transform: translateY(0);
+    }}
+    @media (prefers-reduced-motion: reduce) {{
+      .scroll-reveal {{
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }}
     }}
 
     /* TOP EMERGENCY & HELPLINE BAR */
@@ -823,8 +930,18 @@ html = f"""<!DOCTYPE html>
       align-items: center;
     }}
 
+    .controls-grid .search-input-wrap,
+    .controls-grid .search-input,
+    .controls-grid .filter-select,
+    .controls-grid .view-toggle-btns {{
+      height: 44px;
+      box-sizing: border-box;
+    }}
+
     .search-input-wrap {{
       position: relative;
+      display: flex;
+      align-items: center;
     }}
 
     .search-icon {{
@@ -834,15 +951,18 @@ html = f"""<!DOCTYPE html>
       transform: translateY(-50%);
       color: var(--text-muted);
       pointer-events: none;
+      font-size: 0.95rem;
     }}
 
     .search-input {{
       width: 100%;
-      padding: 11px 16px 11px 40px;
+      height: 44px;
+      padding: 10px 16px 10px 42px;
       border: 1.5px solid var(--border-medium);
       border-radius: var(--radius-md);
       font-size: 0.92rem;
       font-family: inherit;
+      box-sizing: border-box;
       transition: var(--transition-smooth);
     }}
 
@@ -854,26 +974,32 @@ html = f"""<!DOCTYPE html>
 
     .filter-select {{
       width: 100%;
-      padding: 11px 14px;
+      height: 44px;
+      padding: 10px 14px;
       border: 1.5px solid var(--border-medium);
       border-radius: var(--radius-md);
       font-size: 0.92rem;
       font-family: inherit;
       background: #ffffff;
+      box-sizing: border-box;
       cursor: pointer;
     }}
 
     .view-toggle-btns {{
       display: flex;
+      height: 44px;
       background: #f1f5f9;
       padding: 4px;
       border-radius: var(--radius-md);
       gap: 4px;
+      box-sizing: border-box;
+      align-items: center;
     }}
 
     .btn-view {{
       flex: 1;
-      padding: 8px 12px;
+      height: 36px;
+      padding: 0 10px;
       border: none;
       background: transparent;
       border-radius: var(--radius-sm);
@@ -886,6 +1012,7 @@ html = f"""<!DOCTYPE html>
       align-items: center;
       justify-content: center;
       gap: 4px;
+      white-space: nowrap;
     }}
 
     .btn-view.active {{
@@ -1129,13 +1256,12 @@ html = f"""<!DOCTYPE html>
       background: #ffffff;
       color: var(--text-main);
       border-radius: var(--radius-lg);
-      padding: 28px 36px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      padding: 24px 32px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr auto;
       gap: 24px;
-      flex-wrap: wrap;
+      align-items: center;
     }}
 
     .helpline-item h5 {{
@@ -1424,6 +1550,11 @@ html = f"""<!DOCTYPE html>
       grid-template-columns: 1fr 1fr;
       gap: 16px;
       margin-bottom: 16px;
+      align-items: start;
+    }}
+
+    .form-group-row .form-group {{
+      margin-bottom: 0;
     }}
 
     .form-group {{
@@ -1434,17 +1565,27 @@ html = f"""<!DOCTYPE html>
     }}
 
     .form-group label {{
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 700;
       color: var(--primary-navy);
+      display: block;
     }}
 
     .form-input {{
-      padding: 11px 14px;
+      width: 100%;
+      height: 44px;
+      padding: 10px 14px;
       border: 1.5px solid var(--border-medium);
-      border-radius: var(--radius-sm);
+      border-radius: var(--radius-md);
       font-size: 0.92rem;
       font-family: inherit;
+      box-sizing: border-box;
+      transition: var(--transition-smooth);
+    }}
+
+    textarea.form-input {{
+      height: auto;
+      min-height: 96px;
     }}
 
     .form-input:focus {{
@@ -1518,268 +1659,74 @@ html = f"""<!DOCTYPE html>
       color: #64748b;
     }}
 
-    /* ========================================================================
-       MODAL WINDOWS: EQUAL-SIZED & HIGHLY INTERACTIVE
-       ======================================================================== */
+    /* MODAL WINDOWS - PERFECTLY CENTERED & IN-LINE */
     .modal-backdrop {{
       position: fixed;
       inset: 0;
-      background: rgba(7, 21, 43, 0.72);
+      background: rgba(7, 21, 43, 0.75);
       backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
       display: none;
       align-items: center;
       justify-content: center;
       z-index: 9999;
-      padding: 16px;
-      overscroll-behavior: contain;
+      padding: 20px;
+      box-sizing: border-box;
     }}
 
     .modal-backdrop.active {{
       display: flex;
     }}
 
-    /* Guaranteed identical dimensions for Embassy & Community Dialogues */
     .modal-content-card {{
       background: #ffffff;
-      border-radius: 16px;
-      width: 92vw;
-      max-width: 720px;
-      height: 620px;
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 640px;
+      margin: auto;
       max-height: 88vh;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 25px 50px -12px rgba(7, 21, 43, 0.35);
-      border: 1px solid var(--border-medium);
-      overflow: hidden;
-      animation: modalSlide 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow-y: auto;
+      box-shadow: 0 24px 50px rgba(7, 21, 43, 0.35);
+      animation: modalSlide 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      box-sizing: border-box;
+      border: 1px solid rgba(255, 255, 255, 0.2);
     }}
 
     @keyframes modalSlide {{
-      from {{ opacity: 0; transform: translateY(20px) scale(0.97); }}
-      to {{ opacity: 1; transform: translateY(0); scale(1); }}
+      from {{ opacity: 0; transform: translateY(18px); }}
+      to {{ opacity: 1; transform: translateY(0); }}
     }}
 
     .modal-header {{
       background: var(--primary-navy);
       color: #ffffff;
-      padding: 18px 24px;
+      padding: 20px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       border-bottom: 3px solid var(--saffron);
-      flex-shrink: 0;
+      border-top-left-radius: inherit;
+      border-top-right-radius: inherit;
     }}
 
     .modal-close-btn {{
       background: rgba(255, 255, 255, 0.15);
       border: none;
       color: #ffffff;
-      width: 34px;
-      height: 34px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
       cursor: pointer;
-      font-size: 1.1rem;
+      font-size: 1rem;
       display: flex;
       align-items: center;
       justify-content: center;
-      transition: var(--transition-smooth);
-    }}
-    .modal-close-btn:hover {{
-      background: rgba(255, 255, 255, 0.3);
-      transform: rotate(90deg);
-    }}
-
-    /* Interactive Tab Bar in Dialogues */
-    .modal-tab-bar {{
-      display: flex;
-      gap: 6px;
-      padding: 8px 20px;
-      background: #f1f5f9;
-      border-bottom: 1px solid var(--border-light);
-      overflow-x: auto;
-      flex-shrink: 0;
-    }}
-    .modal-tab-btn {{
-      background: transparent;
-      border: none;
-      padding: 7px 14px;
-      border-radius: var(--radius-full);
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--text-muted);
-      cursor: pointer;
-      white-space: nowrap;
-      transition: var(--transition-smooth);
-      font-family: var(--font-headlines);
-    }}
-    .modal-tab-btn:hover {{
-      color: var(--primary-navy);
-      background: rgba(255, 255, 255, 0.7);
-    }}
-    .modal-tab-btn.active {{
-      background: var(--primary-navy);
-      color: #ffffff;
-      box-shadow: 0 2px 6px rgba(7, 21, 43, 0.2);
     }}
 
     .modal-body {{
-      padding: 22px 24px;
+      padding: 24px;
       display: flex;
       flex-direction: column;
       gap: 16px;
-      flex: 1;
-      overflow-y: auto;
-      overscroll-behavior: contain;
-    }}
-
-    .modal-footer {{
-      padding: 14px 24px;
-      background: #f8fafc;
-      border-top: 1px solid var(--border-light);
-      display: flex;
-      gap: 10px;
-      align-items: center;
-      flex-shrink: 0;
-    }}
-
-    /* Dialogue Tab Panels */
-    .modal-tab-panel {{
-      display: none;
-      flex-direction: column;
-      gap: 14px;
-      animation: tabFadeIn 0.2s ease;
-    }}
-    .modal-tab-panel.active {{
-      display: flex;
-    }}
-    @keyframes tabFadeIn {{
-      from {{ opacity: 0; transform: translateY(6px); }}
-      to {{ opacity: 1; transform: translateY(0); }}
-    }}
-
-    /* ========================================================================
-       FLOATING 'WHAT'S COMING NEXT' INTERACTIVE RADAR & SCROLL PROGRESS
-       ======================================================================== */
-    .next-scroll-dock {{
-      position: fixed;
-      bottom: 24px;
-      right: 24px;
-      z-index: 900;
-      display: flex;
-      align-items: center;
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease;
-    }}
-    .next-dock-card {{
-      background: rgba(7, 21, 43, 0.94);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1.5px solid rgba(255, 103, 31, 0.5);
-      color: #ffffff;
-      padding: 8px 16px 8px 10px;
-      border-radius: var(--radius-full);
-      box-shadow: 0 10px 30px rgba(7, 21, 43, 0.4), 0 0 1px 1px rgba(255,255,255,0.1);
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      cursor: pointer;
-      user-select: none;
-      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
-    }}
-    .next-dock-card:hover {{
-      transform: translateY(-3px) scale(1.02);
-      border-color: var(--saffron);
-      box-shadow: 0 16px 36px rgba(7, 21, 43, 0.5), 0 0 16px rgba(255, 103, 31, 0.4);
-      background: var(--primary-navy);
-    }}
-    .next-dock-ring-box {{
-      position: relative;
-      width: 36px;
-      height: 36px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }}
-    .next-dock-ring {{
-      transform: rotate(-90deg);
-    }}
-    .next-dock-circle-bg {{
-      stroke: rgba(255, 255, 255, 0.2);
-    }}
-    .next-dock-circle-val {{
-      stroke: var(--saffron);
-      stroke-linecap: round;
-      transition: stroke-dashoffset 0.15s ease-out;
-    }}
-    .next-dock-arrow {{
-      position: absolute;
-      font-size: 0.95rem;
-      color: #ffffff;
-      transition: transform 0.2s;
-    }}
-    .next-dock-card:hover .next-dock-arrow {{
-      transform: translateY(2px);
-    }}
-    .next-dock-info {{
-      display: flex;
-      flex-direction: column;
-      line-height: 1.25;
-      text-align: left;
-    }}
-    .next-dock-sub {{
-      font-size: 0.65rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--saffron-light);
-    }}
-    .next-dock-target {{
-      font-size: 0.85rem;
-      font-weight: 800;
-      color: #ffffff;
-      max-width: 210px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }}
-    .next-dock-chevron {{
-      background: rgba(255, 255, 255, 0.15);
-      border-radius: 50%;
-      width: 24px;
-      height: 24px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.8rem;
-      margin-left: 2px;
-      color: #fff;
-    }}
-
-    /* Scroll entry reveal effects */
-    @media (prefers-reduced-motion: no-preference) {{
-      @supports ((animation-timeline: view()) and (animation-range: entry)) {{
-        .news-card, .country-column, .embassy-card, .section-container, .hero-metric-card {{
-          animation: scrollRevealSlideUp auto linear both;
-          animation-timeline: view();
-          animation-range: entry 5% cover 22%;
-        }}
-        @keyframes scrollRevealSlideUp {{
-          from {{
-            opacity: 0.2;
-            transform: translateY(24px);
-          }}
-          to {{
-            opacity: 1;
-            transform: translateY(0);
-          }}
-        }}
-      }}
-    }}
-    .reveal-animated {{
-      opacity: 1 !important;
-      transform: translateY(0) !important;
-      transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
     }}
 
     /* TOAST NOTIFICATION */
@@ -1820,6 +1767,8 @@ html = f"""<!DOCTYPE html>
   </style>
 </head>
 <body>
+  <!-- TOP SCROLL PROGRESS BAR -->
+  <div id="scrollProgressBar" class="scroll-progress-bar" aria-hidden="true"></div>
 
   <!-- TOP EMERGENCY HELPLINE BAR -->
   <div class="top-emergency-bar">
@@ -2446,101 +2395,62 @@ html = f"""<!DOCTYPE html>
     </div>
   </footer>
 
-  <!-- EQUAL-SIZED & INTERACTIVE MODAL 1: OVERSEAS INDIAN COMMUNITY DIRECTORY -->
-  <div class="modal-backdrop" id="associationModal" role="dialog" aria-modal="true" aria-hidden="true">
-    <div class="modal-content-card">
-      <div class="modal-header">
-        <div>
-          <div style="display:flex; align-items:center; gap:8px; margin-bottom:4px;">
-            <span id="assocModalFlag" style="font-size:1.6rem;">🇮🇳</span>
-            <span id="assocModalCountry" style="font-weight:800; font-size:1.05rem; color:#fff;"></span>
-            <span id="assocModalCategory" style="background:rgba(255,255,255,0.15); font-size:0.75rem; padding:2px 8px; border-radius:var(--radius-full); color:#fde047; font-weight:700;"></span>
-          </div>
-          <h3 id="assocModalName" style="font-size:1.25rem; font-weight:900; color:#fff; line-height:1.25;"></h3>
-        </div>
-        <button class="modal-close-btn" onclick="closeAssociationModal()" aria-label="Close">✕</button>
-      </div>
-
-      <!-- INTERACTIVE TABS -->
-      <div class="modal-tab-bar">
-        <button class="modal-tab-btn active" id="assocTabBtn-profile" onclick="switchAssocTab('profile')">👥 Community Profile</button>
-        <button class="modal-tab-btn" id="assocTabBtn-leaders" onclick="switchAssocTab('leaders')">👤 Office Bearers & Leaders</button>
-        <button class="modal-tab-btn" id="assocTabBtn-contact" onclick="switchAssocTab('contact')">📞 Contact & Channels</button>
-      </div>
-
-      <div class="modal-body" id="assocModalBody">
-        <!-- Rendered via JS -->
-      </div>
-
-      <div class="modal-footer">
-        <button class="header-cta-btn" onclick="copyAssocDetails()" style="flex:1; justify-content:center; padding:10px 14px; font-size:0.86rem;">
-          📋 Copy Dossier
-        </button>
-        <button class="header-cta-btn" onclick="shareAssocDossier()" style="background:#046A38; flex:1; justify-content:center; padding:10px 14px; font-size:0.86rem;">
-          📤 Share Info
-        </button>
-        <a id="assocModalWebBtn" href="#" target="_blank" rel="noopener" class="header-cta-btn" style="background:var(--primary-navy); flex:1.2; justify-content:center; padding:10px 14px; font-size:0.86rem;">
-          🌐 Official Website ↗
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- EQUAL-SIZED & INTERACTIVE MODAL 2: INDIAN EMBASSY & DIPLOMATIC MISSION -->
+  <!-- MODALS -->
   <div class="modal-backdrop" id="embassyModal" role="dialog" aria-modal="true" aria-hidden="true">
     <div class="modal-content-card">
       <div class="modal-header">
         <div>
           <div style="display:flex; align-items:center; gap:8px; margin-bottom:4px;">
             <span id="embModalFlag" style="font-size:1.6rem;">🇮🇳</span>
-            <span id="embModalCountry" style="font-weight:800; font-size:1.05rem; color:#fff;"></span>
-            <span id="embModalType" style="background:rgba(255,255,255,0.15); font-size:0.75rem; padding:2px 8px; border-radius:var(--radius-full); color:#fde047; font-weight:700;"></span>
+            <span id="embModalCountry" style="font-weight:700; font-size:1.1rem; color:#fff;"></span>
+            <span id="embModalType" style="background:rgba(255,255,255,0.15); font-size:0.75rem; padding:2px 8px; border-radius:var(--radius-full); color:#fde047;"></span>
           </div>
-          <h3 id="embModalName" style="font-size:1.25rem; font-weight:900; color:#fff; line-height:1.25;"></h3>
+          <h3 id="embModalName" style="font-size:1.25rem; font-weight:800; color:#fff;"></h3>
         </div>
         <button class="modal-close-btn" onclick="closeEmbassyModal()" aria-label="Close">✕</button>
       </div>
 
-      <!-- INTERACTIVE TABS -->
-      <div class="modal-tab-bar">
-        <button class="modal-tab-btn active" id="embTabBtn-overview" onclick="switchEmbassyTab('overview')">🏢 Mission Dossier</button>
-        <button class="modal-tab-btn" id="embTabBtn-emergency" onclick="switchEmbassyTab('emergency')">🚨 24×7 Distress Helpline</button>
-        <button class="modal-tab-btn" id="embTabBtn-services" onclick="switchEmbassyTab('services')">📜 Consular & Visa Services</button>
-      </div>
+      <div class="modal-body">
+        <div style="background:#f1f5f9; padding:12px 16px; border-radius:var(--radius-md); border-left:4px solid var(--primary-navy);">
+          <div style="font-size:0.8rem; color:var(--text-muted); font-weight:700; text-transform:uppercase;">Head of Mission / Representative</div>
+          <div id="embModalHom" style="font-size:1.05rem; font-weight:800; color:var(--primary-navy); margin-top:2px;"></div>
+        </div>
 
-      <div class="modal-body" id="embassyModalBody">
-        <!-- Rendered via JS -->
-      </div>
+        <div style="background:#fef2f2; border:1px solid #fecaca; padding:12px 16px; border-radius:var(--radius-md);">
+          <div style="font-size:0.8rem; color:#991b1b; font-weight:800; text-transform:uppercase;">🚨 24×7 Emergency Helpline for Indians in Distress</div>
+          <div id="embModalEmergency" style="margin-top:6px;"></div>
+        </div>
 
-      <div class="modal-footer">
-        <button class="header-cta-btn" onclick="copyEmbassyDetails()" style="flex:1; justify-content:center; padding:10px 14px; font-size:0.86rem;">
-          📋 Copy Contacts
-        </button>
-        <button class="header-cta-btn" onclick="shareEmbassyDossier()" style="background:#046A38; flex:1; justify-content:center; padding:10px 14px; font-size:0.86rem;">
-          📤 Share Mission
-        </button>
-        <a id="embModalWebBtn" href="#" target="_blank" rel="noopener" class="header-cta-btn" style="background:var(--primary-navy); flex:1.2; justify-content:center; padding:10px 14px; font-size:0.86rem;">
-          🌐 Official Website ↗
-        </a>
-      </div>
-    </div>
-  </div>
+        <div>
+          <div style="font-size:0.85rem; font-weight:800; color:var(--primary-navy); margin-bottom:6px;">📍 Chancery Physical Address</div>
+          <p id="embModalAddress" style="font-size:0.88rem; color:#334155; line-height:1.5;"></p>
+        </div>
 
-  <!-- FLOATING 'WHAT'S COMING NEXT' INTERACTIVE RADAR -->
-  <div class="next-scroll-dock" id="nextScrollDock">
-    <div class="next-dock-card" onclick="scrollToNextSection()" title="Click to scroll to next section">
-      <div class="next-dock-ring-box">
-        <svg class="next-dock-ring" width="36" height="36" viewBox="0 0 36 36">
-          <circle class="next-dock-circle-bg" stroke-width="3.5" fill="none" r="14" cx="18" cy="18"/>
-          <circle class="next-dock-circle-val" id="dockProgressCircle" stroke-width="3.5" stroke-dasharray="87.96" stroke-dashoffset="87.96" fill="none" r="14" cx="18" cy="18"/>
-        </svg>
-        <span class="next-dock-arrow">↓</span>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+          <div>
+            <div style="font-size:0.85rem; font-weight:800; color:var(--primary-navy); margin-bottom:4px;">📞 Telephone Lines</div>
+            <div id="embModalPhones" style="display:flex; flex-direction:column; gap:4px;"></div>
+          </div>
+          <div>
+            <div style="font-size:0.85rem; font-weight:800; color:var(--primary-navy); margin-bottom:4px;">✉️ Official Email</div>
+            <div id="embModalEmail"></div>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-size:0.85rem; font-weight:800; color:var(--primary-navy); margin-bottom:6px;">📜 Consular Services Offered</div>
+          <div id="embModalServices" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
+        </div>
+
+        <div style="display:flex; gap:10px; margin-top:10px; padding-top:14px; border-top:1px solid var(--border-light);">
+          <button class="header-cta-btn" onclick="copyEmbassyDetails()" style="flex:1; justify-content:center; padding:10px; font-size:0.88rem;">
+            📋 Copy Contact Details
+          </button>
+          <a id="embModalWebBtn" href="#" target="_blank" rel="noopener" class="header-cta-btn" style="background:var(--primary-navy); flex:1; justify-content:center; padding:10px; font-size:0.88rem;">
+            🌐 Official Website ↗
+          </a>
+        </div>
       </div>
-      <div class="next-dock-info">
-        <span class="next-dock-sub" id="nextDockSub">UP NEXT</span>
-        <span class="next-dock-target" id="nextDockTitle">Global NRI News Desk</span>
-      </div>
-      <div class="next-dock-chevron">➔</div>
     </div>
   </div>
 
@@ -2612,6 +2522,16 @@ html = f"""<!DOCTYPE html>
 
   <div class="toast-pill" id="toastPill">Notification message</div>
 
+  <!-- WHAT'S COMING NEXT INTERACTIVE SCROLL PILL -->
+  <div id="whatsNextPill" class="whats-next-floating-pill" onclick="scrollToNextSection()" role="button" aria-label="Scroll to next section">
+    <div class="pill-pulse-dot"></div>
+    <div class="pill-text-wrap">
+      <span class="pill-label">COMING NEXT</span>
+      <span class="pill-target" id="whatsNextTargetName">⚡ Breaking News</span>
+    </div>
+    <span class="pill-arrow-icon" id="whatsNextArrow">↓</span>
+  </div>
+
   <script>
     const EMBEDDED_NEWS = {news_json_str};
     const EMBEDDED_ASSOC = {assoc_json_str};
@@ -2677,7 +2597,9 @@ html = f"""<!DOCTYPE html>
       initDirectoryEngine();
       initEmbassyEngine();
       syncNewsFromApi();
-      updateScrollRadar();
+      initScrollReveal();
+      updateWhatsNextPill();
+      window.addEventListener('scroll', updateWhatsNextPill, {{ passive: true }});
 
       const newsSearchInput = document.getElementById('newsSearchInput');
       if (newsSearchInput) {{
@@ -2962,11 +2884,8 @@ html = f"""<!DOCTYPE html>
 
             <div class="country-column-body">
               ${{items.map(a => `
-                <div class="assoc-mini-card" onclick="openAssociationModal('${{(a.id || a.name).replace(/'/g, "\\'")}}')" style="cursor:pointer;" title="Click to view detailed community dossier">
-                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
-                    <div class="assoc-mini-cat">${{a.category}}</div>
-                    <span style="font-size:0.72rem; color:var(--saffron); font-weight:700;">Dossier ↗</span>
-                  </div>
+                <div class="assoc-mini-card">
+                  <div class="assoc-mini-cat">${{a.category}}</div>
                   <div class="assoc-mini-name">${{a.name}}</div>
                   
                   <div class="assoc-mini-detail">
@@ -2988,8 +2907,7 @@ html = f"""<!DOCTYPE html>
                     </div>
                   ` : ''}}
 
-                  <div class="assoc-actions-row" onclick="event.stopPropagation()">
-                    <button onclick="openAssociationModal('${{(a.id || a.name).replace(/'/g, "\\'")}}')" class="btn-action-sm btn-phone" style="background:var(--primary-navy); color:#fff; border-color:var(--primary-navy);">📄 View Dossier</button>
+                  <div class="assoc-actions-row">
                     ${{a.phones && a.phones.length > 0 ? `
                       <a href="tel:${{a.phones[0]}}" class="btn-action-sm btn-phone">📞 Call</a>
                     ` : ''}}
@@ -3014,15 +2932,14 @@ html = f"""<!DOCTYPE html>
       const grid = document.getElementById('directoryGridView');
       if (!grid) return;
       grid.innerHTML = list.map(a => `
-        <div class="assoc-mini-card" onclick="openAssociationModal('${{(a.id || a.name).replace(/'/g, "\\'")}}')" style="background:#ffffff; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.06); padding:20px; cursor:pointer;" title="Click to view detailed community dossier">
+        <div class="assoc-mini-card" style="background:#ffffff; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.06); padding:20px;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
             <span style="font-size:1.3rem;">${{a.flag}}</span>
             <span class="assoc-mini-cat">${{a.category}}</span>
           </div>
           <h4 style="font-size:1.05rem; font-weight:800; color:var(--primary-navy); margin-bottom:6px;">${{a.name}}</h4>
           <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:12px;">📍 ${{a.city}}, ${{a.country}}</p>
-          <div class="assoc-actions-row" onclick="event.stopPropagation()">
-            <button onclick="openAssociationModal('${{(a.id || a.name).replace(/'/g, "\\'")}}')" class="btn-action-sm btn-phone" style="background:var(--primary-navy); color:#fff; border-color:var(--primary-navy);">📄 View Dossier</button>
+          <div class="assoc-actions-row">
             ${{a.phones && a.phones.length > 0 ? `<a href="tel:${{a.phones[0]}}" class="btn-action-sm btn-phone">📞 Call</a>` : ''}}
             ${{a.emails && a.emails.length > 0 ? `<a href="mailto:${{a.emails[0]}}" class="btn-action-sm btn-email">✉️ Email</a>` : ''}}
             ${{a.website ? `<a href="${{a.website}}" target="_blank" rel="noopener" class="btn-action-sm btn-web">🌐 Website</a>` : ''}}
@@ -3050,7 +2967,6 @@ html = f"""<!DOCTYPE html>
             ${{a.emails && a.emails.length > 0 ? `<div>✉️ ${{a.emails[0]}}</div>` : ''}}
           </td>
           <td style="text-align:right;">
-            <button onclick="openAssociationModal('${{(a.id || a.name).replace(/'/g, "\\'")}}')" class="btn-action-sm btn-phone" style="background:var(--primary-navy); color:#fff; display:inline-block; margin-right:4px;">📄 Dossier</button>
             ${{a.website ? `<a href="${{a.website}}" target="_blank" rel="noopener" class="btn-action-sm btn-web" style="display:inline-block;">🌐 Web ↗</a>` : '—'}}
           </td>
         </tr>
@@ -3208,204 +3124,6 @@ html = f"""<!DOCTYPE html>
       }}).join('');
     }}
 
-    /* ========================================================================
-       EQUAL-SIZED & INTERACTIVE MODAL ENGINES: EMBASSY & COMMUNITY
-       ======================================================================== */
-    let currentModalEmbassy = null;
-    let activeEmbassyTab = 'overview';
-    let currentModalAssoc = null;
-    let activeAssocTab = 'profile';
-
-    /* --- OVERSEAS INDIAN COMMUNITY MODAL ENGINE --- */
-    function openAssociationModal(identifier) {{
-      let item = ASSOCIATIONS_DATA.find(a => (a.id && a.id === identifier) || a.name === identifier);
-      if (!item) {{
-        item = ASSOCIATIONS_DATA.find(a => a.name.toLowerCase().includes(identifier.toLowerCase()));
-      }}
-      if (!item) return;
-
-      currentModalAssoc = item;
-      document.getElementById('assocModalFlag').innerText = item.flag || '🇮🇳';
-      document.getElementById('assocModalCountry').innerText = item.country + (item.city ? ' • ' + item.city : '');
-      document.getElementById('assocModalCategory').innerText = (item.category || 'COMMUNITY ORGANIZATION').toUpperCase();
-      document.getElementById('assocModalName').innerText = item.name;
-
-      const webBtn = document.getElementById('assocModalWebBtn');
-      if (webBtn) {{
-        if (item.website) {{
-          webBtn.href = item.website;
-          webBtn.style.display = 'inline-flex';
-        }} else {{
-          webBtn.style.display = 'none';
-        }}
-      }}
-
-      switchAssocTab('profile');
-
-      const modal = document.getElementById('associationModal');
-      modal.classList.add('active');
-      modal.setAttribute('aria-hidden', 'false');
-    }}
-
-    function closeAssociationModal() {{
-      const modal = document.getElementById('associationModal');
-      modal.classList.remove('active');
-      modal.setAttribute('aria-hidden', 'true');
-      currentModalAssoc = null;
-    }}
-
-    function switchAssocTab(tab) {{
-      activeAssocTab = tab;
-      document.querySelectorAll('#associationModal .modal-tab-btn').forEach(b => b.classList.remove('active'));
-      const activeBtn = document.getElementById('assocTabBtn-' + tab);
-      if (activeBtn) activeBtn.classList.add('active');
-
-      renderAssocTabContent(tab);
-    }}
-
-    function renderAssocTabContent(tab) {{
-      const body = document.getElementById('assocModalBody');
-      if (!body || !currentModalAssoc) return;
-      const a = currentModalAssoc;
-
-      if (tab === 'profile') {{
-        body.innerHTML = `
-          <div style="background:#f1f5f9; padding:14px 18px; border-radius:var(--radius-md); border-left:4px solid var(--primary-navy);">
-            <div style="font-size:0.75rem; color:var(--text-muted); font-weight:800; text-transform:uppercase; letter-spacing:0.05em;">Community Organization Focus</div>
-            <div style="font-size:1.1rem; font-weight:800; color:var(--primary-navy); margin-top:3px;">${{a.category || 'General Indian Diaspora Association'}}</div>
-            <div style="font-size:0.86rem; color:#475569; margin-top:4px;">Serving the Indian diaspora community across ${{a.city ? a.city + ', ' : ''}}${{a.country}}.</div>
-          </div>
-
-          <div>
-            <div style="font-size:0.85rem; font-weight:800; color:var(--primary-navy); margin-bottom:6px;">📍 Registered Secretariat & Address</div>
-            <p style="font-size:0.92rem; color:#334155; line-height:1.6; background:#fff; border:1px solid var(--border-light); padding:12px 16px; border-radius:var(--radius-md);">
-              ${{a.address || 'Address registered on diplomatic file with the High Commission / Embassy of India.'}}
-            </p>
-          </div>
-
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
-            <div style="background:#fff; border:1px solid var(--border-light); padding:12px 14px; border-radius:var(--radius-md);">
-              <div style="font-size:0.75rem; color:var(--text-muted); font-weight:800; text-transform:uppercase;">Registration Jurisdiction</div>
-              <div style="font-weight:700; color:var(--primary-navy); margin-top:2px; font-size:0.9rem;">${{a.country}}</div>
-            </div>
-            <div style="background:#fff; border:1px solid var(--border-light); padding:12px 14px; border-radius:var(--radius-md);">
-              <div style="font-size:0.75rem; color:var(--text-muted); font-weight:800; text-transform:uppercase;">Verification Status</div>
-              <div style="font-weight:700; color:var(--emerald-green); margin-top:2px; font-size:0.9rem;">🟢 Verified Diaspora Body</div>
-            </div>
-          </div>
-        `;
-      }} else if (tab === 'leaders') {{
-        const leaders = a.office_bearers || [];
-        if (leaders.length === 0) {{
-          body.innerHTML = `
-            <div style="text-align:center; padding:36px 20px; color:var(--text-muted);">
-              <div style="font-size:2.4rem; margin-bottom:8px;">👥</div>
-              <div style="font-weight:700; font-size:1rem; color:var(--primary-navy);">Executive committee details registered on file.</div>
-              <div style="font-size:0.85rem; margin-top:4px;">Official leadership registered with the High Commission / Embassy of India.</div>
-            </div>
-          `;
-          return;
-        }}
-        body.innerHTML = `
-          <div style="font-size:0.8rem; font-weight:800; color:var(--text-muted); text-transform:uppercase; margin-bottom:4px;">
-            Elected Executive Council & Representatives (${{leaders.length}})
-          </div>
-          <div style="display:flex; flex-direction:column; gap:10px;">
-            ${{leaders.map(l => `
-              <div style="display:flex; align-items:center; justify-content:space-between; background:#f8fafc; border:1px solid var(--border-light); padding:12px 16px; border-radius:var(--radius-md);">
-                <div style="display:flex; align-items:center; gap:12px;">
-                  <div style="width:38px; height:38px; border-radius:50%; background:var(--saffron-subtle); color:var(--saffron); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:1.1rem;">
-                    👤
-                  </div>
-                  <div>
-                    <div style="font-weight:800; color:var(--primary-navy); font-size:0.95rem;">${{l.name}}</div>
-                    <div style="font-size:0.78rem; color:var(--text-muted);">${{l.email || 'Official Directory Registered'}}</div>
-                  </div>
-                </div>
-                <span style="background:var(--primary-navy); color:#fff; font-size:0.75rem; font-weight:700; padding:4px 10px; border-radius:var(--radius-full);">
-                  ${{l.role || 'Executive Member'}}
-                </span>
-              </div>
-            `).join('')}}
-          </div>
-        `;
-      }} else if (tab === 'contact') {{
-        const phones = a.phones || [];
-        const emails = a.emails || [];
-        body.innerHTML = `
-          <div style="display:flex; flex-direction:column; gap:14px;">
-            <div style="background:#fff; border:1px solid var(--border-light); padding:16px; border-radius:var(--radius-md);">
-              <div style="font-size:0.82rem; font-weight:800; color:var(--primary-navy); margin-bottom:8px;">📞 Telephonic Contact Lines</div>
-              ${{phones.length > 0 ? phones.map(p => `
-                <div style="display:flex; align-items:center; justify-content:space-between; padding:8px 0; border-bottom:1px solid #f1f5f9;">
-                  <span style="font-weight:700; color:#334155; font-size:0.95rem;">${{p}}</span>
-                  <a href="tel:${{p}}" class="btn-action-sm btn-phone" style="padding:6px 14px;">📞 Dial Call</a>
-                </div>
-              `).join('') : '<div style="color:var(--text-muted); font-size:0.88rem;">No direct telephone published. Please utilize official email below.</div>'}}
-            </div>
-
-            <div style="background:#fff; border:1px solid var(--border-light); padding:16px; border-radius:var(--radius-md);">
-              <div style="font-size:0.82rem; font-weight:800; color:var(--primary-navy); margin-bottom:8px;">✉️ Official Correspondence Emails</div>
-              ${{emails.length > 0 ? emails.map(em => `
-                <div style="display:flex; align-items:center; justify-content:space-between; padding:8px 0; border-bottom:1px solid #f1f5f9;">
-                  <span style="font-weight:700; color:#1d4ed8; font-size:0.92rem;">${{em}}</span>
-                  <a href="mailto:${{em}}" class="btn-action-sm btn-email" style="padding:6px 14px;">✉️ Write Email</a>
-                </div>
-              `).join('') : '<div style="color:var(--text-muted); font-size:0.88rem;">Direct correspondence routing through diaspora desk.</div>'}}
-            </div>
-
-            ${{a.website ? `
-              <div style="background:#f8fafc; border:1px solid var(--border-light); padding:14px 16px; border-radius:var(--radius-md); display:flex; align-items:center; justify-content:space-between;">
-                <div>
-                  <div style="font-size:0.75rem; color:var(--text-muted); font-weight:800; text-transform:uppercase;">Official Web Portal</div>
-                  <div style="font-weight:700; color:var(--primary-navy); font-size:0.88rem; max-width:280px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${{a.website}}</div>
-                </div>
-                <a href="${{a.website}}" target="_blank" rel="noopener" class="btn-action-sm btn-web" style="padding:6px 14px;">🌐 Launch Portal ↗</a>
-              </div>
-            ` : ''}}
-          </div>
-        `;
-      }}
-    }}
-
-    function copyAssocDetails() {{
-      if (!currentModalAssoc) return;
-      const a = currentModalAssoc;
-      const text = [
-        '--- OVERSEAS INDIAN COMMUNITY DOSSIER ---',
-        a.name,
-        'Country: ' + a.country + (a.city ? ' (' + a.city + ')' : ''),
-        'Category: ' + (a.category || 'General Community Association'),
-        'Address: ' + (a.address || 'On Diplomatic File'),
-        'Phones: ' + (a.phones || []).join(', '),
-        'Emails: ' + (a.emails || []).join(', '),
-        'Website: ' + (a.website || 'N/A'),
-        'Source: NRI.news Global Indian Diaspora Directory'
-      ].join('\\n');
-
-      navigator.clipboard.writeText(text).then(() => {{
-        showToast('Community organization dossier copied to clipboard!');
-      }}).catch(() => {{
-        showToast('Dossier copied!');
-      }});
-    }}
-
-    function shareAssocDossier() {{
-      if (!currentModalAssoc) return;
-      const a = currentModalAssoc;
-      const shareData = {{
-        title: a.name + ' | NRI.news Diaspora Directory',
-        text: `${{a.name}} in ${{a.country}}. Connect with verified Indian community organizations on NRI.news:`,
-        url: window.location.href.split('#')[0] + '#directory'
-      }};
-      if (navigator.share) {{
-        navigator.share(shareData).catch(() => {{}});
-      }} else {{
-        copyAssocDetails();
-      }}
-    }}
-
-    /* --- INDIAN EMBASSY MODAL ENGINE --- */
     function openEmbassyModal(id) {{
       const item = EMBASSIES_DATA.find(e => e.id === id);
       if (!item) return;
@@ -3415,18 +3133,35 @@ html = f"""<!DOCTYPE html>
       document.getElementById('embModalCountry').innerText = item.country;
       document.getElementById('embModalType').innerText = item.is_honorary ? 'HONORARY CONSULATE' : item.mission_type.toUpperCase();
       document.getElementById('embModalName').innerText = item.mission_name;
+      document.getElementById('embModalHom').innerText = item.head_of_mission;
+      document.getElementById('embModalAddress').innerText = item.address;
+
+      document.getElementById('embModalEmergency').innerHTML = `
+        <a href="tel:${{item.emergency_helpline.split('/')[0].trim()}}" style="color:#b91c1c; font-weight:800; font-size:1.1rem; text-decoration:underline;">
+          📞 ${{item.emergency_helpline}}
+        </a>
+      `;
+
+      document.getElementById('embModalPhones').innerHTML = (item.phone_numbers || []).map(p => `
+        <a href="tel:${{p}}" style="color:var(--emerald-green); font-weight:700; text-decoration:none;">
+          📞 ${{p}}
+        </a>
+      `).join('');
+
+      document.getElementById('embModalEmail').innerHTML = `
+        <a href="mailto:${{item.email.split('/')[0].trim()}}" style="color:#1d4ed8; font-weight:700; text-decoration:none;">
+          ✉️ ${{item.email}}
+        </a>
+      `;
+
+      document.getElementById('embModalServices').innerHTML = (item.services || []).map(s => `
+        <span class="embassy-service-pill" style="font-size:0.8rem; padding:4px 10px;">${{s}}</span>
+      `).join('');
 
       const webBtn = document.getElementById('embModalWebBtn');
       if (webBtn) {{
-        if (item.website) {{
-          webBtn.href = item.website;
-          webBtn.style.display = 'inline-flex';
-        }} else {{
-          webBtn.style.display = 'none';
-        }}
+        webBtn.href = item.website || '#';
       }}
-
-      switchEmbassyTab('overview');
 
       const modal = document.getElementById('embassyModal');
       modal.classList.add('active');
@@ -3440,104 +3175,9 @@ html = f"""<!DOCTYPE html>
       currentModalEmbassy = null;
     }}
 
-    function switchEmbassyTab(tab) {{
-      activeEmbassyTab = tab;
-      document.querySelectorAll('#embassyModal .modal-tab-btn').forEach(b => b.classList.remove('active'));
-      const activeBtn = document.getElementById('embTabBtn-' + tab);
-      if (activeBtn) activeBtn.classList.add('active');
-
-      renderEmbassyTabContent(tab);
-    }}
-
-    function renderEmbassyTabContent(tab) {{
-      const body = document.getElementById('embassyModalBody');
-      if (!body || !currentModalEmbassy) return;
-      const item = currentModalEmbassy;
-
-      if (tab === 'overview') {{
-        body.innerHTML = `
-          <div style="background:#f1f5f9; padding:14px 18px; border-radius:var(--radius-md); border-left:4px solid var(--primary-navy);">
-            <div style="font-size:0.75rem; color:var(--text-muted); font-weight:800; text-transform:uppercase; letter-spacing:0.05em;">Head of Diplomatic Mission</div>
-            <div style="font-size:1.15rem; font-weight:900; color:var(--primary-navy); margin-top:2px;">${{item.head_of_mission}}</div>
-            <div style="font-size:0.85rem; color:var(--text-muted); margin-top:2px;">Ambassador / High Commissioner Extraordinary and Plenipotentiary</div>
-          </div>
-
-          <div>
-            <div style="font-size:0.85rem; font-weight:800; color:var(--primary-navy); margin-bottom:6px;">📍 Chancery Physical Address</div>
-            <p style="font-size:0.92rem; color:#334155; line-height:1.6; background:#fff; border:1px solid var(--border-light); padding:12px 16px; border-radius:var(--radius-md);">
-              ${{item.address}}
-            </p>
-          </div>
-
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
-            <div style="background:#fff; border:1px solid var(--border-light); padding:12px 14px; border-radius:var(--radius-md);">
-              <div style="font-size:0.75rem; color:var(--text-muted); font-weight:800; text-transform:uppercase;">Host Country & City</div>
-              <div style="font-weight:700; color:var(--primary-navy); margin-top:2px; font-size:0.9rem;">${{item.country}} (${{item.city}})</div>
-            </div>
-            <div style="background:#fff; border:1px solid var(--border-light); padding:12px 14px; border-radius:var(--radius-md);">
-              <div style="font-size:0.75rem; color:var(--text-muted); font-weight:800; text-transform:uppercase;">Mission Status</div>
-              <div style="font-weight:700; color:var(--primary-navy); margin-top:2px; font-size:0.9rem;">${{item.is_honorary ? 'Consulate (Honorary)' : 'Resident Diplomatic Mission'}}</div>
-            </div>
-          </div>
-        `;
-      }} else if (tab === 'emergency') {{
-        body.innerHTML = `
-          <div style="background:#fef2f2; border:1.5px solid #fecaca; padding:16px 20px; border-radius:var(--radius-md);">
-            <div style="font-size:0.8rem; color:#991b1b; font-weight:800; text-transform:uppercase; letter-spacing:0.05em;">🚨 24×7 MEA Emergency Line for Overseas Indians in Distress</div>
-            <div style="margin-top:10px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
-              <span style="font-size:1.3rem; font-weight:900; color:#b91c1c;">${{item.emergency_helpline}}</span>
-              <a href="tel:${{item.emergency_helpline.split('/')[0].trim()}}" class="btn-action-sm btn-phone" style="background:#dc2626; color:#fff; font-size:0.9rem; padding:8px 18px;">
-                📞 Direct SOS Call
-              </a>
-            </div>
-            <div style="font-size:0.82rem; color:#7f1d1d; margin-top:8px;">
-              * Dedicated exclusively for acute consular emergencies: loss of travel documents, accidents, arrests, or mortal remains repatriation.
-            </div>
-          </div>
-
-          <div style="background:#fff; border:1px solid var(--border-light); padding:16px; border-radius:var(--radius-md); margin-top:4px;">
-            <div style="font-size:0.85rem; font-weight:800; color:var(--primary-navy); margin-bottom:8px;">Global MEA Control Desk Helplines</div>
-            <div style="font-size:0.88rem; color:#334155; line-height:1.6;">
-              <div>Toll-Free within India: <strong>1800 11 3090</strong></div>
-              <div>International Toll Helpline: <strong>+91 11 4050 3090</strong></div>
-              <div>Official Grievance Email: <strong>helpline@mea.gov.in</strong></div>
-            </div>
-          </div>
-        `;
-      }} else if (tab === 'services') {{
-        const phones = item.phone_numbers || [];
-        const services = item.services || [];
-        body.innerHTML = `
-          <div>
-            <div style="font-size:0.82rem; font-weight:800; color:var(--primary-navy); margin-bottom:8px;">📜 Consular & Visa Services Offered</div>
-            <div style="display:flex; flex-wrap:wrap; gap:8px;">
-              ${{services.map(s => `<span class="embassy-service-pill" style="font-size:0.82rem; padding:6px 12px; background:#eff6ff; color:#1e40af; border:1px solid #bfdbfe; font-weight:700;">${{s}}</span>`).join('')}}
-            </div>
-          </div>
-
-          <div style="background:#fff; border:1px solid var(--border-light); padding:16px; border-radius:var(--radius-md); margin-top:6px;">
-            <div style="font-size:0.85rem; font-weight:800; color:var(--primary-navy); margin-bottom:8px;">📞 Chancery Telephones & Official Email</div>
-            <div style="display:flex; flex-direction:column; gap:8px;">
-              ${{phones.map(p => `
-                <div style="display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #f1f5f9; padding-bottom:6px;">
-                  <span style="font-weight:700; color:#334155; font-size:0.9rem;">📞 ${{p}}</span>
-                  <a href="tel:${{p}}" class="btn-action-sm btn-phone" style="padding:4px 12px; font-size:0.8rem;">Call Line</a>
-                </div>
-              `).join('')}}
-              <div style="display:flex; align-items:center; justify-content:space-between; padding-top:4px;">
-                <span style="font-weight:700; color:#1d4ed8; font-size:0.9rem;">✉️ ${{item.email}}</span>
-                <a href="mailto:${{item.email.split('/')[0].trim()}}" class="btn-action-sm btn-email" style="padding:4px 12px; font-size:0.8rem;">Send Email</a>
-              </div>
-            </div>
-          </div>
-        `;
-      }}
-    }}
-
     function copyEmbassyDetails() {{
       if (!currentModalEmbassy) return;
       const text = [
-        '--- DIPLOMATIC MISSION CONTACT DETAILS ---',
         currentModalEmbassy.mission_name,
         'Country: ' + currentModalEmbassy.country + ', City: ' + currentModalEmbassy.city,
         'Head of Mission: ' + currentModalEmbassy.head_of_mission,
@@ -3554,79 +3194,6 @@ html = f"""<!DOCTYPE html>
       }}).catch(() => {{
         showToast('Coordinates copied!');
       }});
-    }}
-
-    function shareEmbassyDossier() {{
-      if (!currentModalEmbassy) return;
-      const e = currentModalEmbassy;
-      const shareData = {{
-        title: e.mission_name + ' | Official Mission Dossier',
-        text: `${{e.mission_name}} (${{e.country}}). Emergency Helpline: ${{e.emergency_helpline}}. Official MEA Directory on NRI.news:`,
-        url: window.location.href.split('#')[0] + '#embassies'
-      }};
-      if (navigator.share) {{
-        navigator.share(shareData).catch(() => {{}});
-      }} else {{
-        copyEmbassyDetails();
-      }}
-    }}
-
-    /* --- INTERACTIVE SCROLL RADAR ENGINE --- */
-    const SECTIONS = [
-      {{ id: 'news', label: 'Top Stories', title: '⚡ Breaking News & Stories' }},
-      {{ id: 'directory', label: 'Community', title: '🌍 Overseas Indian Community' }},
-      {{ id: 'embassies', label: 'Embassies', title: '🏛️ Indian Diplomatic Missions' }},
-      {{ id: 'pbd', label: 'PBD Diaspora', title: '🎖️ Pravasi Bharatiya Divas' }},
-      {{ id: 'emergency', label: 'Consular SOS', title: '🚨 24×7 MEA Consular Help' }}
-    ];
-
-    function updateScrollRadar() {{
-      const scrollY = window.scrollY || window.pageYOffset;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const progress = docHeight > 0 ? Math.min(Math.max(scrollY / docHeight, 0), 1) : 0;
-
-      const circle = document.getElementById('dockProgressCircle');
-      if (circle) {{
-        const circumference = 2 * Math.PI * 14; // ~87.96
-        circle.style.strokeDashoffset = circumference - (progress * circumference);
-      }}
-
-      // Find next upcoming section
-      let nextTarget = null;
-      for (let i = 0; i < SECTIONS.length; i++) {{
-        const sec = document.getElementById(SECTIONS[i].id);
-        if (sec) {{
-          const rect = sec.getBoundingClientRect();
-          if (rect.top > 120) {{
-            nextTarget = SECTIONS[i];
-            break;
-          }}
-        }}
-      }}
-
-      const titleElem = document.getElementById('nextDockTitle');
-      const subElem = document.getElementById('nextDockSub');
-      if (nextTarget) {{
-        if (titleElem) titleElem.innerText = nextTarget.title;
-        if (subElem) subElem.innerText = 'UP NEXT';
-      }} else {{
-        if (titleElem) titleElem.innerText = '⬆️ Return to Top';
-        if (subElem) subElem.innerText = 'EXPLORED';
-      }}
-    }}
-
-    function scrollToNextSection() {{
-      for (let i = 0; i < SECTIONS.length; i++) {{
-        const sec = document.getElementById(SECTIONS[i].id);
-        if (sec) {{
-          const rect = sec.getBoundingClientRect();
-          if (rect.top > 120) {{
-            sec.scrollIntoView({{ behavior: 'smooth', block: 'start' }});
-            return;
-          }}
-        }}
-      }}
-      window.scrollTo({{ top: 0, behavior: 'smooth' }});
     }}
 
     function openEmergencyModal() {{
@@ -3663,24 +3230,111 @@ html = f"""<!DOCTYPE html>
       setTimeout(() => {{ t.style.display = 'none'; }}, 3500);
     }}
 
+    // SECTIONS WATCHER FOR "WHAT'S COMING NEXT" & SCROLL PROGRESS
+    const PAGE_SECTIONS = [
+      {{ id: 'breaking', name: '⚡ Breaking News' }},
+      {{ id: 'news', name: '📰 Global News Desk' }},
+      {{ id: 'directory', name: '🏢 Community Associations' }},
+      {{ id: 'emergency', name: '🚨 24×7 Emergency SOS' }},
+      {{ id: 'embassies', name: '🏛️ Indian Missions Abroad' }},
+      {{ id: 'pbd', name: '🎖️ PBD Diaspora Icons' }},
+      {{ id: 'register', name: '✍️ Register Association' }}
+    ];
+
+    let currentNextSectionIndex = 0;
+
+    function updateWhatsNextPill() {{
+      const scrollPos = window.scrollY + 280;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+
+      // Update progress bar
+      const bar = document.getElementById('scrollProgressBar');
+      if (bar && docHeight > 0) {{
+        const pct = Math.min(1, Math.max(0, window.scrollY / docHeight));
+        bar.style.transform = `scaleX(${{pct}})`;
+      }}
+
+      // If near bottom of the page
+      if (window.scrollY >= docHeight - 160) {{
+        const targetSpan = document.getElementById('whatsNextTargetName');
+        const arrowSpan = document.getElementById('whatsNextArrow');
+        if (targetSpan) targetSpan.innerText = 'Back to Top';
+        if (arrowSpan) arrowSpan.innerText = '↑';
+        currentNextSectionIndex = -1;
+        return;
+      }}
+
+      let nextIndex = 0;
+      for (let i = 0; i < PAGE_SECTIONS.length; i++) {{
+        const secElem = document.getElementById(PAGE_SECTIONS[i].id);
+        if (secElem) {{
+          const top = secElem.offsetTop;
+          if (top > scrollPos) {{
+            nextIndex = i;
+            break;
+          }}
+          if (i === PAGE_SECTIONS.length - 1) {{
+            nextIndex = -1;
+          }}
+        }}
+      }}
+
+      currentNextSectionIndex = nextIndex;
+      const targetSpan = document.getElementById('whatsNextTargetName');
+      const arrowSpan = document.getElementById('whatsNextArrow');
+
+      if (targetSpan && arrowSpan) {{
+        if (nextIndex === -1) {{
+          targetSpan.innerText = 'Back to Top';
+          arrowSpan.innerText = '↑';
+        }} else {{
+          targetSpan.innerText = PAGE_SECTIONS[nextIndex].name;
+          arrowSpan.innerText = '↓';
+        }}
+      }}
+    }}
+
+    function scrollToNextSection() {{
+      if (currentNextSectionIndex === -1) {{
+        window.scrollTo({{ top: 0, behavior: 'smooth' }});
+        return;
+      }}
+      const targetSec = PAGE_SECTIONS[currentNextSectionIndex];
+      if (targetSec) {{
+        const elem = document.getElementById(targetSec.id);
+        if (elem) {{
+          elem.scrollIntoView({{ behavior: 'smooth', block: 'start' }});
+        }}
+      }}
+    }}
+
+    // SCROLL REVEAL OBSERVER
+    function initScrollReveal() {{
+      const revealElems = document.querySelectorAll('.section-header-row, .lead-story-card, .news-card, .protocol-card, .sos-helplines-box, .pbd-banner-card, .achiever-card, .form-card-container');
+      revealElems.forEach(el => el.classList.add('scroll-reveal'));
+
+      if ('IntersectionObserver' in window) {{
+        const observer = new IntersectionObserver((entries, obs) => {{
+          entries.forEach(entry => {{
+            if (entry.isIntersecting) {{
+              entry.target.classList.add('in-view');
+              obs.unobserve(entry.target);
+            }}
+          }});
+        }}, {{ threshold: 0.12, rootMargin: '0px 0px -40px 0px' }});
+
+        revealElems.forEach(el => observer.observe(el));
+      }} else {{
+        revealElems.forEach(el => el.classList.add('in-view'));
+      }}
+    }}
+
     window.onclick = function(event) {{
       const embModal = document.getElementById('embassyModal');
-      const assocModal = document.getElementById('associationModal');
       const sosModal = document.getElementById('emergencyModal');
       if (event.target === embModal) closeEmbassyModal();
-      if (event.target === assocModal) closeAssociationModal();
       if (event.target === sosModal) closeEmergencyModal();
     }};
-
-    window.addEventListener('keydown', function(e) {{
-      if (e.key === 'Escape') {{
-        closeEmbassyModal();
-        closeAssociationModal();
-        closeEmergencyModal();
-      }}
-    }});
-
-    window.addEventListener('scroll', updateScrollRadar, {{ passive: true }});
   </script>
 </body>
 </html>

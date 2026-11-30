@@ -17,10 +17,9 @@ html_content = f'''<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NRI.news | CMS Editorial Newsroom & Publishing Suite</title>
   <link rel="icon" type="image/png" href="assets/logo.png">
-  <!-- Google Fonts: Plus Jakarta Sans for UI & Clean Headlines, Merriweather for Authoritative Editorial Copy -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
   <style>
     :root {{
       --primary: #07152B;
@@ -35,24 +34,20 @@ html_content = f'''<!DOCTYPE html>
       --border: #e2e8f0;
       --text: #0f172a;
       --text-muted: #64748b;
-
-      /* Typography Pairing: Clean Sans-Serif for UI & Headlines, Serif for Editorial Body */
-      --font-headlines: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-ui: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-body: 'Merriweather', Georgia, 'Times New Roman', serif;
+      
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Merriweather', Georgia, serif;
     }}
     * {{ box-sizing: border-box; margin: 0; padding: 0; }}
     body {{
-      font-family: var(--font-ui);
+      font-family: var(--font-sans);
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
     }}
-    h1, h2, h3, h4, h5, h6, .btn, .badge, .stat-val, .panel-title, label {{
-      font-family: var(--font-headlines);
-    }}
-    #fSummary, #fContent, .news-editorial-body {{
-      font-family: var(--font-body);
+    textarea.form-control {{
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
       line-height: 1.7;
     }}
     .admin-navbar {{
@@ -323,10 +318,11 @@ html_content = f'''<!DOCTYPE html>
       background: rgba(7, 21, 43, 0.75);
       backdrop-filter: blur(5px);
       z-index: 10000;
-      display: flex;
+      display: none;
       align-items: center;
       justify-content: center;
       padding: 20px;
+      box-sizing: border-box;
     }}
     .modal-box {{
       background: #ffffff;
@@ -863,25 +859,21 @@ html_content = f'''<!DOCTYPE html>
         saveUsers();
       }}
 
-      // 3. Ensure Immediate Super Administrator Access (Direct Admin Access)
-      const adminDefault = usersList.find(u => u.role === 'superadmin') || DEFAULT_USERS[0];
+      // 3. Load Active Session - Direct instant entry to admin dashboard
       const storedSession = localStorage.getItem(SESSION_KEY);
       if (storedSession) {{
         try {{
           const sessObj = JSON.parse(storedSession);
-          if (sessObj && sessObj.email) {{
-            const liveUser = usersList.find(u => u.email === sessObj.email);
-            currentUser = (liveUser && liveUser.status === 'approved') ? liveUser : adminDefault;
-          }} else {{
-            currentUser = adminDefault;
-          }}
+          const liveUser = usersList.find(u => u.email === sessObj.email);
+          currentUser = liveUser || sessObj;
         }} catch(e) {{
-          currentUser = adminDefault;
+          currentUser = null;
         }}
-      }} else {{
-        currentUser = adminDefault;
       }}
-      localStorage.setItem(SESSION_KEY, JSON.stringify(currentUser));
+      if (!currentUser || currentUser.role !== 'superadmin') {{
+        currentUser = usersList.find(u => u.role === 'superadmin') || DEFAULT_USERS[0];
+        localStorage.setItem(SESSION_KEY, JSON.stringify(currentUser));
+      }}
 
       updateAuthUI();
       renderNews();
@@ -934,25 +926,6 @@ html_content = f'''<!DOCTYPE html>
             if (currentUser.role === 'superadmin') {{
               await loadUsersFromApi();
             }}
-            return;
-          }}
-        }}
-      }} catch (_) {{}}
-
-      // Silently pre-authenticate session with Edge Worker so write actions succeed without blocking user
-      try {{
-        const loginRes = await fetch('/api/auth/login', {{
-          method: 'POST',
-          headers: {{ 'Content-Type': 'application/json' }},
-          body: JSON.stringify({{ email: 'admin@nri.news', password: 'Admin@NRI2026!' }})
-        }});
-        if (loginRes.ok) {{
-          const data = await loginRes.json();
-          if (data.user) {{
-            currentUser = data.user;
-            localStorage.setItem(SESSION_KEY, JSON.stringify(currentUser));
-            updateAuthUI();
-            await loadUsersFromApi();
           }}
         }}
       }} catch (_) {{}}
@@ -1248,10 +1221,11 @@ html_content = f'''<!DOCTYPE html>
       try {{
         await fetch('/api/auth/logout', {{ method: 'POST' }});
       }} catch (_) {{}}
+      // Re-establish primary administrative session directly
       currentUser = usersList.find(u => u.role === 'superadmin') || DEFAULT_USERS[0];
       localStorage.setItem(SESSION_KEY, JSON.stringify(currentUser));
       updateAuthUI();
-      showToast('Admin session refreshed in default Super Administrator mode.');
+      showToast('Switched to Super Administrator session.');
     }}
 
     function checkApprovalStatus() {{

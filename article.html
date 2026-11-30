@@ -6,10 +6,10 @@
   <title id="pageTitle">Article Details | NRI.news</title>
   <link rel="icon" type="image/png" href="assets/logo.png">
 
-  <!-- Google Fonts: Pair Plus Jakarta Sans for clean headlines, UI & captions with Merriweather for authoritative body text -->
+  <!-- Google Fonts: Plus Jakarta Sans for clean modern headlines/UI + Merriweather for authoritative body text -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -24,16 +24,12 @@
       --bg-page: #f8fafc;
       --bg-card: #ffffff;
       --border-color: #e2e8f0;
-
-      /* Clean Sans-Serif for Headlines, UI & Captions */
-      --font-headlines: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-ui: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      
+      /* Typography System: Clean Sans-Serif for Headlines & UI, Authoritative Serif for Body Text */
+      --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-
-      /* Authoritative Serif for Body Text */
-      --font-body: 'Merriweather', Georgia, 'Times New Roman', serif;
       --font-serif: 'Merriweather', Georgia, serif;
+      --font-body: 'Merriweather', Georgia, serif;
     }
 
     * {
@@ -43,27 +39,100 @@
     }
 
     body {
-      font-family: var(--font-body);
+      font-family: var(--font-sans);
       background: var(--bg-page);
       color: var(--text-main);
-      line-height: 1.75;
+      line-height: 1.7;
     }
 
-    /* HEADLINES, CLEAN UI, BUTTONS, BADGES, AND CAPTIONS: SANS-SERIF */
-    h1, h2, h3, h4, h5, h6,
-    .brand-title-box, .masthead-logo-title, .article-headline,
-    .brand-link, .brand-text, .site-header,
-    .nav-link, button, .btn, .header-cta-btn, .pill-btn, .action-pill-btn,
-    .tag, .badge, .category-badge, .tab-btn, .filter-pill,
-    label, input, select, textarea,
-    .breadcrumb-row, .article-meta-row, .meta-label, .date-tag, .author-credit, .caption,
-    .stat-val, .stat-lbl, .related-header, .export-card-title {
-      font-family: var(--font-headlines);
+    /* TOP SCROLL PROGRESS BAR */
+    .scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3.5px;
+      width: 100%;
+      background: linear-gradient(90deg, #FF671F 0%, #06038D 50%, #046A38 100%);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      z-index: 99999;
+      pointer-events: none;
+      transition: transform 0.08s linear;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      @supports (animation-timeline: scroll()) {
+        @keyframes grow-scroll-progress {
+          from { transform: scaleX(0); }
+          to { transform: scaleX(1); }
+        }
+        .scroll-progress-bar {
+          animation: grow-scroll-progress auto linear;
+          animation-timeline: scroll();
+        }
+      }
     }
 
-    /* AUTHORITATIVE JOURNALISTIC BODY TEXT: SERIF */
-    p, .article-body-content, .article-summary-lead, .lead-paragraph, blockquote {
-      font-family: var(--font-body);
+    /* NEXT STORY FLOATING SNEAK-PEEK PILL */
+    .next-story-pill {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #07152B;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 9999px;
+      box-shadow: 0 8px 24px rgba(7, 21, 43, 0.28), 0 0 0 2px rgba(255, 103, 31, 0.45);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      cursor: pointer;
+      z-index: 990;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      backdrop-filter: blur(8px);
+      user-select: none;
+    }
+    .next-story-pill:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 12px 30px rgba(7, 21, 43, 0.4), 0 0 0 2px var(--saffron);
+      background: #0A1C38;
+      color: #ffffff;
+    }
+    .next-story-pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #FF671F;
+      animation: nextPulse 2s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes nextPulse {
+      0% { box-shadow: 0 0 0 0 rgba(255, 103, 31, 0.7); }
+      70% { box-shadow: 0 0 0 8px rgba(255, 103, 31, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(255, 103, 31, 0); }
+    }
+    .next-story-info {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+    .next-story-label {
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: #FF8B47;
+      text-transform: uppercase;
+      font-family: var(--font-sans);
+    }
+    .next-story-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #ffffff;
+      max-width: 260px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-family: var(--font-sans);
     }
 
     /* TOP EMERGENCY & PORTAL TICKER */
@@ -262,12 +331,13 @@
       border: 1px solid #fed7aa;
     }
 
-    /* HEADLINE */
+    /* HEADLINE: CLEAN MODERN SANS-SERIF */
     .article-headline {
-      font-family: var(--font-display);
-      font-size: 2.1rem;
+      font-family: var(--font-sans);
+      font-size: 2.3rem;
       font-weight: 800;
-      line-height: 1.32;
+      line-height: 1.28;
+      letter-spacing: -0.02em;
       color: var(--primary);
       margin-bottom: 18px;
     }
@@ -282,6 +352,7 @@
       margin-bottom: 24px;
       border-bottom: 1px solid var(--border-color);
       flex-wrap: wrap;
+      font-family: var(--font-sans);
     }
     .byline-left {
       display: flex;
@@ -306,30 +377,32 @@
       gap: 4px;
     }
 
-    /* ARTICLE SUMMARY LEAD BOX */
+    /* ARTICLE SUMMARY LEAD BOX: AUTHORITATIVE SERIF */
     .article-summary-box {
       background: #fff8f0;
       border-left: 5px solid var(--saffron);
-      padding: 18px 24px;
+      padding: 20px 26px;
       border-radius: 0 10px 10px 0;
-      margin-bottom: 28px;
-      font-size: 1.15rem;
-      line-height: 1.7;
+      margin-bottom: 30px;
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      line-height: 1.78;
       color: #1f2937;
-      font-weight: 600;
+      font-weight: 500;
+      font-style: italic;
     }
 
-    /* ARTICLE BODY */
+    /* ARTICLE BODY: AUTHORITATIVE SERIF */
     .article-body-content {
       font-family: var(--font-serif);
-      font-size: 1.08rem;
-      line-height: 1.85;
+      font-size: 1.12rem;
+      line-height: 1.88;
       color: #1e293b;
       margin-bottom: 36px;
     }
     .article-body-content p {
-      margin-bottom: 18px;
-      text-align: justify;
+      margin-bottom: 22px;
+      text-align: left;
     }
     .article-body-content p:last-child {
       margin-bottom: 0;
@@ -607,6 +680,8 @@
   </style>
 </head>
 <body>
+  <!-- TOP SCROLL PROGRESS BAR -->
+  <div id="scrollProgressBar" class="scroll-progress-bar" aria-hidden="true"></div>
 
   <!-- TOP EMERGENCY BAR -->
   <div class="top-emergency-bar">
@@ -765,6 +840,16 @@
   </footer>
 
   <div class="toast-pill" id="toastPill">Notification message</div>
+
+  <!-- NEXT STORY FLOATING SNEAK-PEEK PILL -->
+  <a id="nextStoryPill" href="#" class="next-story-pill" style="display:none;" aria-label="Read next story">
+    <div class="next-story-pulse-dot"></div>
+    <div class="next-story-info">
+      <span class="next-story-label">NEXT STORY</span>
+      <span class="next-story-title" id="nextStoryPillTitle">Loading next dispatch...</span>
+    </div>
+    <span style="font-size:1.1rem; color:#FFDBBB; font-weight:900;">➔</span>
+  </a>
   <canvas id="exportCanvas" style="display:none;"></canvas>
 
   <script>
@@ -901,6 +986,16 @@
         `;
       });
       relatedGrid.innerHTML = html;
+
+      // Next story sneak-peek interactive pill
+      const nextStory = allNews.find(n => n.id !== currentArticle.id);
+      const nextPill = document.getElementById('nextStoryPill');
+      const nextTitle = document.getElementById('nextStoryPillTitle');
+      if (nextStory && nextPill && nextTitle) {
+        nextPill.href = `article.html?id=${nextStory.id}`;
+        nextTitle.innerText = nextStory.title;
+        nextPill.style.display = 'flex';
+      }
     }
 
     function getShareUrl() {
@@ -1144,9 +1239,20 @@
       setTimeout(() => { elem.style.display = 'none'; }, 3000);
     }
 
+    function updateArticleScrollProgress() {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const bar = document.getElementById('scrollProgressBar');
+      if (bar && docHeight > 0) {
+        const pct = Math.min(1, Math.max(0, window.scrollY / docHeight));
+        bar.style.transform = `scaleX(${pct})`;
+      }
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
       loadArticle();
       syncArticleFromApi();
+      updateArticleScrollProgress();
+      window.addEventListener('scroll', updateArticleScrollProgress, { passive: true });
     });
   </script>
 </body>
