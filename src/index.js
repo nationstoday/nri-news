@@ -1,13 +1,15 @@
 /**
  * NRI.news Cloudflare Worker & Edge Gateway
- * 
+ *
  * Serves:
  *  - Edge REST APIs:
  *    • Public Read: /api/news, /api/associations, /api/embassies, /api/health
  *    • Authentication: /api/auth/login, /api/auth/logout, /api/auth/me, /api/auth/register
  *    • News Editorial CRUD: POST /api/news, PUT /api/news/:id, DELETE /api/news/:id
  *    • User & Approvals: /api/users, /api/users/:id/approve, /api/users/:id/suspend
- *  - Cloudflare Static Assets: index.html, article.html, admin.html, assets/
+ *    • Workers AI (Feature 4-6): /api/ai/assistant, /api/ai/ask-article, /api/ai/briefing
+ *    • Subscriptions: POST /api/subscriptions/activate
+ *  - Cloudflare Static Assets: index.html, article.html, admin.html, reader.html, assets/
  */
 
 import { handleOptions, jsonResponse, errorResponse } from './utils/response.js';
@@ -23,6 +25,7 @@ import { handleGetAssociations } from './api/associations.js';
 import { handleGetEmbassies } from './api/embassies.js';
 import { handleLogin, handleLogout, handleGetMe, handleRegister } from './api/auth.js';
 import { handleGetUsers, handleApproveUser, handleSuspendUser, handleDeleteUser } from './api/users.js';
+import { handleAIAssistant, handleAskArticle, handleAIBriefing, handleSubscriptionActivate } from './api/ai.js';
 
 export default {
   async fetch(request, env, ctx) {
@@ -53,6 +56,22 @@ export default {
           edge_time: new Date().toISOString()
         });
       }
+
+      // ── WORKERS AI ROUTES (Feature 4, 5, 6) ─────────────────────────────────
+      // These do NOT require env.DB — placed before the DB guard intentionally.
+      if (url.pathname === '/api/ai/assistant' && request.method === 'POST') {
+        return handleAIAssistant(request, env);
+      }
+      if (url.pathname === '/api/ai/ask-article' && request.method === 'POST') {
+        return handleAskArticle(request, env);
+      }
+      if (url.pathname === '/api/ai/briefing' && request.method === 'POST') {
+        return handleAIBriefing(request, env);
+      }
+      if (url.pathname === '/api/subscriptions/activate' && request.method === 'POST') {
+        return handleSubscriptionActivate(request, env);
+      }
+      // ─────────────────────────────────────────────────────────────────────────
 
       // Ensure database is available for all dynamic /api/ routes
       if (!env.DB) {

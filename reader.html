@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account | NRI.news</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&family=Merriweather:ital,wght@0,400;0,700&display=swap" rel="stylesheet">
+  <script src="nri-auth.js"></script>
+  <!-- Razorpay SDK -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+  <style>
+    :root {
+      --primary: #07152B;
+      --saffron: #FF671F;
+      --saffron-dark: #e0530e;
+      --green: #046A38;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --font-sans: 'Inter', -apple-system, sans-serif;
+      --font-display: 'Cinzel', serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-sans); background: var(--bg); color: var(--text); line-height: 1.6; }
+
+    /* TOP BAR */
+    .top-bar {
+      background: linear-gradient(90deg, #991b1b 0%, #dc2626 50%, #991b1b 100%);
+      color: #fff; font-size: 0.82rem; padding: 6px 20px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .top-bar a { color: #fff; text-decoration: underline; font-weight: 700; }
+
+    /* HEADER */
+    .site-header {
+      background: #fff; border-bottom: 2px solid var(--border);
+      position: sticky; top: 0; z-index: 999;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .header-inner {
+      max-width: 1280px; margin: 0 auto; padding: 12px 24px;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    }
+    .brand-link {
+      display: flex; align-items: center; gap: 12px;
+      text-decoration: none; color: inherit;
+    }
+    .brand-link h1 {
+      font-family: var(--font-display); font-size: 1.8rem; font-weight: 900;
+      color: var(--primary); letter-spacing: -0.5px; line-height: 1;
+    }
+    .brand-link h1 span { color: var(--saffron); }
+    .brand-link p { font-size: 0.7rem; color: var(--text-muted); font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn-nav {
+      padding: 7px 14px; border-radius: 8px; text-decoration: none; font-weight: 700;
+      font-size: 0.86rem; border: 1px solid var(--border); color: var(--primary);
+      background: #f1f5f9; transition: all 0.2s; cursor: pointer; font-family: inherit;
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    .btn-nav:hover { background: #e2e8f0; }
+    .btn-logout { color: #dc2626; border-color: #fecaca; background: #fef2f2; }
+    .btn-logout:hover { background: #fee2e2; }
+
+    /* PAGE LAYOUT */
+    .page-container {
+      max-width: 1100px; margin: 32px auto; padding: 0 20px;
+      display: grid; grid-template-columns: 240px 1fr; gap: 24px;
+    }
+    @media (max-width: 768px) {
+      .page-container { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+
+    /* SIDEBAR */
+    .sidebar {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 20px; height: fit-content; position: sticky; top: 90px;
+    }
+    .sidebar-avatar {
+      width: 64px; height: 64px; border-radius: 50%;
+      background: linear-gradient(135deg, #FF671F, #07152B);
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 1.6rem; font-weight: 800; margin: 0 auto 12px;
+    }
+    .sidebar-name { text-align: center; font-weight: 800; font-size: 1rem; color: var(--primary); }
+    .sidebar-email { text-align: center; font-size: 0.8rem; color: var(--text-muted); margin-bottom: 16px; }
+    .plan-badge {
+      text-align: center; padding: 6px 12px; border-radius: 9999px; font-size: 0.8rem;
+      font-weight: 800; letter-spacing: 0.5px; margin-bottom: 20px; display: block;
+    }
+    .plan-free { background: #f1f5f9; color: #64748b; }
+    .plan-premium { background: linear-gradient(135deg, #FF671F, #e0530e); color: #fff; }
+
+    .sidebar-menu { list-style: none; }
+    .sidebar-menu li { margin-bottom: 2px; }
+    .sidebar-menu a {
+      display: flex; align-items: center; gap: 8px; padding: 9px 12px;
+      border-radius: 8px; text-decoration: none; color: var(--text-muted);
+      font-weight: 600; font-size: 0.88rem; transition: all 0.2s;
+    }
+    .sidebar-menu a:hover, .sidebar-menu a.active {
+      background: #FFF3EB; color: var(--saffron);
+    }
+
+    /* MAIN CONTENT */
+    .main-content { min-width: 0; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* CARDS */
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 24px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    }
+    .card-title {
+      font-size: 1.1rem; font-weight: 800; color: var(--primary);
+      margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+    .form-row.full { grid-template-columns: 1fr; }
+    .form-group { display: flex; flex-direction: column; gap: 5px; }
+    .form-group label { font-size: 0.83rem; font-weight: 700; color: var(--text); }
+    .form-group input, .form-group select {
+      padding: 9px 13px; border: 1.5px solid var(--border); border-radius: 8px;
+      font-size: 0.9rem; font-family: inherit; outline: none; transition: border 0.2s; color: var(--text);
+    }
+    .form-group input:focus, .form-group select:focus { border-color: var(--saffron); }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 10px 20px;
+      border-radius: 8px; font-weight: 700; font-size: 0.9rem; cursor: pointer;
+      border: none; transition: all 0.2s; font-family: inherit; text-decoration: none;
+    }
+    .btn-primary { background: var(--saffron); color: #fff; }
+    .btn-primary:hover { background: var(--saffron-dark); transform: translateY(-1px); }
+    .btn-outline { background: #fff; color: var(--primary); border: 1.5px solid var(--border); }
+    .btn-outline:hover { background: #f1f5f9; }
+    .btn-green { background: var(--green); color: #fff; }
+    .btn-green:hover { background: #035a2f; }
+
+    /* USAGE METERS */
+    .usage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .usage-card {
+      background: #f8fafc; border: 1px solid var(--border); border-radius: 10px;
+      padding: 16px; text-align: center;
+    }
+    .usage-num { font-size: 1.8rem; font-weight: 800; color: var(--primary); line-height: 1; }
+    .usage-label { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; margin-top: 4px; }
+    .usage-bar-wrap { background: #e2e8f0; border-radius: 9999px; height: 6px; margin-top: 8px; overflow: hidden; }
+    .usage-bar { background: var(--saffron); height: 100%; border-radius: 9999px; transition: width 0.6s ease; }
+    .usage-bar.full { background: #dc2626; }
+
+    /* SUBSCRIPTION PLANS */
+    .plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; }
+    .plan-card {
+      border: 2px solid var(--border); border-radius: 12px; padding: 20px;
+      text-align: center; transition: all 0.25s; position: relative; cursor: pointer;
+      background: #fff;
+    }
+    .plan-card:hover { border-color: var(--saffron); transform: translateY(-3px); box-shadow: 0 8px 24px rgba(255,103,31,0.15); }
+    .plan-card.current-plan { border-color: var(--green); background: #f0fdf4; }
+    .plan-card.popular { border-color: var(--saffron); }
+    .popular-badge {
+      position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+      background: var(--saffron); color: #fff; font-size: 0.7rem; font-weight: 800;
+      padding: 3px 12px; border-radius: 9999px; white-space: nowrap;
+    }
+    .plan-name { font-weight: 800; font-size: 0.9rem; color: var(--primary); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .plan-price { font-size: 1.8rem; font-weight: 900; color: var(--saffron); line-height: 1; }
+    .plan-price span { font-size: 0.8rem; color: var(--text-muted); font-weight: 500; }
+    .plan-dur { font-size: 0.78rem; color: var(--text-muted); margin: 6px 0 14px; }
+    .plan-btn {
+      width: 100%; padding: 9px; border-radius: 8px; font-weight: 700; font-size: 0.85rem;
+      cursor: pointer; border: none; font-family: inherit; transition: all 0.2s;
+    }
+    .plan-btn-free { background: #f1f5f9; color: var(--primary); }
+    .plan-btn-paid { background: var(--saffron); color: #fff; }
+    .plan-btn-paid:hover { background: var(--saffron-dark); }
+    .plan-btn-current { background: var(--green); color: #fff; cursor: default; }
+
+    /* FEATURE TABLE */
+    .feature-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    .feature-table th { text-align: left; padding: 10px 12px; background: #f8fafc; font-weight: 700; color: var(--primary); border-bottom: 1px solid var(--border); }
+    .feature-table td { padding: 9px 12px; border-bottom: 1px solid #f1f5f9; color: var(--text-muted); }
+    .feature-table td:first-child { font-weight: 600; color: var(--text); }
+    .check { color: #16a34a; font-weight: 800; }
+    .cross { color: #dc2626; }
+
+    /* AI BRIEFING */
+    .briefing-container { background: linear-gradient(135deg, #07152B, #0c234b); border-radius: 12px; padding: 28px; color: #fff; }
+    .briefing-header { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+    .briefing-icon { font-size: 2rem; }
+    .briefing-title { font-family: var(--font-display); font-size: 1.3rem; font-weight: 800; }
+    .briefing-subtitle { font-size: 0.82rem; color: rgba(255,255,255,0.65); margin-top: 2px; }
+    .briefing-content { background: rgba(255,255,255,0.08); border-radius: 10px; padding: 20px; min-height: 120px; font-size: 0.93rem; line-height: 1.8; color: rgba(255,255,255,0.9); }
+    .briefing-loading { text-align: center; padding: 32px; }
+    .briefing-loading .spinner { width: 36px; height: 36px; border: 3px solid rgba(255,255,255,0.2); border-top-color: var(--saffron); border-radius: 50%; animation: spin 0.9s linear infinite; margin: 0 auto 12px; }
+    .briefing-item { margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .briefing-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .briefing-item-num { color: var(--saffron); font-weight: 800; font-size: 0.8rem; letter-spacing: 0.5px; margin-bottom: 4px; }
+    .briefing-item-text { font-size: 0.92rem; line-height: 1.65; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* BOOKMARKS */
+    .bookmark-list { display: flex; flex-direction: column; gap: 10px; }
+    .bookmark-item {
+      display: flex; align-items: flex-start; gap: 12px;
+      padding: 14px; border: 1px solid var(--border); border-radius: 10px;
+      background: #fff; transition: all 0.2s;
+    }
+    .bookmark-item:hover { border-color: var(--saffron); background: #FFF3EB; }
+    .bookmark-info { flex: 1; min-width: 0; }
+    .bookmark-title { font-weight: 700; font-size: 0.9rem; color: var(--primary); margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .bookmark-meta { font-size: 0.78rem; color: var(--text-muted); }
+    .btn-remove-bm { background: none; border: none; color: #dc2626; cursor: pointer; font-size: 1.1rem; padding: 2px 6px; border-radius: 6px; }
+    .btn-remove-bm:hover { background: #fef2f2; }
+
+    /* TOAST */
+    #nriToast {
+      position: fixed; bottom: 24px; right: 24px; background: #07152B; color: #fff;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.88rem;
+      z-index: 9999; display: none; box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      animation: slideUp 0.3s ease;
+    }
+    @keyframes slideUp { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+
+    /* WELCOME BANNER */
+    .welcome-banner {
+      background: linear-gradient(135deg, #FF671F, #e0530e); color: #fff;
+      border-radius: 12px; padding: 20px 24px; margin-bottom: 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .welcome-banner h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 4px; }
+    .welcome-banner p { font-size: 0.87rem; opacity: 0.9; }
+
+    /* SUBSCRIPTION STATUS */
+    .sub-status-card {
+      border-radius: 12px; padding: 20px; display: flex; align-items: center; gap: 16px;
+      margin-bottom: 20px;
+    }
+    .sub-status-card.free { background: #f8fafc; border: 1.5px solid var(--border); }
+    .sub-status-card.premium { background: linear-gradient(135deg, #fff7ed, #fff3eb); border: 1.5px solid #fed7aa; }
+    .sub-status-icon { font-size: 2.5rem; }
+    .sub-status-info h4 { font-size: 1rem; font-weight: 800; color: var(--primary); margin-bottom: 2px; }
+    .sub-status-info p { font-size: 0.84rem; color: var(--text-muted); }
+
+    /* PAYMENT HISTORY */
+    .payment-row {
+      display: flex; align-items: center; justify-content: space-between; padding: 12px 14px;
+      border: 1px solid var(--border); border-radius: 8px; margin-bottom: 8px;
+      background: #fff; font-size: 0.88rem;
+    }
+    .payment-pill { padding: 3px 10px; border-radius: 9999px; font-size: 0.75rem; font-weight: 700; }
+    .pill-success { background: #dcfce7; color: #16a34a; }
+    .pill-free { background: #f1f5f9; color: #64748b; }
+  </style>
+</head>
+<body>
+
+<!-- TOP EMERGENCY BAR -->
+<div class="top-bar">
+  <span>🚨 24x7 MEA MADAD Emergency Helpline: <a href="tel:+911800113090">1800-11-3090</a> | ICWF: <a href="tel:+914023388000">+91-40-2338-8000</a></span>
+  <a href="index.html">← Back to NRI.news</a>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand-link">
+      <div>
+        <h1>NRI<span>.news</span></h1>
+        <p>THE GLOBAL INDIAN DIASPORA NETWORK</p>
+      </div>
+    </a>
+    <div class="nav-actions">
+      <div id="navUserPill"></div>
+      <a href="index.html" class="btn-nav">🏠 Home</a>
+      <button id="logoutBtn" class="btn-nav btn-logout" onclick="doLogout()" style="display:none;">Sign Out</button>
+    </div>
+  </div>
+</header>
+
+<!-- PAGE CONTENT -->
+<div class="page-container" id="mainContent">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-avatar" id="sidebarAvatar">?</div>
+    <div class="sidebar-name" id="sidebarName">Reader</div>
+    <div class="sidebar-email" id="sidebarEmail">-</div>
+    <span class="plan-badge plan-free" id="sidebarPlanBadge">FREE PLAN</span>
+
+    <ul class="sidebar-menu">
+      <li><a href="#" class="active" onclick="showTab('dashboard',this)">📊 Dashboard</a></li>
+      <li><a href="#" onclick="showTab('subscription',this)">💎 Subscription</a></li>
+      <li><a href="#" onclick="showTab('briefing',this)">🤖 AI Daily Briefing</a></li>
+      <li><a href="#" onclick="showTab('bookmarks',this)">🔖 My Bookmarks</a></li>
+      <li><a href="#" onclick="showTab('profile',this)">👤 Edit Profile</a></li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- LOGGED OUT STATE -->
+    <div id="loggedOutState" style="display:none;">
+      <div class="card" style="text-align:center;padding:60px 32px;">
+        <div style="font-size:4rem;margin-bottom:16px;">🔐</div>
+        <h2 style="font-family:'Cinzel',serif;font-size:1.6rem;font-weight:900;color:#07152B;margin-bottom:10px;">Sign In to NRI.news</h2>
+        <p style="color:#64748b;max-width:380px;margin:0 auto 28px;font-size:0.95rem;">Access your personalized diaspora news experience, AI briefings, and subscription features.</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+          <button onclick="NRI_AUTH.openLoginModal('login')" class="btn btn-primary" style="font-size:1rem;padding:12px 32px;">Sign In</button>
+          <button onclick="NRI_AUTH.openLoginModal('register')" class="btn btn-outline" style="font-size:1rem;padding:12px 32px;">Create Free Account</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- DASHBOARD TAB -->
+    <div class="tab-panel active" id="tab-dashboard">
+      <div id="welcomeBanner" style="display:none;" class="welcome-banner">
+        <div>
+          <h3>🎉 Welcome to NRI.news, <span id="welcomeName"></span>!</h3>
+          <p>Your free account is ready. You have 5 articles/month + 5 AI questions to get started.</p>
+        </div>
+        <button onclick="this.closest('.welcome-banner').style.display='none'" style="background:rgba(255,255,255,0.3);border:none;color:#fff;border-radius:6px;padding:6px 12px;cursor:pointer;font-weight:700;">✕</button>
+      </div>
+
+      <div class="card">
+        <div class="card-title">📊 This Month's Usage</div>
+        <div class="usage-grid">
+          <div class="usage-card">
+            <div class="usage-num" id="uArticlesNum">0</div>
+            <div class="usage-label">Articles Read</div>
+            <div class="usage-bar-wrap"><div class="usage-bar" id="uArticlesBar" style="width:0%"></div></div>
+            <div style="font-size:0.72rem;color:#94a3b8;margin-top:4px;" id="uArticlesLimit"></div>
+          </div>
+          <div class="usage-card">
+            <div class="usage-num" id="uAINum">0</div>
+            <div class="usage-label">AI Questions Used</div>
+            <div class="usage-bar-wrap"><div class="usage-bar" id="uAIBar" style="width:0%"></div></div>
+            <div style="font-size:0.72rem;color:#94a3b8;margin-top:4px;" id="uAILimit"></div>
+          </div>
+          <div class="usage-card">
+            <div class="usage-num" id="uAskAINum">0</div>
+            <div class="usage-label">Ask AI (Articles)</div>
+            <div class="usage-bar-wrap"><div class="usage-bar" id="uAskAIBar" style="width:0%"></div></div>
+            <div style="font-size:0.72rem;color:#94a3b8;margin-top:4px;" id="uAskAILimit"></div>
+          </div>
+          <div class="usage-card">
+            <div class="usage-num" id="uBMNum">0</div>
+            <div class="usage-label">Bookmarks Saved</div>
+            <div class="usage-bar-wrap"><div class="usage-bar" id="uBMBar" style="width:0%"></div></div>
+            <div style="font-size:0.72rem;color:#94a3b8;margin-top:4px;" id="uBMLimit"></div>
+          </div>
+        </div>
+        <div id="upgradeNudge" style="display:none;margin-top:12px;padding:14px;background:#FFF3EB;border:1px solid #fed7aa;border-radius:8px;font-size:0.88rem;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+          <span>🚀 <strong>Upgrade to Premium</strong> for unlimited articles, 100 AI questions, and daily briefings.</span>
+          <a href="#" onclick="showTab('subscription')" class="btn btn-primary" style="padding:8px 18px;font-size:0.85rem;">Upgrade Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">💎 Subscription Status</div>
+        <div id="subStatusBlock"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">⚡ Quick Actions</div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="index.html#news" class="btn btn-primary">📰 Read News</a>
+          <a href="#" onclick="showTab('briefing',null)" class="btn btn-outline">🤖 AI Briefing</a>
+          <a href="index.html" class="btn btn-outline">🏠 Home</a>
+          <a href="#" onclick="showTab('subscription',null)" class="btn btn-green">💎 Upgrade Plan</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SUBSCRIPTION TAB -->
+    <div class="tab-panel" id="tab-subscription">
+      <div class="card">
+        <div class="card-title">💎 Choose Your Plan</div>
+        <p style="color:#64748b;font-size:0.9rem;margin-bottom:20px;">All paid plans include unlimited articles, 100 AI questions/month, daily briefings, and an ad-free experience.</p>
+        <div class="plans-grid" id="plansGrid"><!-- rendered by JS --></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">📊 Free vs Premium Features</div>
+        <div style="overflow-x:auto;">
+          <table class="feature-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>🆓 Free</th>
+                <th>💎 Premium</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Full News Articles</td><td>5 / month</td><td class="check">✓ Unlimited</td></tr>
+              <tr><td>Premium Reports</td><td class="cross">✗ Preview only</td><td class="check">✓ Full Access</td></tr>
+              <tr><td>AI Assistant</td><td>5 questions/month</td><td class="check">100 questions/month</td></tr>
+              <tr><td>Ask AI About Article</td><td>3 demo uses</td><td class="check">✓ Included in AI quota</td></tr>
+              <tr><td>AI Daily Briefing</td><td>1 sample preview</td><td class="check">✓ Daily personalized</td></tr>
+              <tr><td>Country-specific News</td><td>Basic browsing</td><td class="check">✓ Personalized feed</td></tr>
+              <tr><td>Advertisements</td><td>May be shown</td><td class="check">✓ Ad-free</td></tr>
+              <tr><td>Bookmarks</td><td>Up to 10</td><td class="check">✓ Unlimited</td></tr>
+              <tr><td>AI Live Web Research</td><td class="cross">✗ Not included</td><td>5 searches/month</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" id="paymentHistoryCard">
+        <div class="card-title">🧾 Payment History</div>
+        <div id="paymentHistory"><!-- rendered by JS --></div>
+      </div>
+    </div>
+
+    <!-- AI DAILY BRIEFING TAB -->
+    <div class="tab-panel" id="tab-briefing">
+      <div class="card">
+        <div class="card-title">🤖 AI Daily NRI Briefing</div>
+        <p style="color:#64748b;font-size:0.88rem;margin-bottom:20px;">
+          A personalized daily digest powered by Cloudflare Workers AI, tailored to your selected country and interests.
+          <span id="briefingQuotaNote" style="color:#FF671F;font-weight:700;"></span>
+        </p>
+
+        <div style="display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin-bottom:20px;">
+          <div style="flex:1;min-width:200px;">
+            <label style="font-size:0.83rem;font-weight:700;color:#0f172a;display:block;margin-bottom:5px;">Country / Region</label>
+            <select id="briefingCountry" style="width:100%;padding:9px 13px;border:1.5px solid var(--border);border-radius:8px;font-size:0.9rem;font-family:inherit;outline:none;">
+              <option value="India">India (Global NRI)</option>
+              <option value="UAE">United Arab Emirates</option>
+              <option value="USA">United States</option>
+              <option value="UK">United Kingdom</option>
+              <option value="Canada">Canada</option>
+              <option value="Australia">Australia</option>
+              <option value="Singapore">Singapore</option>
+              <option value="Saudi Arabia">Saudi Arabia</option>
+              <option value="Qatar">Qatar</option>
+              <option value="Germany">Germany</option>
+            </select>
+          </div>
+          <div style="flex:1;min-width:200px;">
+            <label style="font-size:0.83rem;font-weight:700;color:#0f172a;display:block;margin-bottom:5px;">Topics of Interest</label>
+            <select id="briefingTopic" style="width:100%;padding:9px 13px;border:1.5px solid var(--border);border-radius:8px;font-size:0.9rem;font-family:inherit;outline:none;">
+              <option value="general">General NRI News</option>
+              <option value="diplomacy">Diplomacy & Governance</option>
+              <option value="immigration">Immigration & Visas</option>
+              <option value="business">Business & Economy</option>
+              <option value="culture">Culture & Community</option>
+              <option value="science">Science & Technology</option>
+              <option value="legal">Legal & Rights</option>
+            </select>
+          </div>
+          <button onclick="generateBriefing()" class="btn btn-primary" id="briefingBtn">🤖 Generate Today's Briefing</button>
+        </div>
+
+        <div id="briefingOutput">
+          <div class="briefing-container">
+            <div class="briefing-header">
+              <div class="briefing-icon">📰</div>
+              <div>
+                <div class="briefing-title">Your Daily NRI Briefing</div>
+                <div class="briefing-subtitle" id="briefingDateLabel">Click "Generate" to get your personalized briefing</div>
+              </div>
+            </div>
+            <div class="briefing-content" id="briefingContent" style="color:rgba(255,255,255,0.5);font-style:italic;">
+              Your AI-powered briefing will appear here. Tailored to your country and interests.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="briefingSampleCard" style="display:none;">
+        <div style="text-align:center;padding:20px;">
+          <div style="font-size:2rem;margin-bottom:10px;">💎</div>
+          <h3 style="font-weight:800;color:var(--primary);margin-bottom:8px;">Upgrade for Daily Briefings</h3>
+          <p style="color:#64748b;font-size:0.9rem;margin-bottom:16px;">Free users get one sample preview. Premium readers receive a fresh personalized briefing every day.</p>
+          <a href="#" onclick="showTab('subscription')" class="btn btn-primary">🚀 Upgrade to Premium — from ₹149/month</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOOKMARKS TAB -->
+    <div class="tab-panel" id="tab-bookmarks">
+      <div class="card">
+        <div class="card-title">🔖 Saved Articles</div>
+        <div id="bookmarksList"></div>
+      </div>
+    </div>
+
+    <!-- PROFILE TAB -->
+    <div class="tab-panel" id="tab-profile">
+      <div class="card">
+        <div class="card-title">👤 Edit Profile</div>
+        <form onsubmit="saveProfile(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input id="profileName" type="text" required>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input id="profileEmail" type="email" required readonly style="background:#f8fafc;">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Country / Region</label>
+              <select id="profileCountry">
+                <option value="">Select...</option>
+                <option>United States of America</option><option>United Arab Emirates</option>
+                <option>United Kingdom</option><option>Canada</option><option>Australia</option>
+                <option>Singapore</option><option>Saudi Arabia</option><option>Qatar</option>
+                <option>Kuwait</option><option>Bahrain</option><option>Germany</option>
+                <option>Netherlands</option><option>New Zealand</option><option>South Africa</option>
+                <option>Malaysia</option><option>Fiji</option><option>Mauritius</option><option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Member Since</label>
+              <input id="profileJoined" type="text" readonly style="background:#f8fafc;">
+            </div>
+          </div>
+          <div class="form-row full">
+            <div class="form-group">
+              <label>News Interests (comma-separated)</label>
+              <input id="profileInterests" type="text" placeholder="e.g. Diplomacy, Immigration, Business">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">💾 Save Profile</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <div class="card-title" style="color:#dc2626;">⚠️ Account Actions</div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <button onclick="doLogout()" class="btn" style="background:#fef2f2;color:#dc2626;border:1.5px solid #fecaca;">Sign Out of This Device</button>
+        </div>
+        <p style="font-size:0.8rem;color:#94a3b8;margin-top:12px;">Your data is stored locally. Contact support@nri.news for account deletion requests.</p>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<div id="nriToast"></div>
+
+<script>
+  // ── On load ──
+  document.addEventListener('DOMContentLoaded', () => {
+    const urlTab = new URLSearchParams(location.search).get('tab');
+    const isWelcome = new URLSearchParams(location.search).get('welcome') === '1';
+
+    if (!NRI_AUTH.isLoggedIn()) {
+      document.getElementById('loggedOutState').style.display = 'block';
+      document.querySelector('.sidebar').style.display = 'none';
+      document.getElementById('tab-dashboard').style.display = 'none';
+      // Auto-open correct modal
+      setTimeout(() => {
+        if (urlTab === 'register') NRI_AUTH.openLoginModal('register');
+        else NRI_AUTH.openLoginModal('login');
+      }, 300);
+      return;
+    }
+
+    document.getElementById('logoutBtn').style.display = 'inline-flex';
+    NRI_AUTH.renderNavUserPill('navUserPill');
+    renderSidebar();
+    renderUsage();
+    renderSubStatus();
+    renderPlans();
+    renderPaymentHistory();
+    renderBookmarks();
+    prefillProfile();
+
+    if (isWelcome) {
+      const r = NRI_AUTH.getReader();
+      document.getElementById('welcomeBanner').style.display = 'flex';
+      document.getElementById('welcomeName').textContent = r.name || r.email.split('@')[0];
+    }
+
+    if (urlTab) {
+      showTab(urlTab, null);
+    }
+  });
+
+  function showTab(tab, linkEl) {
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.sidebar-menu a').forEach(a => a.classList.remove('active'));
+    const panel = document.getElementById('tab-' + tab);
+    if (panel) panel.classList.add('active');
+    if (linkEl) linkEl.classList.add('active');
+    if (tab === 'briefing') initBriefingTab();
+    if (tab === 'bookmarks') renderBookmarks();
+  }
+
+  function renderSidebar() {
+    const r = NRI_AUTH.getReader();
+    if (!r) return;
+    const name = r.name || r.email.split('@')[0];
+    document.getElementById('sidebarAvatar').textContent = name.charAt(0).toUpperCase();
+    document.getElementById('sidebarName').textContent = name;
+    document.getElementById('sidebarEmail').textContent = r.email;
+    const badge = document.getElementById('sidebarPlanBadge');
+    if (NRI_AUTH.isPremium()) {
+      badge.textContent = '💎 PREMIUM'; badge.className = 'plan-badge plan-premium';
+    } else {
+      badge.textContent = 'FREE PLAN'; badge.className = 'plan-badge plan-free';
+    }
+  }
+
+  function renderUsage() {
+    const usage = NRI_AUTH.getUsage();
+    const premium = NRI_AUTH.isPremium();
+    const artLimit = premium ? '∞' : 5;
+    const aiLimit  = premium ? 100 : 5;
+    const askLimit = premium ? '∞' : 3;
+    const bmLimit  = premium ? '∞' : 10;
+    const bms = NRI_AUTH.getBookmarks().length;
+
+    setUsageMeter('uArticles', usage.articlesRead || 0, typeof artLimit === 'number' ? artLimit : 999, artLimit + (typeof artLimit === 'number' ? '/month' : ' (unlimited)'));
+    setUsageMeter('uAI', usage.aiQuestions || 0, typeof aiLimit === 'number' ? aiLimit : 999, aiLimit + '/month');
+    setUsageMeter('uAskAI', usage.askAiUses || 0, typeof askLimit === 'number' ? askLimit : 999, askLimit + (typeof askLimit === 'number' ? ' demo uses' : ' (unlimited)'));
+    setUsageMeter('uBM', bms, typeof bmLimit === 'number' ? bmLimit : 9999, bmLimit === '∞' ? 'Unlimited' : bmLimit + ' max');
+
+    if (!premium) document.getElementById('upgradeNudge').style.display = 'flex';
+  }
+
+  function setUsageMeter(id, used, limit, labelText) {
+    const pct = limit >= 999 ? Math.min((used / 100) * 100, 100) : Math.min((used / limit) * 100, 100);
+    document.getElementById(id + 'Num').textContent = used;
+    const bar = document.getElementById(id + 'Bar');
+    bar.style.width = pct + '%';
+    if (pct >= 100) bar.classList.add('full');
+    document.getElementById(id + 'Limit').textContent = labelText;
+  }
+
+  function renderSubStatus() {
+    const sub = NRI_AUTH.getSub();
+    const container = document.getElementById('subStatusBlock');
+    if (!sub || sub.plan === 'free') {
+      container.innerHTML = `
+        <div class="sub-status-card free">
+          <div class="sub-status-icon">🆓</div>
+          <div class="sub-status-info">
+            <h4>Free Plan</h4>
+            <p>5 articles/month • 5 AI questions • 1 briefing sample • 10 bookmarks</p>
+          </div>
+          <a href="#" onclick="showTab('subscription')" class="btn btn-primary" style="margin-left:auto;white-space:nowrap;">Upgrade 💎</a>
+        </div>`;
+    } else {
+      container.innerHTML = `
+        <div class="sub-status-card premium">
+          <div class="sub-status-icon">💎</div>
+          <div class="sub-status-info">
+            <h4>${sub.label} Premium Plan — Active</h4>
+            <p>Started: ${NRI_AUTH.formatDate(sub.startDate)} • Expires: ${NRI_AUTH.formatDate(sub.endDate)}</p>
+            ${sub.paymentId ? `<p style="font-size:0.76rem;color:#94a3b8;margin-top:2px;">Payment ID: ${sub.paymentId}</p>` : ''}
+          </div>
+          <span class="plan-badge plan-premium" style="margin-left:auto;white-space:nowrap;">ACTIVE ✓</span>
+        </div>`;
+    }
+  }
+
+  function renderPlans() {
+    const plans = NRI_AUTH.getAllPlans();
+    const curSub = NRI_AUTH.getSub();
+    const curPlan = curSub ? curSub.plan : 'free';
+    const container = document.getElementById('plansGrid');
+    const popularPlan = 'quarterly';
+    container.innerHTML = Object.entries(plans).map(([key, p]) => {
+      const isCurrent = key === curPlan;
+      const isPopular = key === popularPlan;
+      return `
+        <div class="plan-card ${isCurrent ? 'current-plan' : ''} ${isPopular ? 'popular' : ''}">
+          ${isPopular ? '<span class="popular-badge">⭐ POPULAR</span>' : ''}
+          <div class="plan-name">${p.label}</div>
+          <div class="plan-price">₹${p.price}<span>${p.price === 0 ? '' : '/' + (p.duration === 30 ? 'mo' : p.duration === 90 ? '3mo' : p.duration === 180 ? '6mo' : 'yr')}</span></div>
+          <div class="plan-dur">${p.price === 0 ? 'No payment required' : p.duration + ' days access'}</div>
+          <button class="plan-btn ${isCurrent ? 'plan-btn-current' : p.price === 0 ? 'plan-btn-free' : 'plan-btn-paid'}"
+            ${isCurrent ? 'disabled' : ''}
+            onclick="${isCurrent ? '' : key === 'free' ? 'downgradeFree()' : `initPayment('${key}',${p.price},'${p.label}')`}">
+            ${isCurrent ? '✓ Current Plan' : p.price === 0 ? 'Downgrade to Free' : 'Subscribe Now'}
+          </button>
+        </div>`;
+    }).join('');
+  }
+
+  function renderPaymentHistory() {
+    const container = document.getElementById('paymentHistory');
+    const sub = NRI_AUTH.getSub();
+    if (!sub || sub.plan === 'free') {
+      container.innerHTML = '<p style="color:#94a3b8;font-size:0.88rem;">No payments yet. Upgrade to a paid plan to see your payment history here.</p>';
+      return;
+    }
+    container.innerHTML = `
+      <div class="payment-row">
+        <div>
+          <strong>${sub.label} Plan</strong>
+          <div style="font-size:0.78rem;color:#64748b;">${NRI_AUTH.formatDate(sub.startDate)} — ${NRI_AUTH.formatDate(sub.endDate)}</div>
+          ${sub.paymentId ? `<div style="font-size:0.76rem;color:#94a3b8;">ID: ${sub.paymentId}</div>` : ''}
+        </div>
+        <div style="text-align:right;">
+          <div style="font-weight:800;color:#07152B;">₹${sub.price}</div>
+          <span class="payment-pill ${sub.price > 0 ? 'pill-success' : 'pill-free'}">${sub.price > 0 ? '✓ Paid' : 'Free'}</span>
+        </div>
+      </div>`;
+  }
+
+  function renderBookmarks() {
+    const bms = NRI_AUTH.getBookmarks();
+    const container = document.getElementById('bookmarksList');
+    if (bms.length === 0) {
+      container.innerHTML = `
+        <div style="text-align:center;padding:32px;color:#94a3b8;">
+          <div style="font-size:2.5rem;margin-bottom:10px;">🔖</div>
+          <p style="font-weight:600;">No bookmarks yet.</p>
+          <p style="font-size:0.85rem;margin-top:4px;">Click the bookmark icon on any article to save it here.</p>
+          <a href="index.html#news" class="btn btn-primary" style="margin-top:16px;display:inline-flex;">📰 Browse News</a>
+        </div>`;
+      return;
+    }
+    // Try to match against embedded news data if available
+    container.innerHTML = `<div class="bookmark-list">` +
+      bms.map(id => `
+        <div class="bookmark-item" id="bm-${id}">
+          <div style="font-size:1.3rem;">📰</div>
+          <div class="bookmark-info">
+            <div class="bookmark-title"><a href="article.html?id=${id}" style="color:#07152B;text-decoration:none;">${id.replace('news-', 'Article #')}</a></div>
+            <div class="bookmark-meta"><a href="article.html?id=${id}" style="color:#FF671F;font-weight:600;">Read Article →</a></div>
+          </div>
+          <button class="btn-remove-bm" onclick="removeBookmark('${id}')" title="Remove bookmark">🗑</button>
+        </div>`).join('') +
+      '</div>';
+    // Enhance with real titles from article data if possible
+    enhanceBookmarkTitles(bms);
+  }
+
+  function enhanceBookmarkTitles(ids) {
+    // Attempt to load news data from article.html embedded EMBEDDED_NEWS via fetch/parse (optional)
+    // For now leave as-is; titles shown when user clicks article
+  }
+
+  function removeBookmark(id) {
+    NRI_AUTH.toggleBookmark(id);
+    renderBookmarks();
+    renderUsage();
+    showToast('🗑 Bookmark removed');
+  }
+
+  function prefillProfile() {
+    const r = NRI_AUTH.getReader();
+    if (!r) return;
+    document.getElementById('profileName').value = r.name || '';
+    document.getElementById('profileEmail').value = r.email || '';
+    document.getElementById('profileCountry').value = r.country || '';
+    document.getElementById('profileJoined').value = NRI_AUTH.formatDate(r.joinedAt);
+    document.getElementById('profileInterests').value = (r.interests || []).join(', ');
+  }
+
+  function saveProfile(e) {
+    e.preventDefault();
+    NRI_AUTH.updateProfile({
+      name: document.getElementById('profileName').value.trim(),
+      country: document.getElementById('profileCountry').value,
+      interests: document.getElementById('profileInterests').value.split(',').map(s => s.trim()).filter(Boolean)
+    });
+    renderSidebar();
+    NRI_AUTH.renderNavUserPill('navUserPill');
+    showToast('✅ Profile saved!');
+  }
+
+  function doLogout() {
+    NRI_AUTH.logout();
+    window.location.href = 'index.html';
+  }
+
+  /* ── Razorpay Payment ── */
+  function initPayment(planKey, amount, label) {
+    if (amount === 0) { NRI_AUTH.activatePlan(planKey); renderPlans(); renderSubStatus(); showToast('✅ Plan updated!'); return; }
+
+    const options = {
+      key: 'rzp_test_PLACEHOLDER_KEY', // Replace with actual Razorpay test key
+      amount: amount * 100, // in paise
+      currency: 'INR',
+      name: 'NRI.news',
+      description: label + ' Subscription',
+      image: 'assets/logo.png',
+      prefill: { name: NRI_AUTH.getReader()?.name || '', email: NRI_AUTH.getReader()?.email || '' },
+      theme: { color: '#FF671F' },
+      handler: function(response) {
+        const paymentId = response.razorpay_payment_id;
+        NRI_AUTH.activatePlan(planKey, paymentId);
+        // POST to backend stub
+        fetch('/api/subscriptions/activate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ plan: planKey, paymentId, email: NRI_AUTH.getReader()?.email })
+        }).catch(() => {}); // best-effort
+        renderPlans(); renderSubStatus(); renderUsage(); renderPaymentHistory(); renderSidebar();
+        NRI_AUTH.renderNavUserPill('navUserPill');
+        showToast('🎉 Premium activated! Welcome to NRI.news Premium!');
+        document.getElementById('upgradeNudge').style.display = 'none';
+      },
+      modal: { ondismiss: () => showToast('Payment cancelled.') }
+    };
+
+    try {
+      const rzp = new Razorpay(options);
+      rzp.open();
+    } catch(e) {
+      // Fallback if Razorpay not loaded
+      showToast('⚠️ Payment gateway not configured yet. Add Razorpay test key to enable payments.');
+    }
+  }
+
+  function downgradeFree() {
+    if (confirm('Downgrade to Free plan? Your premium access will end immediately.')) {
+      NRI_AUTH.activatePlan('free');
+      renderPlans(); renderSubStatus(); renderUsage(); renderSidebar();
+      showToast('Downgraded to Free plan.');
+    }
+  }
+
+  /* ── AI Briefing ── */
+  function initBriefingTab() {
+    const r = NRI_AUTH.getReader();
+    if (r && r.country) {
+      const sel = document.getElementById('briefingCountry');
+      const opt = Array.from(sel.options).find(o => o.value === r.country || o.text.includes(r.country));
+      if (opt) sel.value = opt.value;
+    }
+    updateBriefingQuotaNote();
+  }
+
+  function updateBriefingQuotaNote() {
+    const check = NRI_AUTH.canGetBriefing();
+    const note = document.getElementById('briefingQuotaNote');
+    if (!check.ok) {
+      if (check.reason === 'free_used') note.textContent = ' — You\'ve used your free sample. Upgrade for daily briefings.';
+      else if (check.reason === 'already_today') note.textContent = ' — You\'ve already received your briefing today. Come back tomorrow!';
+      else note.textContent = '';
+    } else {
+      note.textContent = check.isSample ? ' — Free: 1 sample preview' : ' — Daily briefing (Premium)';
+    }
+  }
+
+  async function generateBriefing() {
+    const check = NRI_AUTH.canGetBriefing();
+    if (!check.ok) {
+      if (check.reason === 'login') { NRI_AUTH.openLoginModal(); return; }
+      if (check.reason === 'already_today') { showToast('✅ Already generated today. Check back tomorrow!'); return; }
+      if (check.reason === 'free_used') {
+        document.getElementById('briefingSampleCard').style.display = 'block';
+        showToast('Upgrade to Premium for daily briefings!'); return;
+      }
+    }
+
+    const country = document.getElementById('briefingCountry').value;
+    const topic   = document.getElementById('briefingTopic').value;
+    const btn = document.getElementById('briefingBtn');
+    btn.disabled = true; btn.textContent = '⏳ Generating...';
+
+    const content = document.getElementById('briefingContent');
+    content.innerHTML = `<div class="briefing-loading"><div class="spinner"></div><p style="color:rgba(255,255,255,0.7);font-size:0.9rem;">Generating your personalized NRI briefing...</p></div>`;
+    document.getElementById('briefingDateLabel').textContent = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+
+    try {
+      const response = await fetch('/api/ai/briefing', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ country, topic, email: NRI_AUTH.getReader()?.email })
+      });
+      const data = await response.json();
+
+      if (data.briefing) {
+        NRI_AUTH.markBriefingUsed();
+        renderBriefingContent(data.briefing);
+        if (check.isSample) document.getElementById('briefingSampleCard').style.display = 'block';
+        updateBriefingQuotaNote();
+      } else {
+        throw new Error(data.error || 'No briefing returned');
+      }
+    } catch(e) {
+      // Fallback: generate mock briefing client-side
+      NRI_AUTH.markBriefingUsed();
+      renderMockBriefing(country, topic, check.isSample);
+      if (check.isSample) document.getElementById('briefingSampleCard').style.display = 'block';
+      updateBriefingQuotaNote();
+    }
+
+    btn.disabled = false; btn.textContent = '🤖 Generate Today\'s Briefing';
+  }
+
+  function renderBriefingContent(briefingText) {
+    const content = document.getElementById('briefingContent');
+    // Parse numbered items if structured
+    const lines = briefingText.split('\n').filter(l => l.trim());
+    let html = '';
+    let num = 0;
+    lines.forEach(line => {
+      if (/^\d+\./.test(line.trim())) {
+        num++;
+        html += `<div class="briefing-item"><div class="briefing-item-num">STORY ${num}</div><div class="briefing-item-text">${line.replace(/^\d+\.\s*/, '')}</div></div>`;
+      } else if (line.trim()) {
+        html += `<p style="margin-bottom:10px;">${line}</p>`;
+      }
+    });
+    content.innerHTML = html || `<p>${briefingText}</p>`;
+  }
+
+  function renderMockBriefing(country, topic, isSample) {
+    const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long' });
+    const stories = [
+      { num: 1, text: `🏛️ <strong>Diplomacy Update (${country}):</strong> The Indian diplomatic mission in ${country} has issued updated consular guidelines for NRI documentation renewals. Indian passport holders are urged to schedule appointments via the MADAD portal to avoid delays ahead of the holiday season.` },
+      { num: 2, text: `✈️ <strong>Immigration & Visas:</strong> New streamlined visa pathways for Indian professionals in the ${topic === 'immigration' ? country : 'Gulf region'} are under review. MEA officials confirmed bilateral discussions to ease long-term residency criteria for Indian healthcare and technology workers.` },
+      { num: 3, text: `💼 <strong>Business & Investment:</strong> Indian-origin entrepreneurs in ${country} have announced a new diaspora startup fund worth \$120M targeting deep-tech and clean energy ventures with India-linked operations.` },
+      { num: 4, text: `🎓 <strong>Community & Culture:</strong> The Indian community association of ${country} is hosting its annual Pravasi Bharatiya Divas celebration. Youth delegates from 12 cities are participating in the innovation challenge sponsored by MEA.` },
+      { num: 5, text: `📢 <strong>Official Notice:</strong> The Ministry of External Affairs has reminded NRIs in ${country} to register on the MADAD portal for emergency consular assistance. The 24x7 helpline number is 1800-11-3090.` }
+    ];
+
+    const displayStories = isSample ? stories.slice(0, 2) : stories;
+    const content = document.getElementById('briefingContent');
+    content.innerHTML = displayStories.map(s =>
+      `<div class="briefing-item"><div class="briefing-item-num">STORY ${s.num}</div><div class="briefing-item-text">${s.text}</div></div>`
+    ).join('') + (isSample ? '<div class="briefing-item" style="text-align:center;border:none;"><em style="color:rgba(255,255,255,0.5);font-size:0.85rem;">+ 3 more stories in Premium</em></div>' : '');
+  }
+
+  /* ── Toast ── */
+  function showToast(msg) {
+    const t = document.getElementById('nriToast');
+    t.textContent = msg; t.style.display = 'block';
+    setTimeout(() => t.style.display = 'none', 3200);
+  }
+</script>
+</body>
+</html>

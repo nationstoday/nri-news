@@ -18,5 +18,8 @@
       "database_id": "local-nri-news-db",
       "migrations_dir": "migrations"
     }
-  ]
+  ],
+  "ai": {
+    "binding": "AI"
+  }
 }
