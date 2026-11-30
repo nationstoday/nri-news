@@ -10,5 +10,13 @@
     "directory": "./",
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash"
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "nri-news-db",
+      "database_id": "local-nri-news-db",
+      "migrations_dir": "migrations"
+    }
+  ]
 }
