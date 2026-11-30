@@ -792,6 +792,42 @@ html_content = f'''<!DOCTYPE html>
       return null;
     }}
 
+    function renderArticleDOM(article) {{
+      if (!article) return;
+      document.title = `${{article.title}} | NRI.news`;
+
+      document.getElementById('mastheadDate').innerText = article.date || 'November 16, 2026';
+      document.getElementById('mastheadLocation').innerText = `${{article.city || ''}}, ${{article.country || ''}}`.replace(/^,\\s*|\\s*,$/g, '');
+      document.getElementById('mastheadCategory').innerText = article.category || 'News Desk';
+      document.getElementById('mastheadAuthor').innerText = article.author || 'NRI.news Bureau';
+
+      document.getElementById('breadcrumbCategory').innerText = article.category || 'News Desk';
+      document.getElementById('breadcrumbTitle').innerText = (article.title || '').substring(0, 45) + '...';
+
+      document.getElementById('articleHeadline').innerText = article.title || '';
+      document.getElementById('articleAuthor').innerText = article.author || 'NRI.news Bureau';
+      document.getElementById('articleDate').innerText = article.date || 'November 16, 2026';
+      document.getElementById('articleLocation').innerText = `${{article.city || ''}}, ${{article.country || ''}}`.replace(/^,\\s*|\\s*,$/g, '');
+
+      if (article.is_breaking || article.breaking) {{
+        document.getElementById('articleBreakingBadge').style.display = 'inline-flex';
+      }} else {{
+        document.getElementById('articleBreakingBadge').style.display = 'none';
+      }}
+
+      document.getElementById('articleSummary').innerText = article.summary || '';
+
+      const content = article.content || article.summary || '';
+      const paras = content.split('\\n\\n').filter(p => p.trim().length > 0);
+      let bodyHtml = '';
+      paras.forEach(p => {{
+        bodyHtml += `<p>${{p.replace(/\\n/g, '<br>')}}</p>`;
+      }});
+      document.getElementById('articleBody').innerHTML = bodyHtml;
+
+      renderRelatedStories();
+    }}
+
     function loadArticle() {{
       allNews = getNewsDatabase();
       let articleId = getQueryParam('id');
@@ -812,38 +848,36 @@ html_content = f'''<!DOCTYPE html>
         return;
       }}
 
-      document.title = `${{currentArticle.title}} | NRI.news`;
+      renderArticleDOM(currentArticle);
+    }}
 
-      document.getElementById('mastheadDate').innerText = currentArticle.date || 'November 16, 2026';
-      document.getElementById('mastheadLocation').innerText = `${{currentArticle.city || ''}}, ${{currentArticle.country || ''}}`.replace(/^,\\s*|\\s*,$/g, '');
-      document.getElementById('mastheadCategory').innerText = currentArticle.category || 'News Desk';
-      document.getElementById('mastheadAuthor').innerText = currentArticle.author || 'NRI.news Bureau';
+    async function syncArticleFromApi() {{
+      const articleId = getQueryParam('id') || (currentArticle ? currentArticle.id : null);
+      if (!articleId) return;
 
-      document.getElementById('breadcrumbCategory').innerText = currentArticle.category || 'News Desk';
-      document.getElementById('breadcrumbTitle').innerText = (currentArticle.title || '').substring(0, 45) + '...';
+      try {{
+        const res = await fetch('/api/news/' + encodeURIComponent(articleId));
+        if (res.ok) {{
+          const json = await res.json();
+          const item = json.data || json.item;
+          if (item && item.id) {{
+            currentArticle = item;
+            renderArticleDOM(currentArticle);
+          }}
+        }}
+      }} catch (_) {{}}
 
-      document.getElementById('articleHeadline').innerText = currentArticle.title || '';
-      document.getElementById('articleAuthor').innerText = currentArticle.author || 'NRI.news Bureau';
-      document.getElementById('articleDate').innerText = currentArticle.date || 'November 16, 2026';
-      document.getElementById('articleLocation').innerText = `${{currentArticle.city || ''}}, ${{currentArticle.country || ''}}`.replace(/^,\\s*|\\s*,$/g, '');
-
-      if (currentArticle.is_breaking || currentArticle.breaking) {{
-        document.getElementById('articleBreakingBadge').style.display = 'inline-flex';
-      }} else {{
-        document.getElementById('articleBreakingBadge').style.display = 'none';
-      }}
-
-      document.getElementById('articleSummary').innerText = currentArticle.summary || '';
-
-      const content = currentArticle.content || currentArticle.summary || '';
-      const paras = content.split('\\n\\n').filter(p => p.trim().length > 0);
-      let bodyHtml = '';
-      paras.forEach(p => {{
-        bodyHtml += `<p>${{p.replace(/\\n/g, '<br>')}}</p>`;
-      }});
-      document.getElementById('articleBody').innerHTML = bodyHtml;
-
-      renderRelatedStories();
+      try {{
+        const resRel = await fetch('/api/news?limit=12');
+        if (resRel.ok) {{
+          const jsonRel = await resRel.json();
+          const items = jsonRel.data || jsonRel.items;
+          if (Array.isArray(items) && items.length > 0) {{
+            allNews = items;
+            renderRelatedStories();
+          }}
+        }}
+      }} catch (_) {{}}
     }}
 
     function renderRelatedStories() {{
@@ -1108,7 +1142,10 @@ html_content = f'''<!DOCTYPE html>
       setTimeout(() => {{ elem.style.display = 'none'; }}, 3000);
     }}
 
-    document.addEventListener('DOMContentLoaded', loadArticle);
+    document.addEventListener('DOMContentLoaded', () => {{
+      loadArticle();
+      syncArticleFromApi();
+    }});
   </script>
 </body>
 </html>

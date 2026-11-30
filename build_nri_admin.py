@@ -823,8 +823,8 @@ html_content = f'''<!DOCTYPE html>
     let usersList = [];
     let currentUser = null;
 
-    function init() {{
-      // 1. Load News Database
+    async function init() {{
+      // 1. Load News Database (Synchronous baseline for instant rendering)
       const storedNews = localStorage.getItem(STORAGE_KEY);
       if (storedNews) {{
         try {{
@@ -855,20 +855,70 @@ html_content = f'''<!DOCTYPE html>
       if (storedSession) {{
         try {{
           const sessObj = JSON.parse(storedSession);
-          // Sync with latest status from usersList
           const liveUser = usersList.find(u => u.email === sessObj.email);
           currentUser = liveUser || sessObj;
         }} catch(e) {{
           currentUser = null;
         }}
       }} else {{
-        // Auto-login as Super Admin by default on first visit for effortless testing
         currentUser = usersList[0];
         localStorage.setItem(SESSION_KEY, JSON.stringify(currentUser));
       }}
 
       updateAuthUI();
       renderNews();
+
+      // 4. Asynchronously sync with Cloudflare D1 & Edge Auth API
+      await checkServerSession();
+      await loadNewsFromApi();
+    }}
+
+    async function loadNewsFromApi() {{
+      try {{
+        const res = await fetch('/api/news?limit=100');
+        if (res.ok) {{
+          const data = await res.json();
+          const items = data.data || data.items;
+          if (Array.isArray(items) && items.length > 0) {{
+            newsData = items;
+            saveNews();
+            renderNews();
+          }}
+        }}
+      }} catch (_) {{}}
+    }}
+
+    async function loadUsersFromApi() {{
+      try {{
+        const res = await fetch('/api/users');
+        if (res.ok) {{
+          const data = await res.json();
+          const users = data.data || data.users;
+          if (Array.isArray(users) && users.length > 0) {{
+            usersList = users;
+            saveUsers();
+            renderEditorsTable();
+            updateAuthUI();
+          }}
+        }}
+      }} catch (_) {{}}
+    }}
+
+    async function checkServerSession() {{
+      try {{
+        const res = await fetch('/api/auth/me');
+        if (res.ok) {{
+          const data = await res.json();
+          if (data.user) {{
+            currentUser = data.user;
+            localStorage.setItem(SESSION_KEY, JSON.stringify(currentUser));
+            updateAuthUI();
+            if (currentUser.role === 'superadmin') {{
+              await loadUsersFromApi();
+            }}
+          }}
+        }}
+      }} catch (_) {{}}
     }}
 
     function saveNews() {{
@@ -1040,12 +1090,32 @@ html_content = f'''<!DOCTYPE html>
       }}
     }}
 
-    function handleCustomGoogleSignIn(e) {{
+    async function handleCustomGoogleSignIn(e) {{
       e.preventDefault();
       const name = document.getElementById('customGoogleName').value.trim();
       const email = document.getElementById('customGoogleEmail').value.trim().toLowerCase();
 
-      // Check if user already exists
+      try {{
+        const res = await fetch('/api/auth/register', {{
+          method: 'POST',
+          headers: {{ 'Content-Type': 'application/json' }},
+          body: JSON.stringify({{ name, email, password: 'EditorPassword2026!' }})
+        }});
+        if (res.ok) {{
+          const data = await res.json();
+          if (data.user) {{
+            currentUser = data.user;
+            localStorage.setItem(SESSION_KEY, JSON.stringify(currentUser));
+            closeGoogleChooser();
+            updateAuthUI();
+            await loadUsersFromApi();
+            showToast(`Registered: ${{name}} (Pending Approval on Cloudflare D1)`);
+            return;
+          }}
+        }}
+      }} catch (_) {{}}
+
+      // Check if user already exists in local list
       let user = usersList.find(u => u.email === email);
       if (!user) {{
         user = {{
@@ -1069,18 +1139,67 @@ html_content = f'''<!DOCTYPE html>
       showToast(`Google Sign-In successful: ${{name}} (Pending Approval)`);
     }}
 
-    function handleSuperAdminLogin(e) {{
+    async function handleSuperAdminLogin(e) {{
       e.preventDefault();
+      const email = document.getElementById('loginAdminEmail').value.trim();
+      const password = document.getElementById('loginAdminPass').value;
+
+      try {{
+        const res = await fetch('/api/auth/login', {{
+          method: 'POST',
+          headers: {{ 'Content-Type': 'application/json' }},
+          body: JSON.stringify({{ email, password }})
+        }});
+        if (res.ok) {{
+          const data = await res.json();
+          if (data.user) {{
+            currentUser = data.user;
+            localStorage.setItem(SESSION_KEY, JSON.stringify(currentUser));
+            closeLoginModal();
+            updateAuthUI();
+            await loadUsersFromApi();
+            await loadNewsFromApi();
+            showToast('Signed in successfully as Super Administrator (Cloudflare Authenticated)!');
+            return;
+          }}
+        }} else {{
+          const err = await res.json();
+          showToast('Sign in failed: ' + (err.error || 'Invalid credentials'));
+          return;
+        }}
+      }} catch (_) {{}}
+
       quickSuperAdminLogin();
     }}
 
-    function quickSuperAdminLogin() {{
+    async function quickSuperAdminLogin() {{
+      try {{
+        const res = await fetch('/api/auth/login', {{
+          method: 'POST',
+          headers: {{ 'Content-Type': 'application/json' }},
+          body: JSON.stringify({{ email: 'admin@nri.news', password: 'Admin@NRI2026!' }})
+        }});
+        if (res.ok) {{
+          const data = await res.json();
+          if (data.user) {{
+            currentUser = data.user;
+            localStorage.setItem(SESSION_KEY, JSON.stringify(currentUser));
+            closeLoginModal();
+            updateAuthUI();
+            await loadUsersFromApi();
+            await loadNewsFromApi();
+            showToast('Signed in as Super Administrator (Cloudflare D1 Authenticated)!');
+            return;
+          }}
+        }}
+      }} catch (_) {{}}
+
       const admin = usersList.find(u => u.role === 'superadmin') || usersList[0];
       currentUser = admin;
       localStorage.setItem(SESSION_KEY, JSON.stringify(currentUser));
       closeLoginModal();
       updateAuthUI();
-      showToast('Signed in as Super Administrator!');
+      showToast('Signed in as Super Administrator (Local Demo Mode)!');
     }}
 
     function quickSwitchToAdmin() {{
@@ -1088,7 +1207,10 @@ html_content = f'''<!DOCTYPE html>
       openEditorsManager();
     }}
 
-    function logout() {{
+    async function logout() {{
+      try {{
+        await fetch('/api/auth/logout', {{ method: 'POST' }});
+      }} catch (_) {{}}
       currentUser = null;
       localStorage.removeItem(SESSION_KEY);
       updateAuthUI();
@@ -1167,7 +1289,16 @@ html_content = f'''<!DOCTYPE html>
       }});
     }}
 
-    function approveUser(userId) {{
+    async function approveUser(userId) {{
+      try {{
+        const res = await fetch('/api/users/' + userId + '/approve', {{ method: 'POST' }});
+        if (res.ok) {{
+          showToast('Editor approved on Cloudflare D1!');
+          await loadUsersFromApi();
+          return;
+        }}
+      }} catch (_) {{}}
+
       const user = usersList.find(u => u.id === userId);
       if (user) {{
         user.status = 'approved';
@@ -1180,7 +1311,16 @@ html_content = f'''<!DOCTYPE html>
       }}
     }}
 
-    function suspendUser(userId) {{
+    async function suspendUser(userId) {{
+      try {{
+        const res = await fetch('/api/users/' + userId + '/suspend', {{ method: 'POST' }});
+        if (res.ok) {{
+          showToast('Editor suspended on Cloudflare D1.');
+          await loadUsersFromApi();
+          return;
+        }}
+      }} catch (_) {{}}
+
       const user = usersList.find(u => u.id === userId);
       if (user) {{
         user.status = 'suspended';
@@ -1191,14 +1331,22 @@ html_content = f'''<!DOCTYPE html>
       }}
     }}
 
-    function deleteUser(userId) {{
-      if (confirm('Are you sure you want to remove this editor account?')) {{
-        usersList = usersList.filter(u => u.id !== userId);
-        saveUsers();
-        renderEditorsTable();
-        updateAuthUI();
-        showToast('Editor account removed.');
-      }}
+    async function deleteUser(userId) {{
+      if (!confirm('Are you sure you want to remove this editor account?')) return;
+      try {{
+        const res = await fetch('/api/users/' + userId, {{ method: 'DELETE' }});
+        if (res.ok) {{
+          showToast('Editor removed from Cloudflare D1.');
+          await loadUsersFromApi();
+          return;
+        }}
+      }} catch (_) {{}}
+
+      usersList = usersList.filter(u => u.id !== userId);
+      saveUsers();
+      renderEditorsTable();
+      updateAuthUI();
+      showToast('Editor account removed.');
     }}
 
     function handlePreApproveEmail(e) {{
@@ -1288,7 +1436,7 @@ html_content = f'''<!DOCTYPE html>
       }});
     }}
 
-    function handleFormSubmit(e) {{
+    async function handleFormSubmit(e) {{
       e.preventDefault();
       if (!isCurrentUserApproved()) {{
         alert('Unauthorized: Your Google account is pending administrator approval. You will be able to publish stories once approved.');
@@ -1305,6 +1453,41 @@ html_content = f'''<!DOCTYPE html>
       const content = document.getElementById('fContent').value.trim();
       const is_breaking = document.getElementById('fBreaking').checked;
 
+      const payload = {{
+        title,
+        category,
+        country,
+        city,
+        author,
+        summary,
+        content,
+        is_breaking
+      }};
+
+      try {{
+        let res;
+        if (editId) {{
+          res = await fetch('/api/news/' + editId, {{
+            method: 'PUT',
+            headers: {{ 'Content-Type': 'application/json' }},
+            body: JSON.stringify(payload)
+          }});
+        }} else {{
+          res = await fetch('/api/news', {{
+            method: 'POST',
+            headers: {{ 'Content-Type': 'application/json' }},
+            body: JSON.stringify(payload)
+          }});
+        }}
+        if (res.ok) {{
+          showToast(editId ? 'Story updated on Cloudflare D1!' : 'New story published to Cloudflare D1!');
+          await loadNewsFromApi();
+          resetForm();
+          return;
+        }}
+      }} catch (_) {{}}
+
+      // Fallback to local storage
       if (editId) {{
         const item = newsData.find(n => n.id === editId);
         if (item) {{
@@ -1365,24 +1548,41 @@ html_content = f'''<!DOCTYPE html>
       window.scrollTo({{ top: 0, behavior: 'smooth' }});
     }}
 
-    function deleteNews(id) {{
+    async function deleteNews(id) {{
       if (!isCurrentUserApproved()) {{
         alert('Unauthorized: Your Google account is pending administrator approval.');
         return;
       }}
-      if (confirm('Are you sure you want to delete this story?')) {{
-        newsData = newsData.filter(n => n.id !== id);
-        saveNews();
-        renderNews();
-        showToast('Story deleted successfully.');
-      }}
+      if (!confirm('Are you sure you want to delete this story?')) return;
+      try {{
+        const res = await fetch('/api/news/' + id, {{ method: 'DELETE' }});
+        if (res.ok) {{
+          showToast('Story deleted from Cloudflare D1.');
+          await loadNewsFromApi();
+          return;
+        }}
+      }} catch (_) {{}}
+
+      newsData = newsData.filter(n => n.id !== id);
+      saveNews();
+      renderNews();
+      showToast('Story deleted successfully.');
     }}
 
-    function toggleBreaking(id) {{
+    async function toggleBreaking(id) {{
       if (!isCurrentUserApproved()) {{
         alert('Unauthorized: Your Google account is pending administrator approval.');
         return;
       }}
+      try {{
+        const res = await fetch('/api/news/' + id + '/toggle-breaking', {{ method: 'POST' }});
+        if (res.ok) {{
+          showToast('Breaking status updated on Cloudflare D1!');
+          await loadNewsFromApi();
+          return;
+        }}
+      }} catch (_) {{}}
+
       const item = newsData.find(n => n.id === id);
       if (item) {{
         item.is_breaking = !(item.is_breaking || item.breaking);

@@ -2414,12 +2414,28 @@
     let currentEmbassySearch = '';
     let currentModalEmbassy = null;
 
+    async function syncNewsFromApi() {
+      try {
+        const res = await fetch('/api/news?limit=50');
+        if (res.ok) {
+          const json = await res.json();
+          const items = json.data || json.items;
+          if (Array.isArray(items) && items.length > 0) {
+            NEWS_DATA = items;
+            initBreakingSlider();
+            renderNewsGrid();
+          }
+        }
+      } catch (_) {}
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
       loadNewsData();
       initBreakingSlider();
       renderNewsGrid();
       initDirectoryEngine();
       initEmbassyEngine();
+      syncNewsFromApi();
 
       const newsSearchInput = document.getElementById('newsSearchInput');
       if (newsSearchInput) {
