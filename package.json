@@ -8,6 +8,8 @@
     "build:verify": "python build.py --verify",
     "preview": "python -m http.server 8080",
     "dev": "wrangler dev",
+    "test": "node scripts/test_edge_api.js",
+    "test:api": "node scripts/test_edge_api.js",
     "deploy:preview": "wrangler deploy"
   },
   "devDependencies": {
